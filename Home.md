@@ -17,14 +17,17 @@ For style organization, we're attempting to adhere to the [SMACSS methodology] (
 ### File Organization
 The following directories are in the /wdn/templates_4.0/LESS directory.
 
-#### _mixins
+#### /_mixins
 Variables and functions which are used in other sections of other files. These do not output CSS rules.
 
-#### base
+#### /base
 HTML reset (normalize.less) and non-specific typography.
 
-#### layouts
+#### /layouts
 Herein lies the majority of styles. All template wrapper files are here. In addition, all content region styles used for layout will go here.
 
-#### modules
+#### /modules
 Presentation (color, fonts, images, etc...) of items.
+
+#### /states
+Changes to presentation based on events (ex: hover, navigation states, logged in, etc...)
