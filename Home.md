@@ -24,4 +24,7 @@ Variables and functions which do not directly output CSS only.
 HTML reset (normalize.less) and non-specific typography.
 
 #### layouts
-Herein lies the majority of styles. 
+Herein lies the majority of styles. All template wrapper files are here. In addition, all content region styles used for layout will go here.
+
+#### modules
+Presentation (color, fonts, images, etc...) of items.
