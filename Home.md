@@ -18,7 +18,7 @@ For style organization, we're attempting to adhere to the [SMACSS methodology] (
 The following directories are in the /wdn/templates_4.0/LESS directory.
 
 #### _mixins
-Variables and functions which do not directly output CSS only.
+Variables and functions which are used in other sections of other files. These do not output CSS rules.
 
 #### base
 HTML reset (normalize.less) and non-specific typography.
