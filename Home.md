@@ -7,6 +7,11 @@ https://github.com/unl/wdntemplates/compare/master...develop
 * ID names should be prefixed with `wdn_`. For example: `wdn_footer`.
 * ID names use underscores (`_`) between words. All lowercase.
 
+## Known CSS Validation Issues
+* The W3C CSS Validation Service does not properly handle unquoted data URIs [(via)](http://stackoverflow.com/questions/15481088/are-unquoted-data-uris-valid-in-css)
+* The W3C CSS Validation Service does not properly parse `calc` expressions [(via)](http://stackoverflow.com/questions/18035088/parse-errors-when-using-calc-with-rem-and-px)
+* We use the non-standardized pseudo-element [`::selection`](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection)
+
 # LESS Standards
 ## LESS Preprocessor
 All custom developed styles should be done in LESS. CSS is generated through an automated build process.
