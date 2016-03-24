@@ -2,10 +2,8 @@ Differences between production and the current develop state:
 https://github.com/unl/wdntemplates/compare/master...develop
 
 # CSS Standards
-* Class names should be prefixed with `wdn-`. For example: `wdn-band`.
-* Class names use hyphens (`-`) between words. All lowercase.
-* ID names should be prefixed with `wdn_`. For example: `wdn_footer`.
-* ID names use underscores (`_`) between words. All lowercase.
+* ID & Class names should be prefixed with `wdn-`. For example: `wdn-band`.
+* ID & Class names use hyphens (`-`) between words. All lowercase.
 
 ## Known CSS Validation Issues
 * The W3C CSS Validation Service does not properly handle unquoted data URIs [(via)](http://stackoverflow.com/questions/15481088/are-unquoted-data-uris-valid-in-css)
