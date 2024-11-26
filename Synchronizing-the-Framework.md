@@ -63,7 +63,7 @@ rm -r wdn
 ```
 
 ### Historical Synchronization
-Our central hosting provider maintains a historical listing of the previous 3.0, 3.1, 4.0, 4.1, 5.0, 5.1 and 5.2 releases. Currently, you can view a directory listing of these files at https://www.unl.edu/wdn/. A Unix utility like `wget` could be used to fully synchronize with this historical listing. However, we do not recommend this kind of synchronization anymore.
+Our central hosting provider maintains a historical listing of the previous 3.0, 3.1, 4.0, 4.1, 5.0, 5.1, 5.2 and 5.3 releases. Currently, you can view a directory listing of these files at https://www.unl.edu/wdn/. A Unix utility like `wget` could be used to fully synchronize with this historical listing. However, we do not recommend this kind of synchronization anymore.
 
 An example command line command for downloading the historical, pre-build files (built to load additional resources from UNL CMS) and deploying them to the web server’s root directory located at `/var/www/html` using the `wget` Unix utility is provided below.
 ```
