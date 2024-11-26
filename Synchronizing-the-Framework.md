@@ -6,7 +6,7 @@ Server administrators who would like to continue using the old synchronization p
 
 ## Release Schedule
 * New framework releases happen the first Tuesday of every month.
-* Release candidates are deployed to the staging server (unlcms-staging.unl.edu) one week before the release (the last Tuesday of the month before).
+* Release candidates are deployed to the staging server (`unlcms-staging.unl.edu`) one week before the release (the last Tuesday of the month before).
 * Occasionally, there will need to be a hotfix deployed outside of this schedule. An email will be sent to the Web Developer Network mailing list in this case.
 * Check out and subscribe to our [Release Calendar](https://events.unl.edu/wdn_release/upcoming/).
 
