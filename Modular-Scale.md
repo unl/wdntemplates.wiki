@@ -51,3 +51,5 @@ Rather than eyeball it and choose arbitrary numbers for things like font-size, p
 |   133.03 |     2128.52 |
 |   149.66 |     2394.58 |
 |   177.38 |     2838.03 |
+
+Primary strand values are shown in odd rows (unshaded background).
