@@ -7,7 +7,7 @@ Inline JavaScript, which is used for framework plugins and widgets (e.g., slides
 </script>
 ```
 
-## Audio/Video Players
+# Audio/Video Players
 We suggest that you make use of the media hosting service [MediaHub](https://mediahub.unl.edu/), which provides embed codes that integrate some very useful accessibly features such as searchable captions. Media hosted outside of MediaHub can still use the same player as follows.
 
 To embed a video on your page so that it will work across browsers, use the `mediaelement_wdn` plugin. To use this plugin, you will need to do the following:
@@ -25,7 +25,7 @@ There are many things to consider when it comes to accessibility and media.
 
 Media should be hosted on the unl.edu domain whenever possible (as opposed to [YouTube](https://www.youtube.com/), etc.) to ensure that it is available to all visitors. Some locations such as China or K–12 schools will block popular media hosting platforms such as [YouTube](https://www.youtube.com/) or [Vimeo](https://vimeo.com/). To ensure that everyone who visits your site can watch media, please host the content on unl.edu. An easy solution for hosting media at UNL is [UNL MediaHub](http://mediahub.unl.edu/).
 
-## Events
+# Events
 Pulling data from the [UNL Events](https://events.unl.edu/) system is available with a number of widgets, each with their own styling and interactions.
 
 The `events` plugin provides a vertically rendered list of upcoming events. The `monthwidget` plugin provides a tabular month calendar rendering of events for the current month. The `events-band` plugin provides a horizontal block grid of upcoming events. Each of these plugins work by providing a placeholder element on your page and adding a script to inject the content loaded asynchronously from the events system.
@@ -42,7 +42,7 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 </script>
 ```
 
-### Events Month Widget
+## Events Month Widget
 | Options     | Type     | Default                     | Description                                        |
 | ------------|----------|-----------------------------|----------------------------------------------------|
 | `url`       | String   | `'https://events.unl.edu/'` | URL of the events calendar you'd like to pull from |
@@ -57,7 +57,7 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 </script>
 ```
 
-### Events List Widget
+## Events List Widget
 | Options     | Type     | Default                     | Description                                                 |
 | ------------|----------|-----------------------------|-------------------------------------------------------------|
 | `url`       | String   | `'https://events.unl.edu/'` | URL of the events calendar you'd like to pull from          |
@@ -74,7 +74,7 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 </script>
 ```
 
-### Events Band Widget
+## Events Band Widget
 | Options     | Type     | Default                     | Description                                                 |
 | ------------|----------|-----------------------------|-------------------------------------------------------------|
 | `url`       | String   | `'https://events.unl.edu/'` | URL of the events calendar you'd like to pull from          |
@@ -91,7 +91,7 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 </script>
 ```
 
-## Extended Fonts
+# Extended Fonts
 To load the optional brand serif font (Source Serif), apply the `unl-font-serif` class to desired text, then add this snippet of JavaScript to either your page or your site's JavaScript:
 ```
 <script>
@@ -101,7 +101,7 @@ To load the optional brand serif font (Source Serif), apply the `unl-font-serif`
 </script>
 ```
 
-## GSAP
+# GSAP
 Framework animations use [GreenSock Animation Platform](https://greensock.com/docs/) (GSAP) version 3.x. You can use framework classes for [scroll animations](https://wdn.unl.edu/documentation/5.0/css/unl-specific#scroll-animations) or create your own custom animations by beginning with the following JavaScript:
 ```
 <script>
@@ -113,10 +113,10 @@ Framework animations use [GreenSock Animation Platform](https://greensock.com/do
 </script>
 ```
 
-## Using RequireJS and jQuery
+# Using RequireJS and jQuery
 The UNLedu framework uses a tool called [RequireJS](http://www.requirejs.org/) to load JavaScript libraries and dependencies. This guide will walk you through some RequireJS basics, including how to load JavaScript dependencies safely. At first glance, this might seem needlessly complex, but it is actually pretty simple. RequireJS has some great [documentation](http://www.requirejs.org/docs/api.html) on how to use it. We won’t dive into the details here, only the basics.
 
-### Loading jQuery
+## Loading jQuery
 Simply use the `require` function. The first parameter should be an array of dependencies, and the second parameter should be an anonymous function to run after the dependencies have loaded. The parameters for the anonymous function are mapped to the first parameter of the require function.
 ```
 require(['jquery'], function($) {
@@ -124,7 +124,7 @@ require(['jquery'], function($) {
 });
 ```
 
-### Loading Multiple and Custom Libraries
+## Loading Multiple and Custom Libraries
 See the loading jQuery example for details on how the require function works
 ```
 require(['absolute path to library', 'jquery'], function(loadedLib, $) {
@@ -132,7 +132,7 @@ require(['absolute path to library', 'jquery'], function(loadedLib, $) {
 });
 ```
 
-### Configuring RequireJS
+## Configuring RequireJS
 So now that you're convinced that RequireJS is awesome, let's cover how to configure it to work with your dependencies that are not a part of the framework. By default, we set the baseUrl configuration value to the base JavaScript directory for framework bundled dependencies. It should be no surprise that this won't work for module dependencies that you want to host in your own directory structure. To work around this, you should set a paths configuration value for each local dependency.
 ```
 require.config({
@@ -143,7 +143,7 @@ require.config({
 ```
 If your website or project has a lot of javascript dependencies, it might be worth configuring RequireJS to search certain paths on your server for the correct JavaScript file. See the [RequireJS documentation](http://www.requirejs.org/docs/api.html#config) for details on how to accomplish this.
 
-### Dealing with Dependencies That Are Not AMD Loader Friendly/Ready
+## Dealing with Dependencies That Are Not AMD Loader Friendly/Ready
 While many JavaScript plugins and modules are adopting AMD loaders, there is a chance you will come across something that still uses the old way of relying on variables in the global scope. We’ve prepared a common jQuery dependency wrapper that can be put around these scripts so they work with the module loader.
 
 **header:**
