@@ -101,7 +101,7 @@ Ensure that accurate descriptions of the image content are included in the `alt`
 
 The description list (once known as the definition list) is used to mark up groups of terms and descriptions.
 
-## Ordered Lists
+### Ordered Lists
 `<ol>` `<li>`
 
 The ordered list prepends each list item with a sequential number.
