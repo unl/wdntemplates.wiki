@@ -1,6 +1,6 @@
-## Social Media Icons
+# Social Media Icons
 
-### Standalone Icons
+## Standalone Icons
 Use utilities for height, width and color to adjust as necessary.
 
 **Facebook**
@@ -93,7 +93,7 @@ Use utilities for height, width and color to adjust as necessary.
 </div>
 ```
 
-### Linked Icons
+## Linked Icons
 Use utilities for height and width to adjust as necessary.
 
 **Facebook**
@@ -177,5 +177,5 @@ Use utilities for height and width to adjust as necessary.
 </a>
 ```
 
-## External Link Indicator Icon
+# External Link Indicator Icon
 If an [anchor link](https://github.com/unl/wdntemplates/wiki/HTML-Elements#anchors) goes to an external site and does not contain an image or SVG as a child, an icon will be appended to the link to indicate external content to users.
