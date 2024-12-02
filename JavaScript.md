@@ -1,4 +1,4 @@
-Inline JavaScript, which is used for framework plugins and widgets (e.g. slideshow, events, tabs, etc.), should be wrapped in the following code:
+Inline JavaScript, which is used for framework plugins and widgets (e.g., slideshows, events, tabs, etc.), should be wrapped in the following code:
 ```
 <script>
   window.addEventListener('inlineJSReady', function() {
