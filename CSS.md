@@ -11,6 +11,115 @@ The wrapper object applies left and right padding to the page to provide adequat
 The bleed object forces content to extend beyond the confines of the [wrapper object](), filling the browser viewport.
 
 ## Grids
+`.dcf-grid`
+
+The grid object lays out child elements in a grid of twelve columns. Why twelve? Twelve is divisible by two, three, four and six, making it ideal for dividing a grid into halves, thirds, fourths and sixths.
+
+Grid-related object classes can be appended with the framework’s responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) to apply styles at the respective breakpoints.
+
+`.dcf-col-100%`
+
+Apply to a grid child element to define its column width as the full width of the grid. If you use any of the following column classes with responsive suffixes in your grid-based layout, _you must also include_ `.dcf-col-100%`. The grid will not automatically create a single column for your grid content.
+
+`.dcf-col-50%-start`
+
+Apply to a grid child element to define the column width as one-half of the grid and locate it on the left side, at the start of the grid’s tracks.
+
+`.dcf-col-50%-center`
+
+Apply to a grid child element to define the column width as one-half of the grid and locate it in the center of the grid’s tracks.
+
+`.dcf-col-50%-end`
+
+Apply to a grid child element to define the column width as one-half of the grid and locate it on the right side, at the end of the grid’s tracks.
+
+`.dcf-col-50%`
+
+Apply to a grid child element to define the column width as one-half of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
+
+`.dcf-col-33%-start`
+
+Apply to a grid child element to define the column width as one-third of the grid and locate it on the left side, at the start of the grid’s tracks.
+
+`.dcf-col-33%-center`
+
+Apply to a grid child element to define the column width as one-third of the grid and locate it in the center of the grid’s tracks.
+
+`.dcf-col-33%-end`
+
+Apply to a grid child element to define the column width as one-third of the grid and locate it on the right side, at the end of the grid’s tracks.
+
+`.dcf-col-33%`
+
+Apply to a grid child element to define the column width as one-third of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
+
+`.dcf-col-67%-start`
+
+Apply to a grid child element to define the column width as two-thirds of the grid and locate it on the left side, at the start of the grid’s tracks.
+
+`.dcf-col-67%-center`
+
+Apply to a grid child element to define the column width as two-thirds of the grid and locate it in the center of the grid’s tracks.
+
+`.dcf-col-67%-end`
+
+Apply to a grid child element to define the column width as two-thirds of the grid and locate it on the right side, at the end of the grid’s tracks.
+
+`.dcf-col-67%`
+
+Apply to a grid child element to define the column width as two-thirds of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
+
+`.dcf-col-25%-start`
+
+Apply to a grid child element to define the column width as one-fourth of the grid and locate it on the left side, at the start of the grid’s tracks.
+
+`.dcf-col-25%-end`
+
+Apply to a grid child element to define the column width as one-fourth of the grid and locate it on the right side, at the end of the grid’s tracks.
+
+`.dcf-col-25%`
+
+Apply to a grid child element to define the column width as one-fourth of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
+
+`.dcf-col-75%-start`
+
+Apply to a grid child element to define the column width as three-fourths of the grid and locate it on the left side, at the start of the grid’s tracks.
+
+`.dcf-col-75%-end`
+
+Apply to a grid child element to define the column width as three-fourths of the grid and locate it on the right side, at the end of the grid’s tracks.
+
+`.dcf-col-75%`
+
+Apply to a grid child element to define the column width as three-fourths of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
+
+Grids of equal-width columns can more easily be created using the following grid objects instead of applying classes to each and every grid column in the twelve-column grid.
+
+`.dcf-grid-full`
+
+The grid-full object lays out child elements in a single column grid.
+
+`.dcf-grid-halves`
+
+The grid-halves object lays out child elements in a grid of two equal-width columns.
+
+`.dcf-grid-thirds`
+
+The grid-thirds object lays out child elements in a grid of three equal-width columns.
+
+`.dcf-grid-fourths`
+
+The grid-fourths object lays out child elements in a grid of four equal-width columns.
+
+Grids of five and six equal-width columns start at the `@md` breakpoint because there is not enough horizontal space to reasonably accommodate most content in such narrow columns for widths below the `@md` breakpoint.
+
+`.dcf-grid-fifths@md`
+
+The grid-fifths object lays out child elements in a grid of five equal-width columns for breakpoints greater than or equal to `@md`. **It must be suffixed with `@md`, `@lg` or `@xl`.**
+
+`.dcf-grid-sixths@md`
+
+The grid-sixths object lays out child elements in a grid of six equal-width columns for breakpoints greater than or equal to `@md`. **It must be suffixed with `@md`, `@lg` or `@xl`.**
 
 ## Media
 `.dcf-media`
