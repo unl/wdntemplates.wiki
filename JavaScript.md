@@ -31,10 +31,10 @@ Button Toggles allow buttons to toggle other elements when clicked. This compone
 
 | Options  | Data Attribute | Default value |Description |
 | -------- | -------------- | ----------- | ------ |
-| Controls | `data-controls`  | '' |This will be the id of the element that we are going to toggle (required) |
-| Label On | `data-label-on` | '' | This will control the aria label for the button for when the element is off/collapsed, not needed if there is text inside the button |
-| Label Off | `data-label-off` | '' | This will control the aria label for the button for when the element is on/expanded, not needed if there is text inside the button |
-| Start Expanded | `data-start-expanded` | 'true' | This will allow us to define the starting state of the toggle, this should be pared with the `hidden` attribute on the toggled element to avoid bad content paints before the javascript loads |
+| Controls | `data-controls`  | `''` |This will be the id of the element that we are going to toggle (required) |
+| Label On | `data-label-on` | `''` | This will control the aria label for the button for when the element is off/collapsed, not needed if there is text inside the button |
+| Label Off | `data-label-off` | `''` | This will control the aria label for the button for when the element is on/expanded, not needed if there is text inside the button |
+| Start Expanded | `data-start-expanded` | `'true'` | This will allow us to define the starting state of the toggle, this should be pared with the `hidden` attribute on the toggled element to avoid bad content paints before the javascript loads |
 
 | Events | Dispatches/Listens | Description |
 | ------ | ------------------ | ----------- |
