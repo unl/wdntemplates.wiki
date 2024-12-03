@@ -22,33 +22,33 @@ Utility classes for background colors use the `bg` notation.
 
 ### Secondary Brand Background Colors
 Use in infographics, charts and graphs. **Do not flood!**
-| Class                       | Hex Color | Description                |
-|-----------------------------|-----------|----------------------------|
-| `.unl-bg-cerulean `         | `#42a7c6 ` | cerulean                  |
-| `.unl-bg-green `            | `#00784e ` | green                     |
-| `.unl-bg-light-green`       | `#e7f1ea ` | light green               |
-| `.unl-bg-light-green@dark`  | `#e7f1ea ` | light green in dark mode  |
-| `.unl-bg-blue`              | `#007197 ` | blue                      |
-| `.unl-bg-light-blue`        | `#e7f0f0 ` | light blue in dark mode   |
-| `.unl-bg-light-blue@dark`   | `#e7f0f0 ` | light blue in dark mode   |
-| `.unl-bg-purple`            | `#b32d9c ` | purple                    |
-| `.unl-bg-light-purple`      | `#f7eaf1 ` | light purple              |
-| `.unl-bg-light-purple@dark` | `#f7eaf1 ` | light purple in dark mode |
-| `.unl-bg-yellow `           | `#ffd74e ` | yellow                    |
-| `.unl-bg-orange `           | `#f58a1f ` | orange                    |
+| Class                       | Hex Color | Description               |
+|-----------------------------|-----------|---------------------------|
+| `.unl-bg-cerulean`          | `#42a7c6` | cerulean                  |
+| `.unl-bg-green`             | `#00784e` | green                     |
+| `.unl-bg-light-green`       | `#e7f1ea` | light green               |
+| `.unl-bg-light-green@dark`  | `#e7f1ea` | light green in dark mode  |
+| `.unl-bg-blue`              | `#007197` | blue                      |
+| `.unl-bg-light-blue`        | `#e7f0f0` | light blue in dark mode   |
+| `.unl-bg-light-blue@dark`   | `#e7f0f0` | light blue in dark mode   |
+| `.unl-bg-purple`            | `#b32d9c` | purple                    |
+| `.unl-bg-light-purple`      | `#f7eaf1` | light purple              |
+| `.unl-bg-light-purple@dark` | `#f7eaf1` | light purple in dark mode |
+| `.unl-bg-yellow`            | `#ffd74e` | yellow                    |
+| `.unl-bg-orange`            | `#f58a1f` | orange                    |
 
 ### User Interface Background Colors
-| Class                         | Hex Color | Description                 |
-|-------------------------------|-----------|-----------------------------|
-| `.unl-bg-lightest-gray `      | `#f6f6f5 ` | lightest gray              |
-| `.unl-bg-lightest-gray@dark ` | `#f6f6f5 ` | lightest gray in dark mode |
-| `.unl-bg-lighter-gray`        | `#ebebea ` | lighter gray               |
-| `.unl-bg-lighter-gray@dark`   | `#ebebea ` | lighter gray in dark mode  |
-| `.unl-bg-light-gray`          | `#e3e3e2 ` | light gray                 |
-| `.unl-bg-light-gray@dark`     | `#e3e3e2 ` | light gray in dark mode    |
-| `.unl-bg-dark-gray`           | `#6b6b68 ` | dark gray                  |
-| `.unl-bg-darker-gray`         | `#424240 ` | darker gray                |
-| `.unl-bg-darkest-gray`        | `#242423 ` | darkest gray               |
+| Class                         | Hex Color | Description                |
+|-------------------------------|-----------|----------------------------|
+| `.unl-bg-lightest-gray`       | `#f6f6f5` | lightest gray              |
+| `.unl-bg-lightest-gray@dark`  | `#f6f6f5` | lightest gray in dark mode |
+| `.unl-bg-lighter-gray`        | `#ebebea` | lighter gray               |
+| `.unl-bg-lighter-gray@dark`   | `#ebebea` | lighter gray in dark mode  |
+| `.unl-bg-light-gray`          | `#e3e3e2` | light gray                 |
+| `.unl-bg-light-gray@dark`     | `#e3e3e2` | light gray in dark mode    |
+| `.unl-bg-dark-gray`           | `#6b6b68` | dark gray                  |
+| `.unl-bg-darker-gray`         | `#424240` | darker gray                |
+| `.unl-bg-darkest-gray`        | `#242423` | darkest gray               |
 
 ## Background Images
 Utility classes for background images use the `bg` notation. Illustrated patterns can be combined with the `.unl-bg-soft-light` class which applies a soft light background blend mode to the image and allows for the pattern to be placed over any background color.
@@ -144,9 +144,147 @@ Add a `box-shadow` to an element with `.unl-box-shadow`
 ## Colors
 
 ### Primary Brand Colors
+| Class               | Hex Color | Description          |
+|---------------------|-----------|----------------------|
+| `.unl-scarlet`      | `#d00000` | scarlet              |
+| `.unl-scarlet@dark` | `#d00000` | scarlet in dark mode |
+| `.unl-cream`        | `#fefdfa` | cream                |
+| `.unl-gray`         | `#c7c8ca` | gray                 |
+
 ### Secondary Brand Colors
+| Class                    | Hex Color | Description         |
+|--------------------------|-----------|---------------------|
+| `.unl-cerulean`          | `#42a7c6` | cerulean            |
+| `.unl-green`             | `#00784e` | green               |
+| `.unl-green@dark`        | `#00784e` | green in dark mode  |
+| `.unl-light-green`       | `#e7f1ea` | light green         |
+| `.unl-blue`              | `#007197` | blue                |
+| `.unl-blue@dark`         | `#007197` | blue in dark mode   |
+| `.unl-light-blue`        | `#e7f0f0` | light blue          |
+| `.unl-purple`            | `#b32d9c` | purple              |
+| `.unl-light-purple@dark` | `#b32d9c` | purple in dark mode |
+| `.unl-light-purple`      | `#f7eaf1` | light purple        |
+| `.unl-yellow`            | `#ffd74e` | yellow              |
+| `.unl-orange`            | `#f58a1f` | orange              |
+
 ### User Interface Brand Colors
+| Class                    | Hex Color | Description               |
+|--------------------------|-----------|---------------------------|
+| `.unl-lightest-gray`     | `#f6f6f5` | lightest gray             |
+| `.unl-lighter-gray`      | `#ebebea` | lighter gray              |
+| `.unl-light-gray`        | `#e3e3e2` | light gray                |
+| `.unl-dark-gray`         | `#6b6b68` | dark gray                 |
+| `.unl-dark-gray@dark`    | `#6b6b68` | dark gray in dark mode    |
+| `.unl-darker-gray`       | `#424240` | darker gray               |
+| `.unl-darker-gray@dark`  | `#424240` | darker gray in dark mode  |
+| `.unl-darkest-gray`      | `#242423` | darkest gray              |
+| `.unl-darkest-gray@dark` | `#242423` | darkest gray in dark mode |
+
 ### Color Variables
+| Variable Name                      | Light Mode Value        | Dark Mode Value        |
+|------------------------------------|-------------------------|------------------------|
+| `--bg-badge`                       | `#6b6b68`               | `#e3e3e2`              |
+| `--bg-body`                        | `#fefdfa`               | `#242423`              |
+| --bg-brand-alpha                   | `#d00000`               | `#d00000`              |
+| --bg-brand-light-zeta              | `#e7f1ea`               | `#00784e`              |
+| --bg-brand-light-eta               | `#e7f0f0`               | `#007197`              |
+| --bg-brand-light-theta             | `#f7eaf1`               | `#b32d9c`              |
+| --bg-btn-inverse-primary           | `#ebebea`               | `#ebebea`              |
+| --bg-btn-inverse-secondary         | `transparent`           | `transparent`          |
+| --bg-btn-inverse-tertiary          | `transparent`           | `transparent`          |
+| --bg-btn-primary                   | `#d00000`               | `#ebebea`              |
+| --bg-btn-primary-hover             | `#9d0000`               | `#ffffff`              |
+| --bg-btn-secondary                 | `#ffffff`               | `transparent`          |
+| --bg-btn-secondary-tertiary-hover  | `rgba(157,0,0,0.07)`    | `hsla(0,0%,100%,0.07)` |
+| --bg-btn-tertiary                  | `transparent`           | `transparent`          |
+| --bg-card                          | `#fefdfa                | `#393937               |
+| --bg-code                          | `rgba(0,0,0,0.05)`      | `hsla(0,0%,100%,0.1)`  |
+| --bg-dialog                        | `#ffffff`               | `#393937`              |
+| --bg-input                         | `#ffffff`               | `#1f1f1e`              |
+| --bg-input-disabled                | `#ebebea`               | `#424240`              |
+| --bg-input-group-addon             | `#f6f6f5`               | `#6b6b68`              |
+| --bg-inverse                       | `#424240`               | `#c7c8ca`              |
+| --bg-kbd                           | `#000000`               | `#000000`              |
+| --bg-light-gray                    | `#e3e3e2`               | `#333332`              |
+| --bg-lighter-gray                  | `#ebebea`               | `#2e2e2d`              |
+| --bg-lightest-gray                 | `#f6f6f5`               | `#292928`              |
+| --bg-mark                          | `#ffff00`               | `#ffff00`              |
+| --bg-modal-header                  | `#fefdfa`               | `#242423`              |
+| --bg-modal-wrapper                 | `#fefdfa`               | `#242423`              |
+| --bg-overlay-dark                  | `rgba(36,36,35,0.94)`   | `rgba(0,0,0,0.94)`     |
+| --bg-overlay-light                 | `hsla(45,67%,99%,0.94)` | `rgba(0,0,0,0.94)`     |
+| --bg-pre                           | `rgba(0,0,0,0.05)`      | `rgba(0,0,0,0.05)`     |
+| --bg-radio                         | `#424240`               | `#c7c8ca`              |
+| --bg-required                      | `transparent`           | `rgba(157,0,0,0.25)`   |
+| --bg-select-1                      | `#ffffff`               | `#1f1f1e`              |
+| --bg-select-2                      | `#ffffff`               | `#1f1f1e`              |
+| --bg-table-stripe                  | `#f6f6f5`               | `#242423`              |
+| --bg-tab-selected                  | `#ffffff`               | `#393937`              |
+| --bg-tabs-panel                    | `#ffffff`               | `#393937`              |
+| --bg-white                         | `#ffffff`               | `#393937`              |
+| --b                                | `#e3e3e2`               | `#424240`              |
+| --b-breadcrumb-arrow               | `#c7c8ca`               | `#c7c8ca`              |
+| --b-btn-primary                    | `#d00000`               | `#ebebea`              |
+| --b-btn-primary-hover              | `#9d0000`               | `#ffffff`              |
+| --b-btn-secondary                  | `currentColor`          | `currentColor`         |
+| --b-btn-tertiary                   | `transparent`           | `transparent`          |
+| --b-btn-inverse-primary            | `#ebebea`               | `#ebebea`              |
+| --b-btn-inverse-secondary          | `currentColor`          | `currentColor`         |
+| --b-btn-inverse-tertiary           | `transparent`           | `transparent`          |
+| --b-checkmark                      | `#424240`               | `#c7c8ca`              |
+| --b-fieldset                       | `#e3e3e2`               | `#c7c8ca`              |
+| --b-input                          | `#c7c8ca`               | `#6b6b68`              |
+| --b-input-checked                  | `#424240`               | `#c7c8ca`              |
+| --b-input-focus                    | `#007197`               | `#42a7c6`              |
+| --b-input-group-addon              | `#c7c8ca`               | `#6b6b68`              |
+| --b-input-hover                    | `#6b6b68`               | `#c7c8ca`              |
+| --b-light-gray                     | `#e3e3e2`               | `#424240`              |
+| --b-lighter-gray                   | `#ebebea`               | `#424240`              |
+| --b-lightest-gray                  | `#f6f6f5`               | `#424240`              |
+| --b-required                       | `transparent`           | `#9e0000`              |
+| --b-table                          | `#e3e3e2`               | `#424240`              |
+| --b-tab                            | `#e3e3e2`               | `#424240`              |
+| --b-tabs-panel                     | `#e3e3e2`               | `#424240`              |
+| --active                           | `#9d0000`               | `#a0d2e0`              |
+| --badge                            | `#fefdfa`               | `#242423`              |
+| --body                             | `#424240`               | `#c7c8ca`              |
+| --brand-alpha                      | `#d00000`               | `#f6f6f5`              |
+| --brand-zeta                       | `#00784e`               | `#e7f1ea`              |
+| --brand-eta                        | `#007197`               | `#e7f0f0`              |
+| --brand-theta                      | `#b32d9c`               | `#f7eaf1`              |
+| --brand-iota                       | `#ffd74e`               | `#ffd74e`              |
+| --brand-kappa                      | `#f58a1f`               | `#f58a1f`              |
+| --btn-inverse-primary              | `#d00000`               | `#d00000`              |
+| --btn-inverse-secondary            | `#ebebea`               | `#ebebea`              |
+| --btn-inverse-tertiary             | `#ebebea`               | `#ebebea`              |
+| --btn-primary                      | `#ffffff`               | `#d00000`              |
+| --btn-secondary                    | `#d00000`               | `#ebebea`              |
+| --btn-secondary-tertiary-hover     | `#9d0000`               | `#ffffff`              |
+| --btn-tertiary                     | `#d00000`               | `#ebebea`              |
+| --caption                          | `#242423`               | `#fefdfa`              |
+| --code                             | `#5c5c59`               | `#e1e2e3`              |
+| --dark-gray                        | `#6b6b68`               | `#e3e3e2`              |
+| --darker-gray                      | `#424240`               | `#ebebea`              |
+| --darkest-gray                     | `#242423`               | `#f6f6f5`              |
+| --figcaption                       | `#6b6b68`               | `#a4a4a1`              |
+| --focus-outline                    | `#007197`               | `#42a7c6`              |
+| --form-help                        | `#6b6b68`               | `#a4a4a1`              |
+| --heading                          | `#242423`               | `#fefdfa`              |
+| --hover                            | `#9d0000`               | `#a0d2e0`              |
+| --input-group-addon                | `#6b6b68`               | `#a4a4a1`              |
+| --inverse                          | `#fefdfa`               | `#242423`              |
+| --inverse-active                   | `#fefdfa`               | `#242423`              |
+| --inverse-hover                    | `#fefdfa`               | `#242423`              |
+| --inverse-link                     | `#fefdfa`               | `#242423`              |
+| --inverse-visited                  | `#fefdfa`               | `#242423`              |
+| --kbd                              | `#00ff00`               | `#00ff00`              |
+| --link                             | `#d00000`               | `#71bdd3`              |
+| --required                         | `#d00000`               | `#fefdfa`              |
+| --select                           | `#424240`               | `#c7c8ca`              |
+| --tab-selected                     | `#424240`               | `#c7c8ca`              |
+| --visited                          | `#9d0000`               | `#a0d2e0`              |
+
+
 
 ## Fonts
 | Class               | Description                |
