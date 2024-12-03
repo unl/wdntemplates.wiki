@@ -29,12 +29,29 @@ Media should be hosted on the unl.edu domain whenever possible (as opposed to [Y
 
 Button Toggles allow buttons to toggle other elements when clicked. This component is the base for that other components build off of.
 
-| Options  | Data Attribute | Description |
-| -------- | -------------- | ----------- |
-| Controls | `data-controls`  |  This will be the id of the element that we are going to toggle (required) |
-| Label On | `data-label-on` |  This will control the aria label for the button for when the element is off/collapsed, not needed if there is text inside the button |
-| Label Off | `data-label-off` |  This will control the aria label for the button for when the element is on/expanded, not needed if there is text inside the button |
-| Start Expanded | `data-start-expanded` | This will allow us to define the starting state of the toggle (defaults to true), this should be pared with the `hidden` attribute on the toggled element to avoid bad content paints before the javascript loads |
+| Options  | Data Attribute | Default value |Description |
+| -------- | -------------- | ----------- | ------ |
+| Controls | `data-controls`  | '' |This will be the id of the element that we are going to toggle (required) |
+| Label On | `data-label-on` | '' | This will control the aria label for the button for when the element is off/collapsed, not needed if there is text inside the button |
+| Label Off | `data-label-off` | '' | This will control the aria label for the button for when the element is on/expanded, not needed if there is text inside the button |
+| Start Expanded | `data-start-expanded` | 'true' | This will allow us to define the starting state of the toggle, this should be pared with the `hidden` attribute on the toggled element to avoid bad content paints before the javascript loads |
+
+| Events | Dispatches/Listens | Description |
+| ------ | ------------------ | ----------- |
+| `toggleButtonOn` | Dispatches | This event is dispatched when the button is toggled to the on/expanded state |
+| `toggleButtonOff` | Dispatches | This event is dispatched when the button is toggled to the off/collapsed state |
+| `toggleElementOn` | Dispatches | This event is dispatched when the element is toggled to the on/expanded state |
+| `toggleElementOff` | Dispatches | This event is dispatched when the element is toggled to the off/collapsed state |
+| `commandClose` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button off/collapsed |
+| `commandOpen` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button on/expanded |
+| `commandToggle` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button state |
+
+| Keys | Actions |
+| ---- | ------- |
+| `space` | Toggles the state |
+| `escape` | Tries to toggle off/collapsed |
+
+_These keys only work when focus is on the button_
 
 ```html
 <!-- Starting Expanded Example -->
