@@ -25,6 +25,66 @@ There are many things to consider when it comes to accessibility and media.
 
 Media should be hosted on the unl.edu domain whenever possible (as opposed to [YouTube](https://www.youtube.com/), etc.) to ensure that it is available to all visitors. Some locations such as China or K–12 schools will block popular media hosting platforms such as [YouTube](https://www.youtube.com/) or [Vimeo](https://vimeo.com/). To ensure that everyone who visits your site can watch media, please host the content on unl.edu. An easy solution for hosting media at UNL is [UNL MediaHub](http://mediahub.unl.edu/).
 
+# Button Toggles
+
+Button Toggles allow buttons to toggle other elements when clicked. This component is the base for that other components build off of.
+
+| Options  | Data Attribute | Description |
+| -------- | -------------- | ----------- |
+| Controls | `data-controls`  |  This will be the id of the element that we are going to toggle (required) |
+| Label On | `data-label-on` |  This will control the aria label for the button for when the element is off/collapsed, not needed if there is text inside the button |
+| Label Off | `data-label-off` |  This will control the aria label for the button for when the element is on/expanded, not needed if there is text inside the button |
+| Start Expanded | `data-start-expanded` | This will allow us to define the starting state of the toggle (defaults to true), this should be pared with the `hidden` attribute on the toggled element to avoid bad content paints before the javascript loads |
+
+```html
+<!-- Starting Expanded Example -->
+<div id="my-div">
+  My First Div
+</div>
+
+<button
+  class="dcf-btn-toggle dcf-btn dcf-btn-primary"
+  data-controls="my-div"
+  data-label-on="Open My First Div"
+  data-label-off="Close My First Div"
+  data-start-expanded="true"
+>
+  Toggle My First Div (Starts On)
+</button>
+
+<!-- This is only required once per page with button-toggles -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('button-toggles');
+  }, false);
+</script>
+```
+
+```html
+<!-- Starting Collapsed Example -->
+<div id="my-div-with-id" hidden>
+  My Second Div
+</div>
+
+<button
+  id="my-div-with-id-toggle-button"
+  class="dcf-btn-toggle dcf-btn dcf-btn-primary"
+  data-controls="my-div-with-id"
+  data-label-on="Open My Second Div"
+  data-label-off="Close My Second Div"
+  data-start-expanded="false"
+>
+  Toggle My Second Div (Starts Off)
+</button>
+
+<!-- This is only required once per page with button-toggles -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('button-toggles');
+  }, false);
+</script>
+```
+
 # Events
 Pulling data from the [UNL Events](https://events.unl.edu/) system is available with a number of widgets, each with their own styling and interactions.
 
