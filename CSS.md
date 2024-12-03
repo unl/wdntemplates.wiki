@@ -158,7 +158,7 @@ Add frames to an element.
 ## Heroes
 ### Legacy Hero
 Code for legacy hero:
-```
+```html
 <!-- InstanceBeginEditable name="hero" -->
 <div class="dcf-hero dcf-d-flex dcf-relative unl-hero-legacy unl-bg-darkest-gray">
 <!-- InstanceEndEditable -->
@@ -206,8 +206,24 @@ Code for legacy hero:
 ```
 
 ## Letter Spacing
+| Class       | Description                                       |
+|-------------|---------------------------------------------------|
+| `.unl-ls-0` | `letter-spacing: 0`                               |
+| `.unl-ls-1` | `letter-spacing: .01em`                           |
+| `.unl-ls-2` | `letter-spacing: .06em`                           |
+| `.unl-ls-3` | `letter-spacing: .1em`                            |
+| `.unl-ls-h` | slightly tighter letter-spacing to match headings |
 
 ## Scroll Animations
+| Class       | Description                                       |
+|-------------|---------------------------------------------------|
+| `.unl-scroll-fx-fade-in` | fade from `0` to `1` `opacity` when scrolled into viewport                               |
+| `.unl-scroll-fx-move-left` | move from right to left when scrolled into viewport                           |
+| `.unl-scroll-fx-move-right` | move from left to right when scrolled into viewport                           |
+| `.unl-scroll-fx-move-up` | move up when scrolled into viewport                            |
+| `.unl-scroll-fx-children-fade-in` | fade from `0` to `1` `opacity` all direct children when scrolled into viewport |
+
+All of the above classes [require additional JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#scroll-animations) to be included once on the page.
 
 # Print
 | Class               | Description               |
