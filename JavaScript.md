@@ -1,5 +1,5 @@
 Inline JavaScript, which is used for framework plugins and widgets (e.g., slideshows, events, tabs, etc.), should be wrapped in the following code:
-```
+```html
 <script>
   window.addEventListener('inlineJSReady', function() {
     // Your JavaScript goes here.
@@ -34,7 +34,7 @@ The `events` plugin provides a vertically rendered list of upcoming events. The 
 All of the events widgets are initialized via JavaScript with the `WDN.initializePlugin('plugin-name', {configuration object})` function. A JavaScript object can be passed as the second parameter to customize the widgets.
 
 For example, all of the widgets will use the main UNL calendar by default, but you can use your calendar by passing a `url` option in the configuration object (the second parameter of the `WDN.initializePlugin function)`. Note that the `url` option has to be the base URL for your calendar (use https://events.unl.edu/yourcalendar/ and not https://events.unl.edu/yourcalendar/upcoming). For example:
-```
+```html
 <script>
   window.addEventListener('inlineJSReady', function() {
     WDN.initializePlugin('events', {url: 'https://events.unl.edu/yourcalendar/', limit: 5});
@@ -48,7 +48,7 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 | `url`       | String   | `'https://events.unl.edu/'` | URL of the events calendar you'd like to pull from |
 | `container` | Selector | `'#monthwidget'`            | A CSS selector for loading the widget into         |  
 
-```
+```html
 <div id="monthwidget"></div>
 <script>
   window.addEventListener('inlineJSReady', function() {
@@ -65,7 +65,8 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 | `container` | Selector | `'#wdn_calendarDisplay'`    | A CSS selector for loading the widget into                  |
 | `limit `    | Integer  | `10`                        | Maximum number of upcoming events to show                   |
 | `rooms `    | Boolean  | `false `                    | A flag to designate if event location rooms should be shown |
-```
+
+```html
 <div id="events"></div>
 <script>
   window.addEventListener('inlineJSReady', function() {
@@ -82,7 +83,8 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 | `container` | Selector | `'#events-band'`            | A CSS selector for loading the widget into                  |
 | `limit `    | Integer  | `10`                        | Maximum number of upcoming events to show                   |
 | `rooms `    | Boolean  | `false `                    | A flag to designate if event location rooms should be shown |
-```
+
+```html
 <div id="events-band"></div>
 <script>
   window.addEventListener('inlineJSReady', function() {
@@ -93,7 +95,8 @@ For example, all of the widgets will use the main UNL calendar by default, but y
 
 # Extended Fonts
 To load the optional brand serif font (Source Serif), apply the `unl-font-serif` class to desired text, then add this snippet of JavaScript to either your page or your site's JavaScript:
-```
+
+```html
 <script>
   window.addEventListener('inlineJSReady', function() {
     WDN.initializePlugin('font-serif');
@@ -103,7 +106,8 @@ To load the optional brand serif font (Source Serif), apply the `unl-font-serif`
 
 # GSAP
 Framework animations use [GreenSock Animation Platform](https://greensock.com/docs/) (GSAP) version 3.x. You can use framework classes for [scroll animations](https://wdn.unl.edu/documentation/5.0/css/unl-specific#scroll-animations) or create your own custom animations by beginning with the following JavaScript:
-```
+
+```html
 <script>
   window.addEventListener('DOMContentLoaded', function() {
     require(['plugins/gsap/gsap.min'], function() {
@@ -113,12 +117,24 @@ Framework animations use [GreenSock Animation Platform](https://greensock.com/do
 </script>
 ```
 
+# Scroll Animations
+Pair the following JavaScript with [CSS classes](https://github.com/unl/wdntemplates/wiki/CSS#scroll-animations) to animate elements on page scroll.
+
+```html
+<script>
+  window.addEventListener('DOMContentLoaded', function() {
+    WDN.initializePlugin('scroll-animations');
+  }, false);
+</script>
+```
+
 # Using RequireJS and jQuery
 The UNLedu framework uses a tool called [RequireJS](http://www.requirejs.org/) to load JavaScript libraries and dependencies. This guide will walk you through some RequireJS basics, including how to load JavaScript dependencies safely. At first glance, this might seem needlessly complex, but it is actually pretty simple. RequireJS has some great [documentation](http://www.requirejs.org/docs/api.html) on how to use it. We won’t dive into the details here, only the basics.
 
 ## Loading jQuery
 Simply use the `require` function. The first parameter should be an array of dependencies, and the second parameter should be an anonymous function to run after the dependencies have loaded. The parameters for the anonymous function are mapped to the first parameter of the require function.
-```
+
+```javascript
 require(['jquery'], function($) {
     //place any code that relies on $ here
 });
@@ -126,7 +142,8 @@ require(['jquery'], function($) {
 
 ## Loading Multiple and Custom Libraries
 See the loading jQuery example for details on how the require function works
-```
+
+```javascript
 require(['absolute path to library', 'jquery'], function(loadedLib, $) {
     //place any code that relies on $ and loadedLib here
 });
@@ -134,7 +151,8 @@ require(['absolute path to library', 'jquery'], function(loadedLib, $) {
 
 ## Configuring RequireJS
 So now that you're convinced that RequireJS is awesome, let's cover how to configure it to work with your dependencies that are not a part of the framework. By default, we set the baseUrl configuration value to the base JavaScript directory for framework bundled dependencies. It should be no surprise that this won't work for module dependencies that you want to host in your own directory structure. To work around this, you should set a paths configuration value for each local dependency.
-```
+
+```javascript
 require.config({
     paths: {
     "local-module-name": "url/to/local-module-name"
@@ -147,7 +165,7 @@ If your website or project has a lot of javascript dependencies, it might be wor
 While many JavaScript plugins and modules are adopting AMD loaders, there is a chance you will come across something that still uses the old way of relying on variables in the global scope. We’ve prepared a common jQuery dependency wrapper that can be put around these scripts so they work with the module loader.
 
 **header:**
-```
+```javascript
 (function(factory) {
     if (typeof define === 'function' && define.amd) {
     // AMD
@@ -161,6 +179,6 @@ While many JavaScript plugins and modules are adopting AMD loaders, there is a c
 }(function(jQuery) {
 ```
 **footer:**
-```
+```javascript
 }));
 ```
