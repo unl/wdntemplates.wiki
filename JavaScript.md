@@ -27,7 +27,7 @@ Media should be hosted on the unl.edu domain whenever possible (as opposed to [Y
 
 # Button Toggles
 
-Button Toggles allow buttons to toggle other elements when clicked. This component is the base for that other components build off of.
+Button Toggles allow buttons to toggle other elements when clicked. This component is the base for other components. This component rely on specific CSS classes and does have CSS animations that you will be affected during the toggling.
 
 | Options  | Data Attribute | Default value |Description |
 | -------- | -------------- | ----------- | ------ |
