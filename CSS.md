@@ -8,7 +8,7 @@ The wrapper object applies left and right padding to the page to provide adequat
 ## Bleed
 `.dcf-bleed`
 
-The bleed object forces content to extend beyond the confines of the [wrapper object](), filling the browser viewport.
+The bleed object forces content to extend beyond the confines of the [wrapper object](https://github.com/unl/wdntemplates/wiki/CSS#wrapper), filling the browser viewport.
 
 ## Grids
 `.dcf-grid`
