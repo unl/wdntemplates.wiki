@@ -2,8 +2,16 @@ Element styles are applied directly to an [element](https://github.com/unl/wdnte
 
 # UNL-Specific Classes
 
+## Background Blend Modes
+Utility classes to apply `background-blend-mode` to elements.
+
+| Class                | Description                         |
+|----------------------|-------------------------------------|
+| `.unl-bg-multiply`   | `background-blend-mode: multiply`   |
+| `.unl-bg-soft-light` | `background-blend-mode: soft-light` |
+
 ## Background Colors
-Utility classes for background colors use the bg notation.
+Utility classes for background colors use the `bg` notation.
 
 ### Primary Brand Background Colors
 | Class                | Hex Color | Description        |
