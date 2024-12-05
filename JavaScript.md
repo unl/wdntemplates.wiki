@@ -344,6 +344,68 @@ Framework animations use [GreenSock Animation Platform](https://greensock.com/do
 </script>
 ```
 
+# Popup
+
+Popups are similar to some frameworks tooltips or the native browser popovers. This component will display a block of html relative to a button. This component is build off of the toggle button component. This component rely on specific CSS classes and does have CSS animations that will take place during the toggling.
+
+This component is baked into the WDN framework since it is almost always loaded on every page for the visit/apply/give buttons. As a result the plugin for this component does not need to initialized manually since it will automatically be loaded on page load.
+
+The popup will close if you click outside the popup element's area. Only one popup can be open at a time. This component can be nested so you can have popups inside other popups.
+
+| Options  | Data Attribute | Default value | Available values |Description |
+| -------- | -------------- | ----------- | ------ | ------ |
+| Position | `data-position` | `'bottom'` | `bottom`, `top`, `left`, `right` | This controls which direction the popup will open relative to the button |
+| Alignment | `data-alignment` | `'center'` | `start`, `center`, `end` | This controls the alignment of the popup will open relative to the button |
+| Point | `data-point` | `'false'` | | This controls whether the popup has a point on it or not |
+| Hover | `data-hover` | `'false'` | | This controls whether hovering the mouse over the button will open the popup |
+
+| Events | Dispatches/Listens | Description |
+| ------ | ------------------ | ----------- |
+| `toggleButtonOn` | Dispatches | This event is dispatched when the button is toggled to the on/expanded state |
+| `toggleButtonOff` | Dispatches | This event is dispatched when the button is toggled to the off/collapsed state |
+| `toggleElementOn` | Dispatches | This event is dispatched when the element is toggled to the on/expanded state |
+| `toggleElementOff` | Dispatches | This event is dispatched when the element is toggled to the off/collapsed state |
+| `commandClose` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button off/collapsed |
+| `commandOpen` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button on/expanded |
+| `commandToggle` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button state |
+| `popupOpen` | Dispatches | When the popup opens this event will dispatch |
+
+| Keys | Actions |
+| ---- | ------- |
+| `space` | Toggles the state |
+| `escape` | Tries to toggle off/collapsed |
+
+_These keys only work when focus is on the button_
+
+```html
+<!-- Popup Example With Data Attributes -->
+<div class="dcf-popup" data-position="top" data-alignment="center" data-point="true">
+  <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-popup">Open Popup Top and Center</button>
+  <div class="dcf-popup-content unl-bg-cerulean dcf-rounded dcf-p-3">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean luctus hendrerit urna quis pellentesque. Aenean tempor est commodo nisi gravida interdum.
+  </div>
+</div>
+
+<!-- Popup Example With Close Button -->
+<div class="dcf-popup">
+  <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-popup">Open Popup With Close Button</button>
+  <div class="dcf-popup-content unl-bg-cerulean dcf-rounded dcf-p-3">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean luctus hendrerit urna quis pellentesque. Aenean tempor est commodo nisi gravida interdum.
+    <button class="dcf-btn dcf-btn-primary dcf-btn-close-popup">Close Popup</button>
+  </div>
+</div>
+
+<!-- Popup Example With Hover-->
+<div class="dcf-popup dcf-mt-6" data-hover="true">
+  <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-popup">Open Popup Hover</button>
+  <div class="dcf-popup-content unl-bg-cerulean dcf-rounded dcf-p-3">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean luctus hendrerit urna quis pellentesque. Aenean tempor est commodo nisi gravida interdum.
+    <button class="dcf-btn dcf-btn-primary dcf-btn-close-popup">Close Popup</button>
+  </div>
+</div>
+```
+
+
 # Scroll Animations
 Pair the following JavaScript with [CSS classes](https://github.com/unl/wdntemplates/wiki/CSS#scroll-animations) to animate elements on page scroll.
 
