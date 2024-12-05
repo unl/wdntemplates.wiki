@@ -27,7 +27,7 @@ Media should be hosted on the unl.edu domain whenever possible (as opposed to [Y
 
 # Button Toggles
 
-Button Toggles allow buttons to toggle other elements when clicked. This component is the base for other components. This component rely on specific CSS classes and does have CSS animations that you will be affected during the toggling.
+Button Toggles allow buttons to toggle other elements when clicked. This component is the base for other components. This component rely on specific CSS classes and does have CSS animations that will take place during the toggling.
 
 | Options  | Data Attribute | Default value |Description |
 | -------- | -------------- | ----------- | ------ |
@@ -104,7 +104,31 @@ _These keys only work when focus is on the button_
 
 # Collapsible Field Set
 
-Collapsible field set's are field sets that can be collapsed.
+Collapsible field set's are field sets that can be collapsed. This will add a toggle button in the legend and allow the contents within the field set to be collapsible. This component builds on the button toggles component. This component rely on specific CSS classes and does have CSS animations that will take place during the toggling.
+
+Items inside the fieldset tag will be moved into an internal div tag which is used for the collapsing of the content. This will result in event listeners and other javascript variables to not work since the original elements would be deleted. As a result there is a `fieldsetReady` event that is fired after this process takes place, so any event listeners or variables will need to be re-created after the event has been dispatched.
+
+| Options  | Data Attribute | Default value |Description |
+| -------- | -------------- | ----------- | ------ |
+| Start Expanded | `data-start-expanded` | `'true'` | This will allow us to define the starting state of the toggle, this should be pared with the `hidden` attribute on the toggled element to avoid bad content paints before the javascript loads |
+
+| Events | Dispatches/Listens | Description |
+| ------ | ------------------ | ----------- |
+| `toggleButtonOn` | Dispatches | This event is dispatched when the button is toggled to the on/expanded state |
+| `toggleButtonOff` | Dispatches | This event is dispatched when the button is toggled to the off/collapsed state |
+| `toggleElementOn` | Dispatches | This event is dispatched when the element is toggled to the on/expanded state |
+| `toggleElementOff` | Dispatches | This event is dispatched when the element is toggled to the off/collapsed state |
+| `commandClose` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button off/collapsed |
+| `commandOpen` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button on/expanded |
+| `commandToggle` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button state |
+| `fieldsetReady` | Dispatches | Once the fieldset is ready and initialized this event will be dispatched |
+
+| Keys | Actions |
+| ---- | ------- |
+| `space` | Toggles the state |
+| `escape` | Tries to toggle off/collapsed |
+
+_These keys only work when focus is on the button_
 
 ```html
 <!-- Starts Expanded Example -->
