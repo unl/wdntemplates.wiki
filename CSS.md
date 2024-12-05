@@ -352,7 +352,7 @@ Indicate that an adjacent form input is required to submit the form.
 
 Wrap a checkbox or radio input and label pair for consistent cross-browser styling.
 
-Unless you are using an input group with a button, labels should be placed [above the corresponding text fields](https://www.nngroup.com/articles/form-design-white-space/). Form fields and buttons should be presented in a [left-aligned, single column layout](https://www.nngroup.com/articles/web-form-design/) so users aren't required to visually reorient themselves when scanning the form.
+Unless you are using an [input group with a button](https://github.com/unl/wdntemplates/wiki/CSS#input-groups-with-a-button), labels should be placed [above the corresponding text fields](https://www.nngroup.com/articles/form-design-white-space/). Form fields and buttons should be presented in a [left-aligned, single column layout](https://www.nngroup.com/articles/web-form-design/) so users aren't required to visually reorient themselves when scanning the form.
 
 Use of [Reset and Cancel buttons](https://www.nngroup.com/articles/reset-and-cancel-buttons/) is discouraged.
 
@@ -421,7 +421,56 @@ This button toggles a modal. Its `data-toggles-modal` attribute value should mat
 
 This button is located in the modal content and closes the currently open modal.
 
+While developers can – and should – add classes to style modals as needed, at a minimum, a modal requires the following markup for functionality:
+
+```html
+<button class="dcf-btn-toggle-modal" data-toggles-modal="my-unique-modal-id" type="button" disabled>Toggle Modal</button>
+<div class="dcf-modal" id="my-unique-modal-id" hidden>
+  <div class="dcf-modal-wrapper">
+    <div class="dcf-modal-header">
+      <h2>Your modal heading</h2>
+      <button class="dcf-btn-close-modal">Close</button>
+    </div>
+    <div class="dcf-modal-content">
+      <!-- Modal content goes here -->
+    </div>
+  </div>
+</div>
+```
+
+If a modal contains a video, the video will automatically pause playback when the modal is closed.
+
 ## Notices
+`.dcf-notice`
+
+This includes styles common to all notices and requires one of the following modifier classes to fully style a notice.
+
+`.dcf-notice-info`
+
+This notice is for general informational content.
+
+`.dcf-notice-success`
+
+This notice signals completion of a successful action to a user.
+
+`.dcf-notice-warning`
+
+This notice should be used to warn users to proceed with caution.
+
+`.dcf-notice-danger`
+
+This notice indicates an error or dangerous content.
+
+By default `.dcf-header` and `.dcf-main` don’t have `position: relative` set so the overlay notices just appear at the top of the page. To reproduce: add the code to a notice
+
+`data-overlay="dcf-header"`
+
+This notice overlays the header.
+
+`data-overlay="dcf-main"`
+
+This notice overlays the main content.
+
 ## Pagination
 ## Popups
 ## Slideshows
