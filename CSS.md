@@ -364,12 +364,63 @@ Use of [Reset and Cancel buttons](https://www.nngroup.com/articles/reset-and-can
 A subhead is smaller and slightly lighter in appearance than a heading.
 
 ## Input Groups
+`.dcf-input-group`
+
+An input group prepends or appends text or a button to a text input. The form label must be placed outside of the input group. It can be vertically aligned with the input group by adding `.dcf-flex` and `.dcf-ai-center` to the input group’s parent element.
+
 ### Input Groups With Add-ons
+`.dcf-input-group-addon`
+
+An add-on provides additional context for a text input in a form. It can be placed before and/or after the text input.
+
 ### Input Groups With A Button
+If a form consists of a single field and button, consider using an input group for a more compact layout.
+
+```html
+<label for="dcf-input-group-button-input">Label</label>
+<div class="dcf-input-group">
+  <input id="dcf-input-group-button-input">
+  <button class="dcf-btn dcf-btn-primary" type="submit">Submit</button>
+</div>
+```
+
 ## Lists
-### Inline Lists
+
 ### Bare Lists
+`.dcf-list-bare`
+
+This removes the left padding from a list and removes numbers from ordered lists or bullets from unordered lists.
+
+### Inline Lists
+`.dcf-list-inline`
+
+Change the display of list items to `inline-block` and add right margin to all but the last list item.
+
 ## Modals
+`.dcf-modal`
+
+Each modal requires a unique `id` which must also match the value of the `data-opens-modal` attribute of any button(s) that will open the modal. This also functions as the overlay background of the open modal.
+
+`.dcf-modal-wrapper`
+
+This wrapper includes the modal header and modal content and excludes the modal overlay background.
+
+`.dcf-modal-header`
+
+The header contains the modal’s heading and the button to close the modal.
+
+`.dcf-modal-content`
+
+Modal content should be placed inside this `<div>`.
+
+`.dcf-btn-toggle-modal`
+
+This button toggles a modal. Its `data-toggles-modal` attribute value should match the `id` of the target modal to toggle. The `disabled` attribute must be included. If the JavaScript fails to load, modals are inoperable and the disabled attribute conveys to users the button’s disabled state. If/when the JavaScript loads, it will remove the disabled attribute.
+
+`.dcf-btn-close-modal`
+
+This button is located in the modal content and closes the currently open modal.
+
 ## Notices
 ## Pagination
 ## Popups
