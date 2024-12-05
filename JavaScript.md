@@ -405,7 +405,6 @@ _These keys only work when focus is on the button_
 </div>
 ```
 
-
 # Scroll Animations
 Pair the following JavaScript with [CSS classes](https://github.com/unl/wdntemplates/wiki/CSS#scroll-animations) to animate elements on page scroll.
 
@@ -413,6 +412,39 @@ Pair the following JavaScript with [CSS classes](https://github.com/unl/wdntempl
 <script>
   window.addEventListener('DOMContentLoaded', function() {
     WDN.initializePlugin('scroll-animations');
+  }, false);
+</script>
+```
+
+# Search Selects
+
+Search selects is a simplified term for multi-select combo boxes. This component is a wrapper around a normal select tag which makes it a little more user friendly and makes multi-selects actually nice to use. In the past we used select2 in place of this but that has limitations like bad UI/UX in dark mode. This component rely on specific CSS classes and does have CSS animations that will take place during the use.
+
+The original select element should have the `hidden` attribute since a whole new set of elements will be appended after it. If the `hidden` attribute is not set then you will see two selects (the original and the `dcf-search-select`).
+
+The user can type in the combobox to search for an item to select. Adding the `multiple` attribute to the original select will allow the user to select multiple items. The `disabled` and `readonly` attributes will be transferred over to the search select. If the page loads with options selected in the original select those will be transferred over to the search select.
+
+Any selections in the search select will be synced with the search so no additional logic is needed when submitting the form, as long as the original select works then the search select should too.
+
+```html
+<form class="dcf-form">
+  <div class="dcf-form-group">
+    <label for="ice-cream-flavors">Ice Cream Flavors</label>
+    <select id="ice-cream-flavors" name="ice_cream_flavors[]" multiple hidden class="dcf-search-select">
+      <option value="Vanilla">Vanilla</option>
+      <option value="Chocolate">Chocolate</option>
+      <option value="Coffee">Coffee</option>
+      <option value="Strawberry">Strawberry</option>
+      <option value="Pistachio">Pistachio</option>
+      <option value="Butter Pecan">Butter Pecan</option>
+    </select>
+  </div>
+</form>
+
+<!-- This is only required once per page with a search-select -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('search-selects');
   }, false);
 </script>
 ```
