@@ -166,6 +166,7 @@ Use this modifier for a badge with pill shape.
 Like [inline quotes](https://github.com/unl/wdntemplates/wiki/HTML-Elements#quotes) (`<q>`), the blockquote component automatically adds quotation marks—no need to add your own.
 
 `.dcf-attribution`
+
 To attribute the source of a quote, put the attribution in a `<footer>` element with the `dcf-attribution` class. It will automatically prepend an em dash (`&mdash;`) followed by a thin space (`&thinsp;`). If the attribution source comes from a creative work, it should be cited using the `<cite>` element and italicized with the `<i>` element to visually offset the title of the work from the rest of the attribution.
 
 ## Buttons
