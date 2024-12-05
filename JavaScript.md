@@ -291,9 +291,42 @@ _These keys only work when focus is on the button_
   </figcaption>
 </figure>
 
+<!-- This is only required once per page with figcaption toggles -->
 <script>
   window.addEventListener('inlineJSReady', function() {
     WDN.initializePlugin('figcaption-toggles');
+  }, false);
+</script>
+```
+
+# Gallery
+
+Gallery is way to showcase images on a page. Added the `dcf-gallery-img` will allow the action of click on the image to open a modal with a carousel of other images to click through. This component builds off the modal component.
+
+| Options  | Data Attribute | Default value |Description |
+| -------- | -------------- | ----------- | ------ |
+| Cutline | `data-cutline` | `''` | This will display a formatted cutline on image in the modal |
+| Credit | `data-credit` | `''` | This will display formatted credit text on image in the modal |
+
+```html
+<!-- Gallery Example -->
+<img class="dcf-gallery-img" src="/images/test_320.jpg" alt="Placeholder image." data-cutline="Cras justo odio, dapibus ac facilisis in, egestas eget quam." data-credit="Photo by Jane Doe">
+<img class="dcf-gallery-img" src="/images/test_480.jpg" alt="Placeholder image.">
+<img class="dcf-gallery-img" src="/images/test_600.jpg" alt="Placeholder image.">
+<img class="dcf-gallery-img" src="/images/test_768.jpg" alt="Placeholder image." data-cutline="asdasdada" data-credit="asdasdad">
+<img class="dcf-gallery-img" src="/images/test_1040.jpg" alt="Placeholder image.">
+<img class="dcf-gallery-img" src="/images/test_320.jpg" alt="Placeholder image.">
+<img class="dcf-gallery-img" src="/images/test_480.jpg" alt="Placeholder image." data-cutline="asdasdada" data-credit="asdasdad">
+<img class="dcf-gallery-img" src="/images/test_600.jpg" alt="Placeholder image.">
+<img class="dcf-gallery-img" src="/images/test_768.jpg" alt="Placeholder image.">
+<img class="dcf-gallery-img" src="/images/test_1040.jpg" alt="Placeholder image." data-cutline="asdasdada" data-credit="asdasdad">
+<img class="dcf-gallery-img" src="/images/test_320.jpg" alt="Placeholder image.">
+<img class="dcf-gallery-img" src="/images/test_480.jpg" alt="Placeholder image.">
+
+<!-- This is only required once per page with a gallery -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+      WDN.initializePlugin('gallery');
   }, false);
 </script>
 ```
