@@ -130,7 +130,7 @@ Collapsible field set's are field sets that can be collapsed.
 ```
 
 ```html
-</form>
+<form class="dcf-form">
   <fieldset class="dcf-collapsible-fieldset" data-start-expanded="false" hidden>
     <legend>Checkboxes (Starts collapsed)</legend>
     <div class="dcf-input-checkbox">
