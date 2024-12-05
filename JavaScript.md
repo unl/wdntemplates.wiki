@@ -107,6 +107,7 @@ _These keys only work when focus is on the button_
 Collapsible field set's are field sets that can be collapsed.
 
 ```html
+<!-- Starts Expanded Example -->
 <form class="dcf-form">
   <fieldset class="dcf-collapsible-fieldset">
     <legend>Checkboxes</legend>
@@ -130,6 +131,7 @@ Collapsible field set's are field sets that can be collapsed.
 ```
 
 ```html
+<!-- Starts Collapsed Example -->
 <form class="dcf-form">
   <fieldset class="dcf-collapsible-fieldset" data-start-expanded="false" hidden>
     <legend>Checkboxes (Starts collapsed)</legend>
