@@ -264,12 +264,105 @@ Style a radio input like a button inside a button group.
 ```
 
 ## Cards
+`.dcf-card`
+
+A card is a commonly-used design pattern that groups related content in a container that resembles a physical playing card.
+
+`.dcf-card-block`
+The card block provides padding for text inside the card. Card contents that need to span the full width (like an image) should be placed outside of the card block.
+
+Optionally, a card can be turned into a link. However, there are usability and accessibility issues with simply wrapping a card with an `<a>`. Instead, use the following classes and JavaScript to enable this functionality.
+
+`.dcf-card-as-link`
+
+Add to a card to turn the whole card into a link.
+
+`.dcf-card-link`
+
+The card needs a link defined to be used for the whole card. Apply this class to your source link.
+
+```html
+<div class="dcf-card dcf-card-as-link dcf-d-flex dcf-flex-col dcf-bg-white">
+  <div class="dcf-card-block dcf-2nd">
+    <h3 class="dcf-txt-h4">Example Card</h3>
+    <p>Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>
+    <a class="dcf-card-link dcf-btn dcf-btn-primary" href="https://www.unl.edu">Go to Home Page</a>
+  </div>
+  <img class="dcf-1st" src="https://via.placeholder.com/800x600" alt="Placeholder image.">
+</div>
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('card-as-link');
+  }, false);
+</script>
+```
+
 ## Code
+`.dcf-pre`
+
+Retain code styling for multiple lines of code wrapped with `<pre>` [element](https://github.com/unl/wdntemplates/wiki/HTML-Elements#code).
+
 ## Datepickers
+`.dcf-datepicker`
+
+This class is applied to the wrapper `<div>` and is what the JavaScript targets to add functionality.
+
+```html
+<form class="dcf-form" action="#" method="get">
+  <div class="dcf-datepicker">
+    <label for="sample-date">Date 2</label>
+    <input id="sample-date" type="text" name="sample-date">
+  </div>
+</form>
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('datepickers');
+  }, false);
+</script>
+```
+
 ## Figures
+`.dcf-figcaption`
+Figures do not require any additional classes, but `.dcf-figcaption` provides consistent styles for the `<figcaption>`. It reduces the `font-size` and lightens the text to help distinguish it from body copy. Use utility classes to add margins or padding as needed by the content in your `<figure>`.
+
 ## Forms
+`.dcf-form`
+
+Style a form and its children.
+
+`.dcf-form-group`
+
+Wrap groups of form elements (such as a label and input pair) to visually offset them from other form elements.
+
+`.dcf-form-controls-inline`
+
+At the small breakpoint, display labels and form controls inline (as space allows) instead of stacked.
+
+`.dcf-form-help`
+
+Formats help/description text that displays adjacent to a form element.
+
+`.dcf-required`
+
+Indicate that an adjacent form input is required to submit the form.
+
+`.dcf-input-checkbox`
+
+`.dcf-input-radio`
+
+Wrap a checkbox or radio input and label pair for consistent cross-browser styling.
+
+Unless you are using an input group with a button, labels should be placed [above the corresponding text fields](https://www.nngroup.com/articles/form-design-white-space/). Form fields and buttons should be presented in a [left-aligned, single column layout](https://www.nngroup.com/articles/web-form-design/) so users aren't required to visually reorient themselves when scanning the form.
+
+Use of [Reset and Cancel buttons](https://www.nngroup.com/articles/reset-and-cancel-buttons/) is discouraged.
+
 ## Headings
+
 ### Subheads
+`.dcf-subhead`
+
+A subhead is smaller and slightly lighter in appearance than a heading.
+
 ## Input Groups
 ### Input Groups With Add-ons
 ### Input Groups With A Button
