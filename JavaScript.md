@@ -102,6 +102,56 @@ _These keys only work when focus is on the button_
 </script>
 ```
 
+# Collapsible Field Set
+
+Collapsible field set's are field sets that can be collapsed.
+
+```html
+<form class="dcf-form">
+  <fieldset class="dcf-collapsible-fieldset">
+    <legend>Checkboxes</legend>
+    <div class="dcf-input-checkbox">
+      <input id="dcf-components-form-checkbox1A" type="checkbox" value="0">
+      <label for="dcf-components-form-checkbox1A">Checkbox 1</label>
+    </div>
+    <div class="dcf-input-checkbox">
+      <input id="dcf-components-form-checkbox2A" type="checkbox" value="1">
+      <label for="dcf-components-form-checkbox2A">Checkbox 2</label>
+    </div>
+  </fieldset>
+</form>
+
+<!-- This is only required once per page with collapsible fieldset -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('collapsible-fieldsets');
+  }, false);
+</script>
+```
+
+```html
+</form>
+  <fieldset class="dcf-collapsible-fieldset" data-start-expanded="false" hidden>
+    <legend>Checkboxes (Starts collapsed)</legend>
+    <div class="dcf-input-checkbox">
+      <input id="dcf-components-form-checkbox1B" type="checkbox" value="0">
+      <label for="dcf-components-form-checkbox1B">Checkbox 1</label>
+    </div>
+    <div class="dcf-input-checkbox">
+      <input id="dcf-components-form-checkbox2B" type="checkbox" value="1">
+      <label for="dcf-components-form-checkbox2B">Checkbox 2</label>
+    </div>
+  </fieldset>
+</form>
+
+<!-- This is only required once per page with collapsible fieldset -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('collapsible-fieldsets');
+  }, false);
+</script>
+```
+
 # Events
 Pulling data from the [UNL Events](https://events.unl.edu/) system is available with a number of widgets, each with their own styling and interactions.
 
