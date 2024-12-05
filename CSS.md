@@ -170,17 +170,99 @@ Like [inline quotes](https://github.com/unl/wdntemplates/wiki/HTML-Elements#quot
 To attribute the source of a quote, put the attribution in a `<footer>` element with the `dcf-attribution` class. It will automatically prepend an em dash (`&mdash;`) followed by a thin space (`&thinsp;`). If the attribution source comes from a creative work, it should be cited using the `<cite>` element and italicized with the `<i>` element to visually offset the title of the work from the rest of the attribution.
 
 ## Buttons
+Buttons include the `<button>` element, as well as form inputs (`type="button"` and `type="submit"`) and links styled to appear as buttons.
+
+`.dcf-btn`
+
+This includes styles common to all buttons and requires the addition of one of the following modifier classes to fully style a button.
+
 ### Primary Buttons
+`.dcf-btn-primary`
+
+Use the primary modifier to give standard emphasis to a button.
+
 ### Secondary Buttons
+`.dcf-btn-secondary`
+
+Visually de-emphasize buttons by using the secondary modifier.
+
 ### Tertiary Buttons
+`.dcf-btn-tertiary`
+
+Visually de-emphasize buttons by using the tertiary modifier.
+
 ### Inverse Primary Buttons
+`.dcf-btn-inverse-primary`
+
+Use the inverse primary modifier to give standard emphasis to a button on a dark background.
+
 ### Inverse Secondary Buttons
+`.dcf-btn-inverse-secondary`
+
+Visually de-emphasize buttons on a dark background by using the inverse secondary modifier.
+
 ### Inverse Tertiary Buttons
-### Button State: Active
-### Button State: Disabled
+`.dcf-btn-inverse-tertiary`
+
+Visually de-emphasize buttons on a dark background by using the inverse tertiary modifier.
+
 ### Buttons With Icons
+`.dcf-btn-icon`
+
+Button with an icon
+
+```html
+<div class="dcf-d-flex dcf-flex-wrap dcf-gap-2">
+  <button class="dcf-btn dcf-btn-primary dcf-btn-icon" type="button">Primary Button
+    <svg class="dcf-fill-current" aria-hidden="true" focusable="false" height="16" width="16" viewBox="0 0 48 48">
+      <path d="M18 36a17.9 17.9 0 0 0 11.27-4l15.31 15.41a2 2 0 0 0 2.84-2.82L32.08 29.18A18 18 0 1 0 18 36zm0-32A14 14 0 1 1 4 18 14 14 0 0 1 18 4z"></path>
+    </svg>
+  </button>
+  <button class="dcf-btn dcf-btn-secondary dcf-btn-icon" type="button">Secondary Button
+    <svg class="dcf-fill-current" aria-hidden="true" focusable="false" height="16" width="16" viewBox="0 0 48 48">
+      <path d="M18 36a17.9 17.9 0 0 0 11.27-4l15.31 15.41a2 2 0 0 0 2.84-2.82L32.08 29.18A18 18 0 1 0 18 36zm0-32A14 14 0 1 1 4 18 14 14 0 0 1 18 4z"></path>
+    </svg>
+  </button>
+  <button class="dcf-btn dcf-btn-tertiary dcf-btn-icon" type="button">Tertiary Button
+    <svg class="dcf-fill-current" aria-hidden="true" focusable="false" height="16" width="16" viewBox="0 0 48 48">
+      <path d="M18 36a17.9 17.9 0 0 0 11.27-4l15.31 15.41a2 2 0 0 0 2.84-2.82L32.08 29.18A18 18 0 1 0 18 36zm0-32A14 14 0 1 1 4 18 14 14 0 0 1 18 4z"></path>
+    </svg>
+  </button>
+</div>
+```
+
 ### Button Groups
+`.dcf-btn-group`
+
+Group two or more buttons together.
+
 ### Switch Buttons
+`.dcf-input-switch`
+
+Style a radio input like a button inside a button group.
+
+```html
+<form class="dcf-form" action="?" method="post">
+  <fieldset class="dcf-m-0 dcf-p-0 dcf-b-0">
+    <legend class="dcf-legend">Campus</legend>
+    <div class="dcf-form-group dcf-d-inline-flex dcf-flex-nowrap dcf-p-1 dcf-rounded dcf-b-1 dcf-b-solid unl-b-light-gray">
+      <div class="dcf-input-switch">
+        <input id="campus-city" name="campus" type="radio" value="city" checked>
+        <label for="campus-city">City</label>
+      </div>
+      <div class="dcf-input-switch">
+        <input id="campus-east" name="campus" type="radio" value="east">
+        <label for="campus-east">East</label>
+      </div>
+      <div class="dcf-input-switch">
+        <input id="campus-innovation" name="campus" type="radio" value="innovation">
+        <label for="campus-innovation">Innovation</label>
+      </div>
+    </div>
+  </fieldset>
+</form>
+```
+
 ## Cards
 ## Code
 ## Datepickers
