@@ -368,7 +368,7 @@ The popup will close if you click outside the popup element's area. Only one pop
 | `commandClose` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button off/collapsed |
 | `commandOpen` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button on/expanded |
 | `commandToggle` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button state |
-| `popupOpen` | Dispatches | When the popup opens this event will dispatch |
+| `popupOpen` | Dispatches | When the popup opens this event will dispatch, this is needed due to the extra logic involved with popups closing other popups |
 
 | Keys | Actions |
 | ---- | ------- |
