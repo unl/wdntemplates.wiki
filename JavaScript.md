@@ -257,6 +257,47 @@ To load the optional brand serif font (Source Serif), apply the `unl-font-serif`
 </script>
 ```
 
+# Figcaption Toggles
+
+Figcaption toggles allow figure captions to be toggles visible. This component builds off the button toggles. This component rely on specific CSS classes and does have CSS animations that will take place during the toggling.
+
+| Events | Dispatches/Listens | Description |
+| ------ | ------------------ | ----------- |
+| `toggleButtonOn` | Dispatches | This event is dispatched when the button is toggled to the on/expanded state |
+| `toggleButtonOff` | Dispatches | This event is dispatched when the button is toggled to the off/collapsed state |
+| `toggleElementOn` | Dispatches | This event is dispatched when the element is toggled to the on/expanded state |
+| `toggleElementOff` | Dispatches | This event is dispatched when the element is toggled to the off/collapsed state |
+| `commandClose` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button off/collapsed |
+| `commandOpen` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button on/expanded |
+| `commandToggle` | Listens | The component will listen for this event on both the button and toggled element, when the event is heard it will try to toggle the button state |
+| `fieldsetReady` | Dispatches | Once the fieldset is ready and initialized this event will be dispatched |
+
+| Keys | Actions |
+| ---- | ------- |
+| `space` | Toggles the state |
+| `escape` | Tries to toggle off/collapsed |
+
+_These keys only work when focus is on the button_
+
+```html
+<!-- Figcaption Toggles Example -->
+<figure>
+  <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
+    <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="wdn/templates_5.3/images/dev/150821-tunnel-325-xl-min.jpg" alt="">
+  </div>
+  <figcaption class="dcf-figcaption dcf-figcaption-toggle">
+    Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum.
+    <small class="dcf-txt-xs dcf-txt-nowrap">Illustration by Jane Doe</small>
+  </figcaption>
+</figure>
+
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('figcaption-toggles');
+  }, false);
+</script>
+```
+
 # GSAP
 Framework animations use [GreenSock Animation Platform](https://greensock.com/docs/) (GSAP) version 3.x. You can use framework classes for [scroll animations](https://wdn.unl.edu/documentation/5.0/css/unl-specific#scroll-animations) or create your own custom animations by beginning with the following JavaScript:
 
