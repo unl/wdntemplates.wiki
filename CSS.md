@@ -812,12 +812,58 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-none` | `background: none` |
 
 ## Border Color
+Border style and border width classes _must_ be used with border color to work.
+
 ### Border Color (All Sides)
+Utility classes for border colors (all sides) use the `b` notation.
+
+| Class               | Value                        |
+|---------------------|------------------------------|
+|`.dcf-b-current`     | `border-color: currentColor` |
+|`.dcf-b-transparent` | `border-color: transparent`  |
+
 ### Border Top Color
+Utility classes for border colors (all sides) use the `bt` notation.
+
+| Class                | Value                            |
+|----------------------|----------------------------------|
+|`.dcf-bt-current`     | `border-top-color: currentColor` |
+|`.dcf-bt-transparent` | `border-top-color: transparent`  |
+
 ### Border Right Color
+Utility classes for border colors (all sides) use the `br` notation.
+
+| Class                | Value                              |
+|----------------------|------------------------------------|
+|`.dcf-br-current`     | `border-right-color: currentColor` |
+|`.dcf-br-transparent` | `border-right-color: transparent`  |
+
 ### Border Bottom Color
+Utility classes for border colors (all sides) use the `bb` notation.
+
+| Class                | Value                               |
+|----------------------|-------------------------------------|
+|`.dcf-bb-current`     | `border-bottom-color: currentColor` |
+|`.dcf-bb-transparent` | `border-bottom-color: transparent`  |
+
 ### Border Left Color
+Utility classes for border colors (all sides) use the `bl` notation.
+
+| Class                | Value                             |
+|----------------------|-----------------------------------|
+|`.dcf-bl-current`     | `border-left-color: currentColor` |
+|`.dcf-bl-transparent` | `border-left-color: transparent`  |
+
 ## Border Radius
+| Class                | Description                |
+|----------------------|----------------------------|
+|`.dcf-circle`         | circle border radius       |
+|`.dcf-rounded`        | rounded corners, all sides |
+|`.dcf-rounded-top`    | rounded top corners        |
+|`.dcf-rounded-right`  | rounded right corners      |
+|`.dcf-rounded-bottom` | rounded bottom corners     |
+|`.dcf-rounded-left`   | rounded left corners       |
+
 ## Border Style
 ### Border Style (All Sides)
 ### Border Top Style
@@ -830,6 +876,7 @@ Utility classes for background use the `bg` notation.
 ### Border Right Width
 ### Border Bottom Width
 ### Border Left Width
+
 ## Box Alignment
 ### Align Items
 ### Align Content
@@ -915,7 +962,7 @@ Utility classes for background use the `bg` notation.
 
 ## Background Blend Modes
 Utility classes to apply `background-blend-mode` to elements.
-| Class                | Description                         |
+| Class                | Value                               |
 |----------------------|-------------------------------------|
 | `.unl-bg-multiply`   | `background-blend-mode: multiply`   |
 | `.unl-bg-soft-light` | `background-blend-mode: soft-light` |
