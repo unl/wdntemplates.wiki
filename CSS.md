@@ -772,26 +772,45 @@ child element contained within the aspect ratio
 Utility classes for background use the `bg` notation.
 
 ### Background Color
-
-`.dcf-bg-transparent`
-
-transparent background
-
-`.dcf-bg-white`
-
-white background
-
-`.dcf-bg-overlay-dark`
-
-dark, slightly transparent background
-
-`.dcf-bg-overlay-light`
-light, slightly transparent background
+| Class                  | Description                            |
+|------------------------|----------------------------------------|
+|`.dcf-bg-transparent`   | transparent background                 |
+|`.dcf-bg-white`         | white background                       |
+|`.dcf-bg-overlay-dark`  | dark, slightly transparent background  |
+|`.dcf-bg-overlay-light` | light, slightly transparent background |
 
 ### Background Position
+| Class                 | Value                               |
+|-----------------------|-------------------------------------|
+|`.dcf-bg-center`       | `background-position: center`       |
+|`.dcf-bg-top`          | `background-position: top`          |
+|`.dcf-bg-right`        | `background-position: right`        |
+|`.dcf-bg-right-top`    | `background-position: right top`    |
+|`.dcf-bg-right-bottom` | `background-position: right bottom` |
+|`.dcf-bg-bottom`       | `background-position: bottom`       |
+|`.dcf-bg-left`         | `background-position: left`         |
+|`.dcf-bg-left-top`     | `background-position: left top`     |
+|`.dcf-bg-left-bottom`  | `background-position: left bottom`  |
+
 ### Background Repeat
+| Class              | Value                          |
+|--------------------|--------------------------------|
+|`.dcf-bg-no-repeat` | `background-repeat: no-repeat` |
+|`.dcf-bg-repeat`    | `background-repeat: repeat`    |
+|`.dcf-bg-repeat-x`  | `background-repeat: repeat-x`  |
+|`.dcf-bg-repeat-y`  | `background-repeat: repeat-y`  |
+
 ### Background Size
+| Class            | Value                      |
+|------------------|----------------------------|
+|`.dcf-bg-contain` | `background-size: contain` |
+|`.dcf-bg-cover`   | `background-size: cover`   |
+
 ### Background None
+| Class         | Value              |
+|---------------|--------------------|
+|`.dcf-bg-none` | `background: none` |
+
 ## Border Color
 ### Border Color (All Sides)
 ### Border Top Color
