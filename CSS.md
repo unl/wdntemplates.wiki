@@ -755,6 +755,7 @@ Responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) may be added to the aspect r
 Utility classes for background use the `bg` notation.
 
 ### Background Color
+
 | Class                  | Description                            |
 |------------------------|----------------------------------------|
 |`.dcf-bg-transparent`   | transparent background                 |
@@ -763,6 +764,7 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-overlay-light` | light, slightly transparent background |
 
 ### Background Position
+
 | Class                 | Declaration                         |
 |-----------------------|-------------------------------------|
 |`.dcf-bg-center`       | `background-position: center`       |
@@ -776,6 +778,7 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-left-bottom`  | `background-position: left bottom`  |
 
 ### Background Repeat
+
 | Class              | Declaration                    |
 |--------------------|--------------------------------|
 |`.dcf-bg-no-repeat` | `background-repeat: no-repeat` |
@@ -784,12 +787,14 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-repeat-y`  | `background-repeat: repeat-y`  |
 
 ### Background Size
+
 | Class            | Declaration                |
 |------------------|----------------------------|
 |`.dcf-bg-contain` | `background-size: contain` |
 |`.dcf-bg-cover`   | `background-size: cover`   |
 
 ### Background None
+
 | Class         | Declaration        |
 |---------------|--------------------|
 |`.dcf-bg-none` | `background: none` |
@@ -838,6 +843,7 @@ Utility classes for `border-left-color` use the `bl` notation.
 |`.dcf-bl-transparent` | `border-left-color: transparent`  |
 
 ## Border Radius
+
 | Class                | Description                |
 |----------------------|----------------------------|
 |`.dcf-circle`         | circle border radius       |
@@ -1030,12 +1036,12 @@ Light color on dark background in light mode and dark color on light background 
 ## CSS Columns
 All CSS column utilities have a `column-gap` of `3.16vw` (viewport width). Responsive suffixes (`@sm`, `@md`, `@lg`, `@xl`) can be added to target desired breakpoints.
 
-| Class             | Description                                                                     |
-|-------------------|---------------------------------------------------------------------------------|
-| .dcf-columns-1    | Lay out content in one column.                                                  |
-| .dcf-columns-2    | Lay out content in two equal width columns.                                     |
-| .dcf-columns-3    | Lay out content in three equal width columns.                                   |
-| .dcf-columns-auto | Lay out content in equal width columns, each with a minimum width of `17.76em`. |
+| Class               | Description                                                                     |
+|---------------------|---------------------------------------------------------------------------------|
+| `.dcf-columns-1`    | Lay out content in one column.                                                  |
+| `.dcf-columns-2`    | Lay out content in two equal width columns.                                     |
+| `.dcf-columns-3`    | Lay out content in three equal width columns.                                   |
+| `.dcf-columns-auto` | Lay out content in equal width columns, each with a minimum width of `17.76em`. |
 
 ## Display
 | Class                 | Declaration or Description                   |
@@ -1052,18 +1058,52 @@ All CSS column utilities have a `column-gap` of `3.16vw` (viewport width). Respo
 | `.dcf-d-table`        | `display: table`                             |
 | `.dcf-d-table-cell`   | `display: table-cell`                        |
 
-
-
-
 ## Flexbox
+
 ### Direction
+
+| Class               | Declaration                      |
+|---------------------|----------------------------------|
+| `.dcf-flex-col`     | `flex-direction: column`         |
+| `.dcf-flex-col-rev` | `flex-direction: column-reverse` |
+| `.dcf-flex-row`     | `flex-direction: row`            |
+| `.dcf-flex-row-rev` | `flex-direction: row-reverse`    |
+
 ### Wrap
+
+| Class                | Declaration               |
+|----------------------|---------------------------|
+| `.dcf-flex-wrap`     | `flex-wrap: wrap`         |
+| `.dcf-flex-wrap-rev` | `flex-wrap: wrap-reverse` |
+| `.dcf-flex-nowrap`   | `flex-wrap: nowrap`       |
+
 ### Grow & Shrink
+
+| Class                | Declaration      |
+|----------------------|------------------|
+| `.dcf-flex-none`     | `flex: none`     |
+| `.dcf-flex-initial`  | `flex: initial`  |
+| `.dcf-flex-auto`     | `flex: auto`     |
+| `.dcf-flex-1`        | `flex: 1`        |
+| `.dcf-flex-grow-1`   | `flex-grow: 1`   |
+| `.dcf-flex-shrink-0` | `flex-shrink: 0` |
+
 ## Float
+
+| Class              | Declaration or Description                   |
+|--------------------|----------------------------------------------|
+| `.dcf-float-right` | `float: right`                               |
+| `.dcf-float-left`  | `float: left`                                |
+| `.dcf-clear-right` | `clear: right`                               |
+| `.dcf-clear-left`  | `clear: left`                                |
+| `.dcf-clear-both`  | `clear: both`                                |
+| `.dcf-clearfix`    | force an element to self-clear its children  |
+
 ## Gap
 ### Gap (for Flexbox and Grid)
 ### Column Gap
 ### Row Gap
+
 ## Height & Width
 ### Height
 ### Min-Height
@@ -1071,29 +1111,183 @@ All CSS column utilities have a `column-gap` of `3.16vw` (viewport width). Respo
 ### Width
 ### Min-Width
 ### Max-Width
+
 ## Lazy Load
+
+| Class            | Description      |
+|------------------|------------------|
+| `.dcf-lazy-load` | lazy load images |
+
+```html
+<div class="dcf-ratio dcf-ratio-16x9">
+  <picture>
+    <!-- AVIF images https://squoosh.app/ -->
+    <source
+      data-srcset="
+        https://www.unl.edu/images/path-to/image-sm.avif 320w,
+        https://www.unl.edu/images/path-to/image-md.avif 640w,
+        https://www.unl.edu/images/path-to/image-lg.avif 960w,
+        https://www.unl.edu/images/path-to/image-xl.avif 1280w"
+      srcset="data:,1w"
+      type="image/avif">
+    <!-- WebP images https://squoosh.app/, https://convertio.co/webp-converter/, https://www.onlineconverter.com/webp or https://image.online-convert.com/convert-to-webp -->
+    <source
+      data-srcset="
+        https://www.unl.edu/images/path-to/image-sm.webp 320w,
+        https://www.unl.edu/images/path-to/image-md.webp 640w,
+        https://www.unl.edu/images/path-to/image-lg.webp 960w,
+        https://www.unl.edu/images/path-to/image-xl.webp 1280w"
+      srcset="data:,1w"
+      type="image/webp">
+    <!-- JPG images https://squoosh.app/, https://imagecompressor.com/, https://compressor.io/ or https://www.jpegmini.com/ -->
+    <source
+      data-srcset="
+        https://www.unl.edu/images/path-to/image-sm.jpg 320w,
+        https://www.unl.edu/images/path-to/image-md.jpg 640w,
+        https://www.unl.edu/images/path-to/image-lg.jpg 960w,
+        https://www.unl.edu/images/path-to/image-xl.jpg 1280w"
+      srcset="data:,1w"
+      type="image/jpeg">
+    <img
+      class="dcf-ratio-child dcf-obj-fit-cover dcf-lazy-load"
+      height="720"
+      width="1280"
+      loading="lazy"
+      data-sizes=""
+      data-src="https://www.unl.edu/images/path-to/image-sm.jpg"
+      src="data:,"
+      alt="Really good alt text goes here.">
+    <noscript>
+      <img
+        class="dcf-ratio-child dcf-obj-fit-cover"
+        height="720"
+        width="1280"
+        src="https://www.unl.edu/images/path-to/image-sm.jpg"
+        alt="Really good alt text goes here.">
+    </noscript>
+  </picture>
+</div>
+```
+
+AVIF and WebP images aren’t required, but they are recommended for improving your page performance. If using only JPEGs, use the following code:
+
+```html
+<div class="dcf-ratio dcf-ratio-16x9">
+  <!-- JPG images https://squoosh.app/, https://imagecompressor.com/, https://compressor.io/ or https://www.jpegmini.com/ -->
+  <img
+    class="dcf-ratio-child dcf-obj-fit-cover dcf-lazy-load"
+    loading="lazy"
+    height="720"
+    width="1280"
+    data-sizes=""
+    data-srcset="
+      https://www.unl.edu/images/path-to/image-sm.jpg 320w,
+      https://www.unl.edu/images/path-to/image-md.jpg 640w,
+      https://www.unl.edu/images/path-to/image-lg.jpg 960w,
+      https://www.unl.edu/images/path-to/image-xl.jpg 1280w"
+    srcset="data:,1w"
+    data-src="https://www.unl.edu/images/path-to/image-sm.jpg"
+    src="data:,"
+    alt="Really good alt text goes here.">
+  <noscript>
+    <img
+      class="dcf-ratio-child dcf-obj-fit-cover"
+      height="720"
+      width="1280"
+      src="https://www.unl.edu/images/path-to/image-sm.jpg"
+      alt="Really good alt text goes here.">
+  </noscript>
+</div>
+```
+
 ## Margin
 ### Margin (All Sides)
 ### Margin Top
 ### Margin Right
 ### Margin Bottom
 ### Margin Left
+
 ## Object-Fit
+
+| Class                  | Declaration           |
+|------------------------|-----------------------|
+| `.dcf-obj-fit-contain` | `object-fit: contain` |
+| `.dcf-obj-fit-cover`   | `object-fit: cover`   |
+| `.dcf-obj-fit-none`    | `object-fit: none`    |
+
 ## Object-Position
+
+| Class                  | Declaration                     |
+|------------------------|---------------------------------|
+| `.dcf-obj-top`         | `object-position: top`          |
+| `.dcf-obj-right`       | `object-position: right`        |
+| `.dcf-obj-bottom`      | `object-position: bottom`       |
+| `.dcf-obj-left`        | `object-position: left`         |
+| `.dcf-obj-right-top`   | `object-position: right top`    |
+| `.dcf-obj-right-right` | `object-position: right bottom` |
+| `.dcf-obj-left-bottom` | `object-position: left bottom`  |
+| `.dcf-obj-left-top`    | `object-position: left top`     |
+
 ## Opacity
+
+| Class               | Declaration     |
+|---------------------|-----------------|
+| `.dcf-opacity-0`    | `opacity: 0`    |
+| `.dcf-opacity-100%` | `opacity: 100%` |
+
 ## Order (for Flexbox and Grid)
+
+| Class      | Declaration |
+|------------|-------------|
+| `.dcf-1st` | `order: 1`  |
+| `.dcf-2nd` | `order: 2`  |
+| `.dcf-3rd` | `order: 3`  |
+
+Responsive suffixes (`@sm`, `@md`, `@lg`, `@xl`) can be used with the order utilities to adjust order at the desired breakpoints.
+
 ## Overflow
+
+| Class                     | Declaration           |
+|---------------------------|-----------------------|
+| `.dcf-overflow-visible`   | `overflow: visible`   |
+| `.dcf-overflow-x-visible` | `overflow-x: visible` |
+| `.dcf-overflow-y-visible` | `overflow-y: visible` |
+| `.dcf-overflow-hidden`    | `overflow: hidden`    |
+| `.dcf-overflow-x-hidden`  | `overflow-x: hidden`  |
+| `.dcf-overflow-y-hidden`  | `overflow-y: hidden`  |
+| `.dcf-overflow-auto`      | `overflow: auto`      |
+| `.dcf-overflow-x-auto`    | `overflow-x: auto`    |
+| `.dcf-overflow-y-auto`    | `overflow-y: auto`    |
+| `.dcf-overflow-scroll`    | `overflow: scroll`    |
+| `.dcf-overflow-x-scroll`  | `overflow-x: scroll`  |
+| `.dcf-overflow-y-scroll`  | `overflow-y: scroll`  |
+
 ## Padding
 ### Padding (All Sides)
 ### Padding Top
 ### Padding Right
 ### Padding Bottom
 ### Padding Left
+
 ## Position
 ### Flow
 ### Coordinates
+
 ## SVG
+
+| Class                 | Declaration            |
+|-----------------------|------------------------|
+| `.dcf-fill-current`   | `fill: currentColor`   |
+| `.dcf-stroke-current` | `stroke: currentColor` |
+
 ## Table Layout
+
+| Class              | Declaration           |
+|--------------------|-----------------------|
+| `.dcf-table-fixed` | `table-layout: fixed` |
+
+A table must have a defined width for `table-layout: fixed` to work. Use a width utility class (e.g., `.dcf-w-100%`) with `.dcf-table-fixed` on your desired `<table>`.
+
 ## Typography
 ### Font Size
 ### Horizontal Text Alignment
