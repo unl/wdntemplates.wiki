@@ -888,9 +888,28 @@ Utility classes for background use the `bg` notation.
 ### Font Style
 ### Font Weight
 ### Line Height
+
 ### Text Transform
+| Class            | Value                        |
+|------------------|------------------------------|
+|`.dcf-capitalize` | `text-transform: capitalize` |
+|`.dcf-lowercase`  | `text-transform: lowercase`  |
+|`.dcf-uppercase`  | `text-transform: uppercase`  |
+|`.dcf-case-reset` | `text-transform: none`       |
+
 ## Visibility
+| Class           | Value or Description            |
+|-----------------|---------------------------------|
+|`.dcf-invisible` | `visibility: hidden`            |
+|`.dcf-visible`   | `visibility: visible`           |
+|`.dcf-sr-only`   | visible for screen readers only |
+
 ## Z-index
+| Class     | Value        |
+|-----------|--------------|
+|`.dcf-z-0` | `z-index: 0` |
+|`.dcf-z-1` | `z-index: 1` |
+|`.dcf-z-2` | `z-index: 2` |
 
 # UNL-Specific Classes
 
