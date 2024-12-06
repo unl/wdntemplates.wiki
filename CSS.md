@@ -471,16 +471,264 @@ This notice overlays the header.
 
 This notice overlays the main content.
 
+```html
+<div class="dcf-notice dcf-notice-info" hidden>
+  <h2>Info</h2>
+  <div>This is additional information for this notice.</div>
+</div>
+<div class="dcf-notice dcf-notice-success" hidden>
+  <h2>Success!</h2>
+  <div>You've successfully completed an action.</div>
+</div>
+<div class="dcf-notice dcf-notice-warning" hidden>
+  <h2>Warning!</h2>
+  <div>Proceed with caution.</div>
+</div>
+<div class="dcf-notice dcf-notice-danger" hidden>
+  <h2>Danger!</h2>
+  <div>Uh-oh. Something wrong happened.</div>
+</div>
+<div class="dcf-notice dcf-notice-info" hidden data-overlay="dcf-header">
+  <h2>I'm Floating!</h2>
+  <div>This notice overlays the header.</div>
+</div>
+<div class="dcf-notice dcf-notice-success" hidden data-overlay="dcf-main">
+  <h2>Success!</h2>
+  <div>This notice overlays the maincontent.</div>
+</div>
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('notice');
+  }, false);
+</script>
+```
+
 ## Pagination
+Pagination requires a minimal amount of code from the developer. JavaScript handles the output of all the necessary attributes for state management and accessibility. Because pagination is, by its nature, an ordered collection of links, be sure to use an ordered list instead of an unordered list.
+
+`.dcf-pagination`
+
+This class is applied to the `<nav>` element and is what the JavaScript targets to add functionality.
+
+`.dcf-pagination-first`
+
+Adds a leftwards arrow to bar Unicode glyph before the button text.
+
+`.dcf-pagination-prev`
+
+Adds a leftwards arrow Unicode glyph before the button text.
+
+`.dcf-pagination-selected`
+
+`.dcf-pagination-ellipsis`
+
+These two classes add padding around the text to match adjacent button padding.
+
+`.dcf-pagination-next`
+
+Adds a rightwards arrow Unicode glyph after the button text.
+
+`.dcf-pagination-last`
+
+Adds a rightwards arrow to bar Unicode glyph after the button text.
+
+```html
+<nav class="dcf-pagination">
+  <ol class="dcf-list-bare dcf-list-inline">
+    <li><a class="dcf-pagination-first" href="#">First</a></li>
+    <li><a class="dcf-pagination-prev" href="#">Prev</a></li>
+    <li><a href="#">1</a></li>
+    <li><a href="#">2</a></li>
+    <li><span class="dcf-pagination-selected">3</span></li>
+    <li><span class="dcf-pagination-ellipsis">…</span></li>
+    <li><a class="dcf-pagination-next" href="#">Next</a></li>
+    <li><a class="dcf-pagination-last" href="#">Last</a></li>
+  </ol>
+</nav>
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('pagination');
+  }, false);
+</script>
+```
+
 ## Popups
+Popups can be configured to open content when the user clicks on – or, optionally, hovers over – a button. Popup content is displayed below the toggle button by default, but can be positioned on any side of the toggle button. Triangle-shaped points can optionally be added to popup content, and those points can be aligned to the start, center or end of the popup. No additional JavaScript is required to initialize popups. Because they are used in the Visit / Apply / Give links in the header, they are included by default in the framework.
+
+`.dcf-popup`
+
+This class is applied to the wrapper `<div>` and is what the JavaScript targets to add functionality.
+
+`.dcf-btn-toggle-popup`
+
+This button toggles the display of a popup.
+
+`.dcf-popup-content`
+
+Popup content should be placed inside this `<div>`.
+
+`.dcf-btn-close-popup`
+
+Placed inside the popup content, this optional button provides an additional method for closing the popup.
+
+`data-hover="true"`
+
+This optional `data-*` attribute is placed on the `<div class="dcf-popup">` and toggles a popup on hover in addition to button click.
+
+`data-point="true"`
+
+This optional `data-*` attribute is placed on the `<div class="dcf-popup">` and adds a (triangle) point to the popup content.
+
+`data-position="*"`
+
+This optional `data-*` attribute is placed on the `<div class="dcf-popup">` and positions the popup content on any side of the toggle button. Valid values are `top`, `right`, `bottom` and `left`. By default the popup is positioned to the bottom of the button.
+
+`data-alignment="*"`
+
+This optional `data-*` attribute is placed on the `<div class="dcf-popup">` and controls the position of the (triangle) point on the popup content. Valid values are `start`, `center` and `end`.
+
+```html
+<div class="dcf-popup" data-point="true">
+  <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-popup">Toggle Popup</button>
+  <div class="dcf-popup-content dcf-w-12 dcf-pt-4 dcf-pr-5 dcf-pb-4 dcf-pl-5 dcf-rounded dcf-bg-overlay-dark unl-cream">
+    <p class="dcf-txt-xs">Maecenas sed diam eget risus varius blandit sit amet non magna. Nulla vitae elit libero, a pharetra augue.</p>
+    <button class="dcf-btn dcf-btn-secondary dcf-btn-close-popup">Close Popup</button>
+  </div>
+</div>
+```
+
 ## Slideshows
+Slideshows require a minimal amount of code from the developer. JavaScript handles the output of all the necessary attributes for state management and accessibility. Each slideshow requires a list of slides to be placed inside a wrapper `<div>`. The list of slides may be either an ordered or unordered list, depending on your content. If your image requires a caption, use a `<figcaption>` inside of a `<figure>` (as shown in the sample code below). If your image doesn’t require a caption, do not use a `<figure>`.
+
+`.dcf-slideshow`
+This class is applied to the wrapper `<div>` and is what the JavaScript targets to add functionality.
+
+```html
+<div class="dcf-slideshow">
+  <ul>
+    <li>
+      <figure>
+        <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
+          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="images/documentation/dcf-bands-basketball-crowd.jpg" alt="">
+        </div>
+        <figcaption>Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. <small class="dcf-txt-xs dcf-txt-nowrap">Illustration by Jane Doe</small></figcaption>
+      </figure>
+    </li>
+    <li>
+      <figure>
+        <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
+          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="images/documentation/2015-first-fb-game-wooooo.jpg" alt="">
+        </div>
+        <figcaption>Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. <small class="dcf-txt-xs dcf-txt-nowrap">Illustration by Jane Doe</small></figcaption>
+      </figure>
+    </li>
+    <li>
+      <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
+        <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="images/documentation/dcf-bands-basketball-halftime.jpg" alt="">
+      </div>
+    </li>
+  </ul>
+</div>
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('slideshows');
+  }, false);
+</script>
+```
+
 ## Tables
+Tables in the framework are optimized for readability by reducing unnecessary ornamentation and placing an emphasis on the content itself. Richard Rutter's article ["Web Typography: Designing Tables to be Read, Not Looked At"](https://alistapart.com/article/web-typography-tables) (excerpted from his book, [Web Typography](https://book.webtypography.net/)) is an excellent resource on the subject.
+
+`.dcf-table`
+The table `font-size` is slightly smaller than the body copy. Padding and borders are also added.
+
+**Note:** A table must have a defined width for the `.dcf-table-fixed` utility to work. Use a width utility class (e.g., `.dcf-w-100%`) with `.dcf-table-fixed` on your desired `<table>`.
+
 ### Bordered Tables
+
+`.dcf-table-bordered`
+
+The bordered table adds borders to all cells in the table.
+
 ### Striped Tables
+
+`.dcf-table-striped`
+
+The striped table adds a subtle background color to alternating rows in the table.
+
 ### Responsive Tables
+
+`.dcf-table-responsive`
+
+Responsive table contents display “stacked” at narrow screen widths.
+
 ### Scrollable Tables
+Wrap your table in a `<div class="dcf-overflow-x-auto" tabindex="0">`.
+
 ## Tabs
+Tabs require a minimal amount of code from the developer. JavaScript handles the output of all the necessary attributes for state management and accessibility. Each tab group requires a wrapper `<div>` and a heading, which may be visually hidden if necessary. The list of tabs may be either an ordered or unordered list, depending on your content. The tab panels may be either `<div>`s or `<sections>`s, however `<div>`s will suffice most of the time.
+
+`.dcf-tabs`
+
+This class is applied to the wrapper `<div>` and is what the JavaScript targets to add functionality.
+
+`.dcf-tabs-responsive`
+
+This optional class can be added to stack tabs vertically at narrower viewport widths.
+
+Be sure to give each tab panel a unique id and enter that same value in the corresponding tab’s `href`.
+
+The `<script>` to initialize the tabs component is required only once per page, even if more than one tab group is included on the page.
+
+```html
+<div class="dcf-tabs dcf-tabs-responsive">
+  <h3>Tab Group Example Using Unordered List and Divs</h3>
+  <ul>
+    <li><a href="#example-panel-1">Tab 1</a></li>
+    <li><a href="#example-panel-2">Tab 2</a></li>
+    <li><a href="#example-panel-3">Tab 3</a></li>
+  </ul>
+  <div id="example-panel-1">
+    <h4>Panel 1</h4>
+    <p>Vestibulum id ligula porta felis euismod semper. Nullam id dolor id nibh ultricies vehicula ut id elit. Maecenas faucibus mollis interdum. Nulla vitae elit libero, a pharetra augue. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas sed diam eget risus varius blandit sit amet non magna.</p>
+  </div>
+  <div id="example-panel-2">
+    <h4>Panel 2</h4>
+    <p>Etiam porta sem malesuada magna mollis euismod. Donec ullamcorper nulla non metus auctor fringilla. Cras mattis consectetur purus sit amet fermentum. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Nulla vitae elit libero, a pharetra augue. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum.</p>
+  </div>
+  <div id="example-panel-3">
+    <h4>Panel 3</h4>
+    <p>Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Vestibulum id ligula porta felis euismod semper. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Nullam id dolor id nibh ultricies vehicula ut id elit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+  </div>
+</div>
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('tabs');
+  }, false);
+</script>
+```
+
 ## Videos
+`.dcf-autoplay-video`
+
+This class must be applied to the parent element of all autoplay videos to add a toggle button to play/pause videos. When a user pauses an autoplay video, all autoplay videos on UNL sites will pause. Likewise, if a paused autoplay video is played, all autoplay videos will resume playing.
+
+The `autoplay`, `muted` and `playsinline` attributes are required on all autoplay `<video>` elements. The `loop` attribute is optional.
+
+The `<script>` to initialize the autoplay videos component is required only once per page, even if more than one video is included on the page.
+
+```html
+<div class="dcf-autoplay-video dcf-ratio dcf-ratio-16x9">
+  <video class="dcf-ratio-child dcf-obj-fit-cover" poster="https://wdn.unl.edu/wdn/templates_4.1/examples/samplecontent/2015-first-fb-game-wooooo.jpg" autoplay loop muted playsinline>
+    <source src="https://wdn.unl.edu/wdn/templates_4.1/examples/samplecontent/2015-first-fb-game-fingers-crossed.mp4" type="video/mp4">
+  </video>
+</div>
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('autoplay-videos');
+  }, false);
+</script>
+```
 
 # Utilties
 
