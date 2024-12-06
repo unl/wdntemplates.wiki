@@ -945,15 +945,116 @@ Utility classes for `border-left-width` use the `bl` notation.
 |`.dcf-bl-3` | `border-left-width: 3px` |
 
 ## Box Alignment
-### Align Items
+
 ### Align Content
+Utility classes for `align-content` use the `ac` notation.
+
+| Class                | Declaration                 |
+|----------------------|-----------------------------|
+| `.dcf-ac-flex-start` | `align-content: flex-start` |
+| `.dcf-ac-flex-end`   | `align-content: flex-end`   |
+| `.dcf-ac-center`     | `align-content: center`     |
+| `.dcf-ac-stretch`    | `align-content: stretch`    |
+| `.dcf-ac-around`     | `align-content: around`     |
+| `.dcf-ac-between`    | `align-content: between`    |
+| `.dcf-ac-evenly`     | `align-content: evenly`     |
+| `.dcf-ac-start`      | `align-content: start`      |
+| `.dcf-ac-end`        | `align-content: end`        |
+
+### Align Items
+Utility classes for `align-items` use the `ai` notation.
+
+| Class                | Declaration                 |
+|----------------------|-----------------------------|
+| `.dcf-ai-flex-start` | `align-items: flex-start`   |
+| `.dcf-ai-flex-end`   | `align-items: flex-end`     |
+| `.dcf-ai-center`     | `align-items: center`       |
+| `.dcf-ai-baseline`   | `align-items: baseline`     |
+| `.dcf-ai-stretch`    | `align-items: stretch`      |
+| `.dcf-ai-start`      | `align-items: start`        |
+| `.dcf-ai-end`        | `align-items: end`          |
+
 ### Align Self
-### Justify Items
+Utility classes for `align-self` use the `as` notation.
+
+| Class                | Declaration              |
+|----------------------|--------------------------|
+| `.dcf-as-auto`       | `align-self: auto`       |
+| `.dcf-as-flex-start` | `align-self: flex-start` |
+| `.dcf-as-flex-end`   | `align-self: flex-end`   |
+| `.dcf-as-center`     | `align-self: center`     |
+| `.dcf-as-baseline`   | `align-self: baseline`   |
+| `.dcf-as-stretch`    | `align-self: stretch`    |
+| `.dcf-as-start`      | `align-self: start`      |
+| `.dcf-as-end`        | `align-self: end`        |
+
 ### Justify Content
+Utility classes for `justify-content` use the `jc` notation.
+
+| Class                | Declaration                   |
+|----------------------|-------------------------------|
+| `.dcf-jc-flex-start` | `justify-content: flex-start` |
+| `.dcf-jc-flex-end`   | `justify-content: flex-end`   |
+| `.dcf-jc-center`     | `justify-content: center`     |
+| `.dcf-jc-stretch`    | `justify-content: stretch`    |
+| `.dcf-jc-around`     | `justify-content: around`     |
+| `.dcf-jc-between`    | `justify-content: between`    |
+| `.dcf-jc-evenly`     | `justify-content: evenly`     |
+| `.dcf-jc-start`      | `justify-content: start`      |
+| `.dcf-jc-end`        | `justify-content: end`        |
+
+### Justify Items
+Utility classes for `justify-items` use the `ji` notation.
+
+| Class             | Declaration              |
+|-------------------|--------------------------|
+| `.dcf-ji-center`  | `justify-items: center`  |
+| `.dcf-ji-stretch` | `justify-items: stretch` |
+| `.dcf-ji-start`   | `justify-items: start`   |
+| `.dcf-ji-end`     | `justify-items: end`     |
+
 ### Justify Self
+Utility classes for `justify-self` use the `js` notation.
+
+| Class             | Declaration             |
+|-------------------|-------------------------|
+| `.dcf-js-center`  | `justify-self: center`  |
+| `.dcf-js-stretch` | `justify-self: stretch` |
+| `.dcf-js-start`   | `justify-self: start`   |
+| `.dcf-js-end`     | `justify-self: end`     |
+
 ## Color
+`.dcf-inverse`
+Light color on dark background in light mode and dark color on light background (yes, _light_ background) in dark mode. An example of this would be the selected date in the [datepicker component](https://github.com/unl/wdntemplates/wiki/CSS#datepickers). If light text on a dark background is desired in both light and dark modes, use `.unl-cream` instead.
+
 ## CSS Columns
+All CSS column utilities have a `column-gap` of `3.16vw` (viewport width). Responsive suffixes (`@sm`, `@md`, `@lg`, `@xl`) can be added to target desired breakpoints.
+
+| Class             | Description                                                                     |
+|-------------------|---------------------------------------------------------------------------------|
+| .dcf-columns-1    | Lay out content in one column.                                                  |
+| .dcf-columns-2    | Lay out content in two equal width columns.                                     |
+| .dcf-columns-3    | Lay out content in three equal width columns.                                   |
+| .dcf-columns-auto | Lay out content in equal width columns, each with a minimum width of `17.76em`. |
+
 ## Display
+| Class                 | Declaration or Description                   |
+|-----------------------|----------------------------------------------|
+| `.dcf-d-none`         | `display: none`                              |
+| `.dcf-d-none@screen`  | `display: none` on screen, show when printed |
+| `.dcf-d-block`        | `display: block`                             |
+| `.dcf-d-inline`       | `display: inline`                            |
+| `.dcf-d-inline-block` | `display: inline-block`                      |
+| `.dcf-d-flex`         | `display: flex`                              |
+| `.dcf-d-inline-flex`  | `display: inline-flex`                       |
+| `.dcf-d-grid`         | `display: grid`                              |
+| `.dcf-d-inline-grid`  | `display: inline-grid`                       |
+| `.dcf-d-table`        | `display: table`                             |
+| `.dcf-d-table-cell`   | `display: table-cell`                        |
+
+
+
+
 ## Flexbox
 ### Direction
 ### Wrap
