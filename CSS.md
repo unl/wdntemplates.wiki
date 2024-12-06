@@ -733,8 +733,61 @@ The `<script>` to initialize the autoplay videos component is required only once
 # Utilties
 
 ## Aspect Ratio
+Responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) may be added to the aspect ratio utilities to change the ratio of an item at various breakpoints. For example, `dcf-ratio-16x9 dcf-ratio-4x3@md` will change the item’s 16×9 aspect ratio to 4×3 at the medium breakpoint.
+
+`.dcf-ratio`
+
+apply an aspect ratio to an element and specify the ratio with one of the following classes
+
+`.dcf-ratio-16x9`
+
+apply a 16×9 (landscape) aspect ratio to an element
+
+`.dcf-ratio-9x16`
+
+apply a 9×16 (portrait) aspect ratio to an element
+
+`.dcf-ratio-4x3`
+
+apply a 4×3 (landscape) aspect ratio to an element
+
+`.dcf-ratio-3x4`
+
+apply a 3×4 (portrait) aspect ratio to an element
+
+`.dcf-ratio-1x1`
+
+apply a 1×1 aspect ratio to an element
+
+`.dcf-ratio-child`
+child element contained within the aspect ratio
+
+```html
+<div class="dcf-ratio dcf-ratio-3x4 dcf-w-10 dcf-b-solid dcf-b-1 unl-b-light-gray">
+  <img class="dcf-ratio-child" src="https://via.placeholder.com/100x100" alt="Placeholder image.">
+</div>
+```
+
 ## Background
+Utility classes for background use the `bg` notation.
+
 ### Background Color
+
+`.dcf-bg-transparent`
+
+transparent background
+
+`.dcf-bg-white`
+
+white background
+
+`.dcf-bg-overlay-dark`
+
+dark, slightly transparent background
+
+`.dcf-bg-overlay-light`
+light, slightly transparent background
+
 ### Background Position
 ### Background Repeat
 ### Background Size
