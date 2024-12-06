@@ -735,32 +735,15 @@ The `<script>` to initialize the autoplay videos component is required only once
 ## Aspect Ratio
 Responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) may be added to the aspect ratio utilities to change the ratio of an item at various breakpoints. For example, `dcf-ratio-16x9 dcf-ratio-4x3@md` will change the item’s 16×9 aspect ratio to 4×3 at the medium breakpoint.
 
-`.dcf-ratio`
-
-apply an aspect ratio to an element and specify the ratio with one of the following classes
-
-`.dcf-ratio-16x9`
-
-apply a 16×9 (landscape) aspect ratio to an element
-
-`.dcf-ratio-9x16`
-
-apply a 9×16 (portrait) aspect ratio to an element
-
-`.dcf-ratio-4x3`
-
-apply a 4×3 (landscape) aspect ratio to an element
-
-`.dcf-ratio-3x4`
-
-apply a 3×4 (portrait) aspect ratio to an element
-
-`.dcf-ratio-1x1`
-
-apply a 1×1 aspect ratio to an element
-
-`.dcf-ratio-child`
-child element contained within the aspect ratio
+| Class              | Description                                                                                 |
+|--------------------|---------------------------------------------------------------------------------------------|
+| `.dcf-ratio`       | apply an aspect ratio to an element and specify the ratio with one of the following classes |
+| `.dcf-ratio-16x9`  | apply a 16×9 (landscape) aspect ratio to an element                                         |
+| `.dcf-ratio-9x16`  | apply a 9×16 (portrait) aspect ratio to an element                                          |
+| `.dcf-ratio-4x3`   | apply a 4×3 (landscape) aspect ratio to an element                                          |
+| `.dcf-ratio-3x4`   | apply a 3×4 (portrait) aspect ratio to an element                                           |
+| `.dcf-ratio-1x1`   | apply a 1×1 aspect ratio to an element                                                      |
+| `.dcf-ratio-child` | child element contained within the aspect ratio                                             |
 
 ```html
 <div class="dcf-ratio dcf-ratio-3x4 dcf-w-10 dcf-b-solid dcf-b-1 unl-b-light-gray">
@@ -780,7 +763,7 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-overlay-light` | light, slightly transparent background |
 
 ### Background Position
-| Class                 | Value                               |
+| Class                 | Declaration                         |
 |-----------------------|-------------------------------------|
 |`.dcf-bg-center`       | `background-position: center`       |
 |`.dcf-bg-top`          | `background-position: top`          |
@@ -793,7 +776,7 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-left-bottom`  | `background-position: left bottom`  |
 
 ### Background Repeat
-| Class              | Value                          |
+| Class              | Declaration                    |
 |--------------------|--------------------------------|
 |`.dcf-bg-no-repeat` | `background-repeat: no-repeat` |
 |`.dcf-bg-repeat`    | `background-repeat: repeat`    |
@@ -801,13 +784,13 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-repeat-y`  | `background-repeat: repeat-y`  |
 
 ### Background Size
-| Class            | Value                      |
+| Class            | Declaration                |
 |------------------|----------------------------|
 |`.dcf-bg-contain` | `background-size: contain` |
 |`.dcf-bg-cover`   | `background-size: cover`   |
 
 ### Background None
-| Class         | Value              |
+| Class         | Declaration        |
 |---------------|--------------------|
 |`.dcf-bg-none` | `background: none` |
 
@@ -817,39 +800,39 @@ Border style and border width classes _must_ be used with border color to work.
 ### Border Color (All Sides)
 Utility classes for border colors (all sides) use the `b` notation.
 
-| Class               | Value                        |
+| Class               | Declaration                  |
 |---------------------|------------------------------|
 |`.dcf-b-current`     | `border-color: currentColor` |
 |`.dcf-b-transparent` | `border-color: transparent`  |
 
 ### Border Top Color
-Utility classes for border colors (all sides) use the `bt` notation.
+Utility classes for `border-top-color` use the `bt` notation.
 
-| Class                | Value                            |
+| Class                | Declaration                      |
 |----------------------|----------------------------------|
 |`.dcf-bt-current`     | `border-top-color: currentColor` |
 |`.dcf-bt-transparent` | `border-top-color: transparent`  |
 
 ### Border Right Color
-Utility classes for border colors (all sides) use the `br` notation.
+Utility classes for `border-right-color` use the `br` notation.
 
-| Class                | Value                              |
+| Class                | Declaration                        |
 |----------------------|------------------------------------|
 |`.dcf-br-current`     | `border-right-color: currentColor` |
 |`.dcf-br-transparent` | `border-right-color: transparent`  |
 
 ### Border Bottom Color
-Utility classes for border colors (all sides) use the `bb` notation.
+Utility classes for `border-bottom-color` use the `bb` notation.
 
-| Class                | Value                               |
+| Class                | Declaration                         |
 |----------------------|-------------------------------------|
 |`.dcf-bb-current`     | `border-bottom-color: currentColor` |
 |`.dcf-bb-transparent` | `border-bottom-color: transparent`  |
 
 ### Border Left Color
-Utility classes for border colors (all sides) use the `bl` notation.
+Utility classes for `border-left-color` use the `bl` notation.
 
-| Class                | Value                             |
+| Class                | Declaration                       |
 |----------------------|-----------------------------------|
 |`.dcf-bl-current`     | `border-left-color: currentColor` |
 |`.dcf-bl-transparent` | `border-left-color: transparent`  |
@@ -865,17 +848,101 @@ Utility classes for border colors (all sides) use the `bl` notation.
 |`.dcf-rounded-left`   | rounded left corners       |
 
 ## Border Style
+Border color and border width classes _must_ be used with border color to work.
+
 ### Border Style (All Sides)
+Utility classes for border style (all sides) use the `b` notation.
+
+| Class          | Declaration            |
+|----------------|------------------------|
+|`.dcf-b-dotted` | `border-style: dotted` |
+|`.dcf-b-solid`  | `border-style: solid`  |
+
 ### Border Top Style
+Utility classes for `border-top-style` use the `bt` notation.
+
+| Class          | Declaration                 |
+|----------------|-----------------------------|
+|`.dcf-bt-dotted` | `border-top-style: dotted` |
+|`.dcf-bt-solid`  | `border-top-style: solid`  |
+
 ### Border Right Style
+Utility classes for `border-right-style` use the `br` notation.
+
+| Class          | Declaration                   |
+|----------------|-------------------------------|
+|`.dcf-br-dotted` | `border-right-style: dotted` |
+|`.dcf-br-solid`  | `border-right-style: solid`  |
+
 ### Border Bottom Style
+Utility classes for `border-bottom-style` use the `bb` notation.
+
+| Class          | Declaration                    |
+|----------------|--------------------------------|
+|`.dcf-bb-dotted` | `border-bottom-style: dotted` |
+|`.dcf-bb-solid`  | `border-bottom-style: solid`  |
+
 ### Border Left Style
+Utility classes for `border-left-style` use the `bl` notation.
+
+| Class          | Declaration                  |
+|----------------|------------------------------|
+|`.dcf-bl-dotted` | `border-left-style: dotted` |
+|`.dcf-bl-solid`  | `border-left-style: solid`  |
+
+
 ## Border Width
+Border color and border style classes _must_ be used with border color to work.
+
 ### Border Width (All Sides)
+Utility classes for border width (all sides) use the `b` notation.
+
+| Class     | Declaration         |
+|-----------|---------------------|
+|`.dcf-b-0` | `border-width: 0`   |
+|`.dcf-b-1` | `border-width: 1px` |
+|`.dcf-b-2` | `border-width: 2px` |
+|`.dcf-b-3` | `border-width: 3px` |
+
 ### Border Top Width
+Utility classes for `border-top-width` use the `bt` notation.
+
+| Class      | Declaration             |
+|------------|-------------------------|
+|`.dcf-bt-0` | `border-top-width: 0`   |
+|`.dcf-bt-1` | `border-top-width: 1px` |
+|`.dcf-bt-2` | `border-top-width: 2px` |
+|`.dcf-bt-3` | `border-top-width: 3px` |
+
 ### Border Right Width
+Utility classes for `border-right-width` use the `br` notation.
+
+| Class      | Declaration               |
+|------------|---------------------------|
+|`.dcf-br-0` | `border-right-width: 0`   |
+|`.dcf-br-1` | `border-right-width: 1px` |
+|`.dcf-br-2` | `border-right-width: 2px` |
+|`.dcf-br-3` | `border-right-width: 3px` |
+
 ### Border Bottom Width
+Utility classes for `border-bottom-width` use the `bb` notation.
+
+| Class      | Declaration                |
+|------------|----------------------------|
+|`.dcf-bb-0` | `border-bottom-width: 0`   |
+|`.dcf-bb-1` | `border-bottom-width: 1px` |
+|`.dcf-bb-2` | `border-bottom-width: 2px` |
+|`.dcf-bb-3` | `border-bottom-width: 3px` |
+
 ### Border Left Width
+Utility classes for `border-left-width` use the `bl` notation.
+
+| Class      | Declaration              |
+|------------|--------------------------|
+|`.dcf-bl-0` | `border-left-width: 0`   |
+|`.dcf-bl-1` | `border-left-width: 1px` |
+|`.dcf-bl-2` | `border-left-width: 2px` |
+|`.dcf-bl-3` | `border-left-width: 3px` |
 
 ## Box Alignment
 ### Align Items
@@ -937,7 +1004,7 @@ Utility classes for border colors (all sides) use the `bl` notation.
 ### Line Height
 
 ### Text Transform
-| Class            | Value                        |
+| Class            | Declaration                  |
 |------------------|------------------------------|
 |`.dcf-capitalize` | `text-transform: capitalize` |
 |`.dcf-lowercase`  | `text-transform: lowercase`  |
@@ -945,14 +1012,14 @@ Utility classes for border colors (all sides) use the `bl` notation.
 |`.dcf-case-reset` | `text-transform: none`       |
 
 ## Visibility
-| Class           | Value or Description            |
+| Class           | Declaration or Description      |
 |-----------------|---------------------------------|
 |`.dcf-invisible` | `visibility: hidden`            |
 |`.dcf-visible`   | `visibility: visible`           |
 |`.dcf-sr-only`   | visible for screen readers only |
 
 ## Z-index
-| Class     | Value        |
+| Class     | Declaration  |
 |-----------|--------------|
 |`.dcf-z-0` | `z-index: 0` |
 |`.dcf-z-1` | `z-index: 1` |
@@ -962,7 +1029,7 @@ Utility classes for border colors (all sides) use the `bl` notation.
 
 ## Background Blend Modes
 Utility classes to apply `background-blend-mode` to elements.
-| Class                | Value                               |
+| Class                | Declaration                         |
 |----------------------|-------------------------------------|
 | `.unl-bg-multiply`   | `background-blend-mode: multiply`   |
 | `.unl-bg-soft-light` | `background-blend-mode: soft-light` |
@@ -1236,12 +1303,12 @@ Add a `box-shadow` to an element with `.unl-box-shadow`
 | `--visited`                          | `#9d0000`               | `#a0d2e0`              |
 
 ## Fonts
-| Class               | Description                  |
-|---------------------|------------------------------|
-| `.unl-font-sans`    | sans-serif font: Work Sans   |
-| `.unl-font-serif`   | serif font: Source Serif ([requires additional JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#extended-fonts)) |
-| `.unl-font-display` | display font: Liberator      |
-| `.unl-font-mono`    | monospace system fonts stack |
+| Class               | Description                                                                                                                       |
+|---------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| `.unl-font-sans`    | `sans-serif font: Work Sans`                                                                                                      |
+| `.unl-font-serif`   | `serif font: Source Serif` ([requires additional JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#extended-fonts)) |
+| `.unl-font-display` | `display font: Liberator`                                                                                                         |
+| `.unl-font-mono`    | monospace system fonts stack                                                                                                      |
 
 ## Frames
 Add frames to an element.
@@ -1302,7 +1369,7 @@ Code for legacy hero:
 ```
 
 ## Letter Spacing
-| Class       | Description                                       |
+| Class       | Declaration or Description                        |
 |-------------|---------------------------------------------------|
 | `.unl-ls-0` | `letter-spacing: 0`                               |
 | `.unl-ls-1` | `letter-spacing: .01em`                           |
@@ -1311,8 +1378,8 @@ Code for legacy hero:
 | `.unl-ls-h` | slightly tighter letter-spacing to match headings |
 
 ## Scroll Animations
-| Class                             | Description                                       |
-|-----------------------------------|---------------------------------------------------|
+| Class                             | Description                                                                    |
+|-----------------------------------|--------------------------------------------------------------------------------|
 | `.unl-scroll-fx-fade-in`          | fade from `0` to `1` `opacity` when scrolled into viewport                     |
 | `.unl-scroll-fx-move-left`        | move from right to left when scrolled into viewport                            |
 | `.unl-scroll-fx-move-right`       | move from left to right when scrolled into viewport                            |
