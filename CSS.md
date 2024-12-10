@@ -1100,9 +1100,55 @@ All CSS column utilities have a `column-gap` of `3.16vw` (viewport width). Respo
 | `.dcf-clearfix`    | force an element to self-clear its children  |
 
 ## Gap
+
 ### Gap (for Flexbox and Grid)
+
+| Class         | Declaration   |
+|---------------|---------------|
+| `.dcf-gap-1`  | `gap: .42em`  |
+| `.dcf-gap-2`  | `gap: .56em`  |
+| `.dcf-gap-3`  | `gap: .75em`  |
+| `.dcf-gap-4`  | `gap: 1em`    |
+| `.dcf-gap-5`  | `gap: 1.33em` |
+| `.dcf-gap-6`  | `gap: 1.78em` |
+| `.dcf-gap-7`  | `gap: 2.37em` |
+| `.dcf-gap-8`  | `gap: 3.16em` |
+| `.dcf-gap-9`  | `gap: 4.21em` |
+| `.dcf-gap-10` | `gap: 5.62em` |
+
 ### Column Gap
+Utility classes for column gap use the `col-gap` notation. **`.dcf-col-gap-vw` should be your `column-gap` of choice unless you have a specific use for the em-based options.**
+
+| Class             | Declaration                                |
+|-------------------|--------------------------------------------|
+| `.dcf-col-gap-vw` | `grid-column-gap: 3.16vw` (viewport width) |
+| `.dcf-col-gap-1`  | `grid-column-gap: .42em`                   |
+| `.dcf-col-gap-2`  | `grid-column-gap: .56em`                   |
+| `.dcf-col-gap-3`  | `grid-column-gap: .75em`                   |
+| `.dcf-col-gap-4`  | `grid-column-gap: 1em`                     |
+| `.dcf-col-gap-5`  | `grid-column-gap: 1.33em`                  |
+| `.dcf-col-gap-6`  | `grid-column-gap: 1.78em`                  |
+| `.dcf-col-gap-7`  | `grid-column-gap: 2.37em`                  |
+| `.dcf-col-gap-8`  | `grid-column-gap: 3.16em`                  |
+| `.dcf-col-gap-9`  | `grid-column-gap: 4.21em`                  |
+| `.dcf-col-gap-10` | `grid-column-gap: 5.62em`                  |
+
 ### Row Gap
+
+Utility classes for row gap use the `row-gap` notation.
+
+| Class             | Declaration            |
+|-------------------|------------------------|
+| `.dcf-row-gap-1`  | `grid-row-gap: .42em`  |
+| `.dcf-row-gap-2`  | `grid-row-gap: .56em`  |
+| `.dcf-row-gap-3`  | `grid-row-gap: .75em`  |
+| `.dcf-row-gap-4`  | `grid-row-gap: 1em`    |
+| `.dcf-row-gap-5`  | `grid-row-gap: 1.33em` |
+| `.dcf-row-gap-6`  | `grid-row-gap: 1.78em` |
+| `.dcf-row-gap-7`  | `grid-row-gap: 2.37em` |
+| `.dcf-row-gap-8`  | `grid-row-gap: 3.16em` |
+| `.dcf-row-gap-9`  | `grid-row-gap: 4.21em` |
+| `.dcf-row-gap-10` | `grid-row-gap: 5.62em` |
 
 ## Height & Width
 ### Height
