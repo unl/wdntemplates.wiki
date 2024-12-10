@@ -102,6 +102,44 @@ _These keys only work when focus is on the button_
 </script>
 ```
 
+# Card As Link
+
+Card as link will allow cards to be a clickable link with the link defined by `dcf-card-link`. This component rely on specific CSS classes.
+
+| Events | Dispatches/Listens | Description |
+| ------ | ------------------ | ----------- |
+| `mousedown` | Listens | When the mouse is pressed down a timer starts |
+| `mouseup` | Listens | When the mouse is released and the timer is within 200 milliseconds then the link will be clicked |
+
+```html
+<!-- Example Card as Link -->
+<div class="dcf-card dcf-card-as-link dcf-d-flex dcf-flex-col">
+  <div class="dcf-card-block dcf-2nd">
+    <h2><a class="dcf-card-link" href="https://www.unl.edu/">Church-key ennui gastropub</a></h2>
+    <p>Sriracha Etsy XOXO street art, chillwave 8-bit hoodie <abbr>VHS</abbr> blog Pitchfork authentic paleo ethical messenger bag. Raw denim Blue Bottle flannel Carles Williamsburg narwhal, cray drinking vinegar messenger bag gluten-free twee ugh. <a href="https://www.google.com/">Here's another link</a></p>
+  </div>
+  <div class="dcf-ratio dcf-ratio-16x9 dcf-1st">
+    <img
+      class="dcf-ratio-child dcf-obj-fit-cover dcf-h-100% dcf-w-100%"
+      sizes="(min-width: 41.956em) 43vw, 88vw"
+      srcset="wdn/templates_5.3/images/dev/150821-tunnel-325-sm-min.jpg 284w,
+  wdn/templates_5.3/images/dev/150821-tunnel-325-md-min.jpg 505w,
+  wdn/templates_5.3/images/dev/150821-tunnel-325-lg-min.jpg 898w,
+  wdn/templates_5.3/images/dev/150821-tunnel-325-xl-min.jpg 1596w"
+      src="data:image/gif;base64,R0lGODlhAQABAAAAADs="
+      alt="">
+  </div>
+</div>
+
+<!-- This is only required once per page with card as link -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('card-as-link');
+  });
+</script>
+```
+
+
 # Collapsible Field Set
 
 Collapsible field set's are field sets that can be collapsed. This will add a toggle button in the legend and allow the contents within the field set to be collapsible. This component builds on the button toggles component. This component rely on specific CSS classes and does have CSS animations that will take place during the toggling.
@@ -451,7 +489,7 @@ Any selections in the search select will be synced with the search so no additio
 
 # Tabs
 
-Tabs are a standard UI design pattern. The implementation of this component has evolved over the years so there are many ways to define a tabs section in the HTML. This component rely on specific CSS classes and does have CSS animations that will take place during the use.
+Tabs are a standard UI design pattern. The implementation of this component has evolved over the years so there are many ways to define a tabs section in the HTML. This component rely on specific CSS classes.
 
 Tabs can either be defined by using a `ul`/`ol` tag for the tab links, or we can add the class `dcf-tabs-panel-title` on an element to declare the text of the tab link. If we omit the `ul`/`ol` and do not define an element with `dcf-tabs-panel-title` then the tab link's text will be set as `Untitled`.
 
