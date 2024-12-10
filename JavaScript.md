@@ -453,12 +453,13 @@ Any selections in the search select will be synced with the search so no additio
 
 Tabs are a standard UI design pattern. The implementation of this component has evolved over the years so there are many ways to define a tabs section in the HTML. This component rely on specific CSS classes and does have CSS animations that will take place during the use.
 
+Tabs can either be defined by using a `ul`/`ol` tag for the tab links, or we can add the class `dcf-tabs-panel-title` on an element to declare the text of the tab link. If we omit the `ul`/`ol` and do not define an element with `dcf-tabs-panel-title` then the tab link's text will be set as `Untitled`.
+
 | Options  | Data Attribute | Default value | Description |
 | -------- | -------------- | ----------- | ------ |
 | Default Tab | `data-default` | `'false'` | This can be set to `true` on a tab panel and if it is set then when the page loads then that tab will be opened by default if no URL hash is found |
 | Tab Hidden | `data-tab-hidden` | `'false'` | This can be set to `true` on a tab panel to hide that tab panel. We can also set the `hidden` attribute on the tab link to hide the tab if we define the `ol`/`ul` |
 | URL Tracking | `data-url-tracking` | `'false'` | This can be set to `true` on the tab group and this will track the selected tab panel via a URL parameter instead of just the URL hash. This is helpful if your backend code needs to know which tab the user was on |
-
 
 | Events | Dispatches/Listens | Description |
 | ------ | ------------------ | ----------- |
