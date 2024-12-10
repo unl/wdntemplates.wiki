@@ -1717,6 +1717,7 @@ Utility classes for line height use the `lh` notation.
 | `.dcf-lh-4` | `line-height: 1.5`  |
 
 ### Text Transform
+
 | Class            | Declaration                  |
 |------------------|------------------------------|
 |`.dcf-capitalize` | `text-transform: capitalize` |
@@ -1725,6 +1726,7 @@ Utility classes for line height use the `lh` notation.
 |`.dcf-case-reset` | `text-transform: none`       |
 
 ## Visibility
+
 | Class           | Declaration or Description      |
 |-----------------|---------------------------------|
 |`.dcf-invisible` | `visibility: hidden`            |
@@ -1732,6 +1734,7 @@ Utility classes for line height use the `lh` notation.
 |`.dcf-sr-only`   | visible for screen readers only |
 
 ## Z-index
+
 | Class     | Declaration  |
 |-----------|--------------|
 |`.dcf-z-0` | `z-index: 0` |
@@ -1742,6 +1745,7 @@ Utility classes for line height use the `lh` notation.
 
 ## Background Blend Modes
 Utility classes to apply `background-blend-mode` to elements.
+
 | Class                | Declaration                         |
 |----------------------|-------------------------------------|
 | `.unl-bg-multiply`   | `background-blend-mode: multiply`   |
@@ -1751,44 +1755,48 @@ Utility classes to apply `background-blend-mode` to elements.
 Utility classes for background colors use the `bg` notation.
 
 ### Primary Brand Background Colors
-| Class                | Hex Color | Description        |
-|----------------------|-----------|--------------------|
-| `.unl-bg-scarlet`    | `#d00000` | scarlet            |
-| `.unl-bg-cream`      | `#fefdfa` | cream              |
-| `.unl-bg-cream@dark` | `#fefdfa` | cream in dark mode |
+
+| Class                | Hex Color                                                                                                  | Description        |
+|----------------------|------------------------------------------------------------------------------------------------------------|--------------------|
+| `.unl-bg-scarlet`    | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | scarlet            |
+| `.unl-bg-cream`      | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`   | cream              |
+| `.unl-bg-cream@dark` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`   | cream in dark mode |
 
 ### Secondary Brand Background Colors
 Use in infographics, charts and graphs. **Do not flood!**
-| Class                       | Hex Color | Description               |
-|-----------------------------|-----------|---------------------------|
-| `.unl-bg-cerulean`          | `#42a7c6` | cerulean                  |
-| `.unl-bg-green`             | `#00784e` | green                     |
-| `.unl-bg-light-green`       | `#e7f1ea` | light green               |
-| `.unl-bg-light-green@dark`  | `#e7f1ea` | light green in dark mode  |
-| `.unl-bg-blue`              | `#007197` | blue                      |
-| `.unl-bg-light-blue`        | `#e7f0f0` | light blue in dark mode   |
-| `.unl-bg-light-blue@dark`   | `#e7f0f0` | light blue in dark mode   |
-| `.unl-bg-purple`            | `#b32d9c` | purple                    |
-| `.unl-bg-light-purple`      | `#f7eaf1` | light purple              |
-| `.unl-bg-light-purple@dark` | `#f7eaf1` | light purple in dark mode |
-| `.unl-bg-yellow`            | `#ffd74e` | yellow                    |
-| `.unl-bg-orange`            | `#f58a1f` | orange                    |
+
+| Class                       | Hex Color                                                                                                       | Description               |
+|-----------------------------|-----------------------------------------------------------------------------------------------------------------|---------------------------|
+| `.unl-bg-cerulean`          | <img valign="middle" alt="cerulean" src="https://readme-swatches.vercel.app/42a7c6?style=round"/> `#42a7c6`     | cerulean                  |
+| `.unl-bg-green`             | <img valign="middle" alt="green" src="https://readme-swatches.vercel.app/00784e?style=round"/> `#00784e`        | green                     |
+| `.unl-bg-light-green`       | <img valign="middle" alt="light green" src="https://readme-swatches.vercel.app/e7f1ea?style=round"/> `#e7f1ea`  | light green               |
+| `.unl-bg-light-green@dark`  | <img valign="middle" alt="light green" src="https://readme-swatches.vercel.app/e7f1ea?style=round"/> `#e7f1ea`  | light green in dark mode  |
+| `.unl-bg-blue`              | <img valign="middle" alt="blue" src="https://readme-swatches.vercel.app/007197?style=round"/> `#007197`         | blue                      |
+| `.unl-bg-light-blue`        | <img valign="middle" alt="light blue" src="https://readme-swatches.vercel.app/e7f0f0?style=round"/> `#e7f0f0`   | light blue in dark mode   |
+| `.unl-bg-light-blue@dark`   | <img valign="middle" alt="light blue" src="https://readme-swatches.vercel.app/e7f0f0?style=round"/> `#e7f0f0`   | light blue in dark mode   |
+| `.unl-bg-purple`            | <img valign="middle" alt="purple" src="https://readme-swatches.vercel.app/b32d9c?style=round"/> `#b32d9c`       | purple                    |
+| `.unl-bg-light-purple`      | <img valign="middle" alt="light purple" src="https://readme-swatches.vercel.app/f7eaf1?style=round"/> `#f7eaf1` | light purple              |
+| `.unl-bg-light-purple@dark` | <img valign="middle" alt="light purple" src="https://readme-swatches.vercel.app/f7eaf1?style=round"/> `#f7eaf1` | light purple in dark mode |
+| `.unl-bg-yellow`            | <img valign="middle" alt="yellow" src="https://readme-swatches.vercel.app/ffd74e?style=round"/> `#ffd74e`       | yellow                    |
+| `.unl-bg-orange`            | <img valign="middle" alt="orange" src="https://readme-swatches.vercel.app/f58a1f?style=round"/> `#f58a1f`       | orange                    |
 
 ### User Interface Background Colors
-| Class                         | Hex Color | Description                |
-|-------------------------------|-----------|----------------------------|
-| `.unl-bg-lightest-gray`       | `#f6f6f5` | lightest gray              |
-| `.unl-bg-lightest-gray@dark`  | `#f6f6f5` | lightest gray in dark mode |
-| `.unl-bg-lighter-gray`        | `#ebebea` | lighter gray               |
-| `.unl-bg-lighter-gray@dark`   | `#ebebea` | lighter gray in dark mode  |
-| `.unl-bg-light-gray`          | `#e3e3e2` | light gray                 |
-| `.unl-bg-light-gray@dark`     | `#e3e3e2` | light gray in dark mode    |
-| `.unl-bg-dark-gray`           | `#6b6b68` | dark gray                  |
-| `.unl-bg-darker-gray`         | `#424240` | darker gray                |
-| `.unl-bg-darkest-gray`        | `#242423` | darkest gray               |
+
+| Class                         | Hex Color                                                                                                        | Description                |
+|-------------------------------|------------------------------------------------------------------------------------------------------------------|----------------------------|
+| `.unl-bg-lightest-gray`       | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray              |
+| `.unl-bg-lightest-gray@dark`  | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray in dark mode |
+| `.unl-bg-lighter-gray`        | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray               |
+| `.unl-bg-lighter-gray@dark`   | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray in dark mode  |
+| `.unl-bg-light-gray`          | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray                 |
+| `.unl-bg-light-gray@dark`     | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray in dark mode    |
+| `.unl-bg-dark-gray`           | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray                  |
+| `.unl-bg-darker-gray`         | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray                |
+| `.unl-bg-darkest-gray`        | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray               |
 
 ## Background Images
 Utility classes for background images use the `bg` notation. Illustrated patterns can be combined with the `.unl-bg-soft-light` class which applies a soft light background blend mode to the image and allows for the pattern to be placed over any background color.
+
 | Class                        | Description                                     |
 |------------------------------|-------------------------------------------------|
 | `.unl-bg-grit`               | grit background pattern                         |
@@ -1801,73 +1809,78 @@ Utility classes for background images use the `bg` notation. Illustrated pattern
 
 ### Border Colors (All Sides)
 Utility classes for border colors (all sides) use the `b` notation.
-| Class                  | Hex Color | Description              |
-|------------------------|-----------|--------------------------|
-| `.unl-b-scarlet`       | `#d00000` | scarlet, all sides       |
-| `.unl-b-cream`         | `#fefdfa` | cream, all sides         |
-| `.unl-b-lightest-gray` | `#f6f6f5` | lightest gray, all sides |
-| `.unl-b-lighter-gray`  | `#ebebea` | lighter gray, all sides  |
-| `.unl-b-light-gray`    | `#e3e3e2` | light gray, all sides    |
-| `.unl-b-gray`          | `#c7c8ca` | gray, all sides          |
-| `.unl-b-dark-gray`     | `#6b6b68` | dark gray, all sides     |
-| `.unl-b-darker-gray`   | `#424240` | darker gray, all sides   |
-| `.unl-b-darkest-gray`  | `#242423` | darkest gray, all sides  |
+
+| Class                  | Hex Color                                                                                                        | Description              |
+|------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------|
+| `.unl-b-scarlet`       | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000`       | scarlet, all sides       |
+| `.unl-b-cream`         | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`         | cream, all sides         |
+| `.unl-b-lightest-gray` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray, all sides |
+| `.unl-b-lighter-gray`  | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray, all sides  |
+| `.unl-b-light-gray`    | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray, all sides    |
+| `.unl-b-gray`          | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca`          | gray, all sides          |
+| `.unl-b-dark-gray`     | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray, all sides     |
+| `.unl-b-darker-gray`   | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray, all sides   |
+| `.unl-b-darkest-gray`  | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray, all sides  |
 
 ### Border Top Colors
 Utility classes for `border-top` colors use the `bt` notation.
-| Class                   | Hex Color | Description        |
-|-------------------------|-----------|--------------------|
-| `.unl-bt-scarlet`       | `#d00000` | scarlet, top       |
-| `.unl-bt-cream`         | `#fefdfa` | cream, top         |
-| `.unl-bt-lightest-gray` | `#f6f6f5` | lightest gray, top |
-| `.unl-bt-lighter-gray`  | `#ebebea` | lighter gray, top  |
-| `.unl-bt-light-gray`    | `#e3e3e2` | light gray, top    |
-| `.unl-bt-gray`          | `#c7c8ca` | gray, top          |
-| `.unl-bt-dark-gray`     | `#6b6b68` | dark gray, top     |
-| `.unl-bt-darker-gray`   | `#424240` | darker gray, top   |
-| `.unl-bt-darkest-gray`  | `#242423` | darkest gray, top  |
+
+| Class                   | Hex Color                                                                                                        | Description        |
+|-------------------------|------------------------------------------------------------------------------------------------------------------|--------------------|
+| `.unl-bt-scarlet`       | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000`       | scarlet, top       |
+| `.unl-bt-cream`         | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`         | cream, top         |
+| `.unl-bt-lightest-gray` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray, top |
+| `.unl-bt-lighter-gray`  | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray, top  |
+| `.unl-bt-light-gray`    | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray, top    |
+| `.unl-bt-gray`          | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca`          | gray, top          |
+| `.unl-bt-dark-gray`     | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray, top     |
+| `.unl-bt-darker-gray`   | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray, top   |
+| `.unl-bt-darkest-gray`  | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray, top  |
 
 ### Border Right Colors
 Utility classes for `border-right` colors use the `br` notation.
-| Class                   | Hex Color | Description          |
-|-------------------------|-----------|----------------------|
-| `.unl-br-scarlet`       | `#d00000` | scarlet, right       |
-| `.unl-br-cream`         | `#fefdfa` | cream, right         |
-| `.unl-br-lightest-gray` | `#f6f6f5` | lightest gray, right |
-| `.unl-br-lighter-gray`  | `#ebebea` | lighter gray, right  |
-| `.unl-br-light-gray`    | `#e3e3e2` | light gray, right    |
-| `.unl-br-gray`          | `#c7c8ca` | gray, right          |
-| `.unl-br-dark-gray`     | `#6b6b68` | dark gray, right     |
-| `.unl-br-darker-gray`   | `#424240` | darker gray, right   |
-| `.unl-br-darkest-gray`  | `#242423` | darkest gray, right  |
+
+| Class                   | Hex Color                                                                                                        | Description          |
+|-------------------------|------------------------------------------------------------------------------------------------------------------|----------------------|
+| `.unl-br-scarlet`       | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000`       | scarlet, right       |
+| `.unl-br-cream`         | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`         | cream, right         |
+| `.unl-br-lightest-gray` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray, right |
+| `.unl-br-lighter-gray`  | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray, right  |
+| `.unl-br-light-gray`    | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray, right    |
+| `.unl-br-gray`          | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca`          | gray, right          |
+| `.unl-br-dark-gray`     | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray, right     |
+| `.unl-br-darker-gray`   | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray, right   |
+| `.unl-br-darkest-gray`  | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray, right  |
 
 ### Border Bottom Colors
 Utility classes for `border-bottom` colors use the `bb` notation.
-| Class                   | Hex Color | Description           |
-|-------------------------|-----------|-----------------------|
-| `.unl-bb-scarlet`       | `#d00000` | scarlet, bottom       |
-| `.unl-bb-cream`         | `#fefdfa` | cream, bottom         |
-| `.unl-bb-lightest-gray` | `#f6f6f5` | lightest gray, bottom |
-| `.unl-bb-lighter-gray`  | `#ebebea` | lighter gray, bottom  |
-| `.unl-bb-light-gray`    | `#e3e3e2` | light gray, bottom    |
-| `.unl-bb-gray`          | `#c7c8ca` | gray, bottom          |
-| `.unl-bb-dark-gray`     | `#6b6b68` | dark gray, bottom     |
-| `.unl-bb-darker-gray`   | `#424240` | darker gray, bottom   |
-| `.unl-bb-darkest-gray`  | `#242423` | darkest gray, bottom  |
+
+| Class                   | Hex Color                                                                                                        | Description           |
+|-------------------------|------------------------------------------------------------------------------------------------------------------|-----------------------|
+| `.unl-bb-scarlet`       | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000`       | scarlet, bottom       |
+| `.unl-bb-cream`         | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`         | cream, bottom         |
+| `.unl-bb-lightest-gray` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray, bottom |
+| `.unl-bb-lighter-gray`  | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray, bottom  |
+| `.unl-bb-light-gray`    | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray, bottom    |
+| `.unl-bb-gray`          | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca`          | gray, bottom          |
+| `.unl-bb-dark-gray`     | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray, bottom     |
+| `.unl-bb-darker-gray`   | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray, bottom   |
+| `.unl-bb-darkest-gray`  | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray, bottom  |
 
 ### Border Left Colors
 Utility classes for `border-left` colors use the `bl` notation.
-| Class                   | Hex Color | Description         |
-|-------------------------|-----------|---------------------|
-| `.unl-bl-scarlet`       | `#d00000` | scarlet, left       |
-| `.unl-bl-cream`         | `#fefdfa` | cream, left         |
-| `.unl-bl-lightest-gray` | `#f6f6f5` | lightest gray, left |
-| `.unl-bl-lighter-gray`  | `#ebebea` | lighter gray, left  |
-| `.unl-bl-light-gray`    | `#e3e3e2` | light gray, left    |
-| `.unl-bl-gray`          | `#c7c8ca` | gray, left          |
-| `.unl-bl-dark-gray`     | `#6b6b68` | dark gray, left     |
-| `.unl-bl-darker-gray`   | `#424240` | darker gray, left   |
-| `.unl-bl-darkest-gray`  | `#242423` | darkest gray, left  |
+
+| Class                   | Hex Color                                                                                                        | Description         |
+|-------------------------|------------------------------------------------------------------------------------------------------------------|---------------------|
+| `.unl-bl-scarlet`       | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000`       | scarlet, left       |
+| `.unl-bl-cream`         | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`         | cream, left         |
+| `.unl-bl-lightest-gray` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray, left |
+| `.unl-bl-lighter-gray`  | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray, left  |
+| `.unl-bl-light-gray`    | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray, left    |
+| `.unl-bl-gray`          | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca`          | gray, left          |
+| `.unl-bl-dark-gray`     | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray, left     |
+| `.unl-bl-darker-gray`   | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray, left   |
+| `.unl-bl-darkest-gray`  | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray, left  |
 
 ## Box Shadow
 Add a `box-shadow` to an element with `.unl-box-shadow`
@@ -1875,147 +1888,152 @@ Add a `box-shadow` to an element with `.unl-box-shadow`
 ## Colors
 
 ### Primary Brand Colors
-| Class               | Hex Color | Description          |
-|---------------------|-----------|----------------------|
-| `.unl-scarlet`      | `#d00000` | scarlet              |
-| `.unl-scarlet@dark` | `#d00000` | scarlet in dark mode |
-| `.unl-cream`        | `#fefdfa` | cream                |
-| `.unl-gray`         | `#c7c8ca` | gray                 |
+
+| Class               | Hex Color                                                                                                  | Description          |
+|---------------------|------------------------------------------------------------------------------------------------------------|----------------------|
+| `.unl-scarlet`      | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | scarlet              |
+| `.unl-scarlet@dark` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | scarlet in dark mode |
+| `.unl-cream`        | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`   | cream                |
+| `.unl-gray`         | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca`    | gray                 |
 
 ### Secondary Brand Colors
-| Class                    | Hex Color | Description         |
-|--------------------------|-----------|---------------------|
-| `.unl-cerulean`          | `#42a7c6` | cerulean            |
-| `.unl-green`             | `#00784e` | green               |
-| `.unl-green@dark`        | `#00784e` | green in dark mode  |
-| `.unl-light-green`       | `#e7f1ea` | light green         |
-| `.unl-blue`              | `#007197` | blue                |
-| `.unl-blue@dark`         | `#007197` | blue in dark mode   |
-| `.unl-light-blue`        | `#e7f0f0` | light blue          |
-| `.unl-purple`            | `#b32d9c` | purple              |
-| `.unl-light-purple@dark` | `#b32d9c` | purple in dark mode |
-| `.unl-light-purple`      | `#f7eaf1` | light purple        |
-| `.unl-yellow`            | `#ffd74e` | yellow              |
-| `.unl-orange`            | `#f58a1f` | orange              |
+
+| Class                    | Hex Color                                                                                                       | Description         |
+|--------------------------|-----------------------------------------------------------------------------------------------------------------|---------------------|
+| `.unl-cerulean`          | <img valign="middle" alt="cerulean" src="https://readme-swatches.vercel.app/42a7c6?style=round"/> `#42a7c6`     | cerulean            |
+| `.unl-green`             | <img valign="middle" alt="green" src="https://readme-swatches.vercel.app/00784e?style=round"/> `#00784e`        | green               |
+| `.unl-green@dark`        | <img valign="middle" alt="green" src="https://readme-swatches.vercel.app/00784e?style=round"/> `#00784e`        | green in dark mode  |
+| `.unl-light-green`       | <img valign="middle" alt="light green" src="https://readme-swatches.vercel.app/e7f1ea?style=round"/> `#e7f1ea`  | light green         |
+| `.unl-blue`              | <img valign="middle" alt="blue" src="https://readme-swatches.vercel.app/007197?style=round"/> `#007197`         | blue                |
+| `.unl-blue@dark`         | <img valign="middle" alt="blue" src="https://readme-swatches.vercel.app/007197?style=round"/> `#007197`         | blue in dark mode   |
+| `.unl-light-blue`        | <img valign="middle" alt="light blue" src="https://readme-swatches.vercel.app/e7f0f0?style=round"/> `#e7f0f0`   | light blue          |
+| `.unl-purple`            | <img valign="middle" alt="purple" src="https://readme-swatches.vercel.app/b32d9c?style=round"/> `#b32d9c`       | purple              |
+| `.unl-light-purple@dark` | <img valign="middle" alt="purple" src="https://readme-swatches.vercel.app/b32d9c?style=round"/> `#b32d9c`       | purple in dark mode |
+| `.unl-light-purple`      | <img valign="middle" alt="light purple" src="https://readme-swatches.vercel.app/f7eaf1?style=round"/> `#f7eaf1` | light purple        |
+| `.unl-yellow`            | <img valign="middle" alt="yellow" src="https://readme-swatches.vercel.app/ffd74e?style=round"/> `#ffd74e`       | yellow              |
+| `.unl-orange`            | <img valign="middle" alt="orange" src="https://readme-swatches.vercel.app/f58a1f?style=round"/> `#f58a1f`       | orange              |
 
 ### User Interface Brand Colors
-| Class                    | Hex Color | Description               |
-|--------------------------|-----------|---------------------------|
-| `.unl-lightest-gray`     | `#f6f6f5` | lightest gray             |
-| `.unl-lighter-gray`      | `#ebebea` | lighter gray              |
-| `.unl-light-gray`        | `#e3e3e2` | light gray                |
-| `.unl-dark-gray`         | `#6b6b68` | dark gray                 |
-| `.unl-dark-gray@dark`    | `#6b6b68` | dark gray in dark mode    |
-| `.unl-darker-gray`       | `#424240` | darker gray               |
-| `.unl-darker-gray@dark`  | `#424240` | darker gray in dark mode  |
-| `.unl-darkest-gray`      | `#242423` | darkest gray              |
-| `.unl-darkest-gray@dark` | `#242423` | darkest gray in dark mode |
+
+| Class                    | Hex Color                                                                                                        | Description               |
+|--------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------|
+| `.unl-lightest-gray`     | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | lightest gray             |
+| `.unl-lighter-gray`      | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea`  | lighter gray              |
+| `.unl-light-gray`        | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2`    | light gray                |
+| `.unl-dark-gray`         | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray                 |
+| `.unl-dark-gray@dark`    | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68`     | dark gray in dark mode    |
+| `.unl-darker-gray`       | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray               |
+| `.unl-darker-gray@dark`  | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240`   | darker gray in dark mode  |
+| `.unl-darkest-gray`      | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray              |
+| `.unl-darkest-gray@dark` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423`  | darkest gray in dark mode |
 
 ### Color Variables
-| Variable Name                        | Light Mode Value        | Dark Mode Value        |
+
+| Variable Name | Light Mode Value | Dark Mode Value |
 |--------------------------------------|-------------------------|------------------------|
-| `--bg-badge`                         | `#6b6b68`               | `#e3e3e2`              |
-| `--bg-body`                          | `#fefdfa`               | `#242423`              |
-| `--bg-brand-alpha`                   | `#d00000`               | `#d00000`              |
-| `--bg-brand-light-zeta`              | `#e7f1ea`               | `#00784e`              |
-| `--bg-brand-light-eta`               | `#e7f0f0`               | `#007197`              |
-| `--bg-brand-light-theta`             | `#f7eaf1`               | `#b32d9c`              |
-| `--bg-btn-inverse-primary`           | `#ebebea`               | `#ebebea`              |
-| `--bg-btn-inverse-secondary`         | `transparent`           | `transparent`          |
-| `--bg-btn-inverse-tertiary`          | `transparent`           | `transparent`          |
-| `--bg-btn-primary`                   | `#d00000`               | `#ebebea`              |
-| `--bg-btn-primary-hover`             | `#9d0000`               | `#ffffff`              |
-| `--bg-btn-secondary`                 | `#ffffff`               | `transparent`          |
-| `--bg-btn-secondary-tertiary-hover`  | `rgba(157,0,0,0.07)`    | `hsla(0,0%,100%,0.07)` |
-| `--bg-btn-tertiary`                  | `transparent`           | `transparent`          |
-| `--bg-card`                          | `#fefdfa`               | `#393937`               |
-| `--bg-code`                          | `rgba(0,0,0,0.05)`      | `hsla(0,0%,100%,0.1)`  |
-| `--bg-dialog`                        | `#ffffff`               | `#393937`              |
-| `--bg-input`                         | `#ffffff`               | `#1f1f1e`              |
-| `--bg-input-disabled`                | `#ebebea`               | `#424240`              |
-| `--bg-input-group-addon`             | `#f6f6f5`               | `#6b6b68`              |
-| `--bg-inverse`                       | `#424240`               | `#c7c8ca`              |
-| `--bg-kbd`                           | `#000000`               | `#000000`              |
-| `--bg-light-gray`                    | `#e3e3e2`               | `#333332`              |
-| `--bg-lighter-gray`                  | `#ebebea`               | `#2e2e2d`              |
-| `--bg-lightest-gray`                 | `#f6f6f5`               | `#292928`              |
-| `--bg-mark`                          | `#ffff00`               | `#ffff00`              |
-| `--bg-modal-header`                  | `#fefdfa`               | `#242423`              |
-| `--bg-modal-wrapper`                 | `#fefdfa`               | `#242423`              |
-| `--bg-overlay-dark`                  | `rgba(36,36,35,0.94)`   | `rgba(0,0,0,0.94)`     |
-| `--bg-overlay-light`                 | `hsla(45,67%,99%,0.94)` | `rgba(0,0,0,0.94)`     |
-| `--bg-pre`                           | `rgba(0,0,0,0.05)`      | `rgba(0,0,0,0.05)`     |
-| `--bg-radio`                         | `#424240`               | `#c7c8ca`              |
-| `--bg-required`                      | `transparent`           | `rgba(157,0,0,0.25)`   |
-| `--bg-select-1`                      | `#ffffff`               | `#1f1f1e`              |
-| `--bg-select-2`                      | `#ffffff`               | `#1f1f1e`              |
-| `--bg-table-stripe`                  | `#f6f6f5`               | `#242423`              |
-| `--bg-tab-selected`                  | `#ffffff`               | `#393937`              |
-| `--bg-tabs-panel`                    | `#ffffff`               | `#393937`              |
-| `--bg-white`                         | `#ffffff`               | `#393937`              |
-| `--b`                                | `#e3e3e2`               | `#424240`              |
-| `--b-breadcrumb-arrow`               | `#c7c8ca`               | `#c7c8ca`              |
-| `--b-btn-primary`                    | `#d00000`               | `#ebebea`              |
-| `--b-btn-primary-hover`              | `#9d0000`               | `#ffffff`              |
-| `--b-btn-secondary`                  | `currentColor`          | `currentColor`         |
-| `--b-btn-tertiary`                   | `transparent`           | `transparent`          |
-| `--b-btn-inverse-primary`            | `#ebebea`               | `#ebebea`              |
-| `--b-btn-inverse-secondary`          | `currentColor`          | `currentColor`         |
-| `--b-btn-inverse-tertiary`           | `transparent`           | `transparent`          |
-| `--b-checkmark`                      | `#424240`               | `#c7c8ca`              |
-| `--b-fieldset`                       | `#e3e3e2`               | `#c7c8ca`              |
-| `--b-input`                          | `#c7c8ca`               | `#6b6b68`              |
-| `--b-input-checked`                  | `#424240`               | `#c7c8ca`              |
-| `--b-input-focus`                    | `#007197`               | `#42a7c6`              |
-| `--b-input-group-addon`              | `#c7c8ca`               | `#6b6b68`              |
-| `--b-input-hover`                    | `#6b6b68`               | `#c7c8ca`              |
-| `--b-light-gray`                     | `#e3e3e2`               | `#424240`              |
-| `--b-lighter-gray`                   | `#ebebea`               | `#424240`              |
-| `--b-lightest-gray`                  | `#f6f6f5`               | `#424240`              |
-| `--b-required`                       | `transparent`           | `#9e0000`              |
-| `--b-table`                          | `#e3e3e2`               | `#424240`              |
-| `--b-tab`                            | `#e3e3e2`               | `#424240`              |
-| `--b-tabs-panel`                     | `#e3e3e2`               | `#424240`              |
-| `--active`                           | `#9d0000`               | `#a0d2e0`              |
-| `--badge`                            | `#fefdfa`               | `#242423`              |
-| `--body`                             | `#424240`               | `#c7c8ca`              |
-| `--brand-alpha`                      | `#d00000`               | `#f6f6f5`              |
-| `--brand-zeta`                       | `#00784e`               | `#e7f1ea`              |
-| `--brand-eta`                        | `#007197`               | `#e7f0f0`              |
-| `--brand-theta`                      | `#b32d9c`               | `#f7eaf1`              |
-| `--brand-iota`                       | `#ffd74e`               | `#ffd74e`              |
-| `--brand-kappa`                      | `#f58a1f`               | `#f58a1f`              |
-| `--btn-inverse-primary`              | `#d00000`               | `#d00000`              |
-| `--btn-inverse-secondary`            | `#ebebea`               | `#ebebea`              |
-| `--btn-inverse-tertiary`             | `#ebebea`               | `#ebebea`              |
-| `--btn-primary`                      | `#ffffff`               | `#d00000`              |
-| `--btn-secondary`                    | `#d00000`               | `#ebebea`              |
-| `--btn-secondary-tertiary-hover`     | `#9d0000`               | `#ffffff`              |
-| `--btn-tertiary`                     | `#d00000`               | `#ebebea`              |
-| `--caption`                          | `#242423`               | `#fefdfa`              |
-| `--code`                             | `#5c5c59`               | `#e1e2e3`              |
-| `--dark-gray`                        | `#6b6b68`               | `#e3e3e2`              |
-| `--darker-gray`                      | `#424240`               | `#ebebea`              |
-| `--darkest-gray`                     | `#242423`               | `#f6f6f5`              |
-| `--figcaption`                       | `#6b6b68`               | `#a4a4a1`              |
-| `--focus-outline`                    | `#007197`               | `#42a7c6`              |
-| `--form-help`                        | `#6b6b68`               | `#a4a4a1`              |
-| `--heading`                          | `#242423`               | `#fefdfa`              |
-| `--hover`                            | `#9d0000`               | `#a0d2e0`              |
-| `--input-group-addon`                | `#6b6b68`               | `#a4a4a1`              |
-| `--inverse`                          | `#fefdfa`               | `#242423`              |
-| `--inverse-active`                   | `#fefdfa`               | `#242423`              |
-| `--inverse-hover`                    | `#fefdfa`               | `#242423`              |
-| `--inverse-link`                     | `#fefdfa`               | `#242423`              |
-| `--inverse-visited`                  | `#fefdfa`               | `#242423`              |
-| `--kbd`                              | `#00ff00`               | `#00ff00`              |
-| `--link`                             | `#d00000`               | `#71bdd3`              |
-| `--required`                         | `#d00000`               | `#fefdfa`              |
-| `--select`                           | `#424240`               | `#c7c8ca`              |
-| `--tab-selected`                     | `#424240`               | `#c7c8ca`              |
-| `--visited`                          | `#9d0000`               | `#a0d2e0`              |
+| `--bg-badge` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` |
+| `--bg-body` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--bg-brand-alpha` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` |
+| `--bg-brand-light-zeta` | <img valign="middle" alt="light green" src="https://readme-swatches.vercel.app/e7f1ea?style=round"/> `#e7f1ea` | <img valign="middle" alt="green" src="https://readme-swatches.vercel.app/00784e?style=round"/> `#00784e` |
+| `--bg-brand-light-eta` | <img valign="middle" alt="light blue" src="https://readme-swatches.vercel.app/e7f0f0?style=round"/> `#e7f0f0` | <img valign="middle" alt="blue" src="https://readme-swatches.vercel.app/007197?style=round"/> `#007197` |
+| `--bg-brand-light-theta` | <img valign="middle" alt="light purple" src="https://readme-swatches.vercel.app/f7eaf1?style=round"/> `#f7eaf1` | <img valign="middle" alt="purple" src="https://readme-swatches.vercel.app/b32d9c?style=round"/> `#b32d9c` |
+| `--bg-btn-inverse-primary` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--bg-btn-inverse-secondary` | `transparent` | `transparent` |
+| `--bg-btn-inverse-tertiary` | `transparent` | `transparent` |
+| `--bg-btn-primary` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--bg-btn-primary-hover` | <img valign="middle" alt="dark scarlet" src="https://readme-swatches.vercel.app/9d0000?style=round"/> `#9d0000` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` |
+| `--bg-btn-secondary` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | `transparent` |
+| `--bg-btn-secondary-tertiary-hover` | `rgba(157,0,0,0.07)` | `hsla(0,0%,100%,0.07)` |
+| `--bg-btn-tertiary` | `transparent` | `transparent` |
+| `--bg-card` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darker gray 1" src="https://readme-swatches.vercel.app/393937?style=round"/> `#393937` |
+| `--bg-code` | `rgba(0,0,0,0.05)` | `hsla(0,0%,100%,0.1)` |
+| `--bg-dialog` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="darker gray 1" src="https://readme-swatches.vercel.app/393937?style=round"/> `#393937` |
+| `--bg-input` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="almost black" src="https://readme-swatches.vercel.app/1f1f1e?style=round"/> `#1f1f1e` |
+| `--bg-input-disabled` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--bg-input-group-addon` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` |
+| `--bg-inverse` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--bg-kbd` | <img valign="middle" alt="black" src="https://readme-swatches.vercel.app/000000?style=round"/> `#000000` | <img valign="middle" alt="black" src="https://readme-swatches.vercel.app/000000?style=round"/> `#000000`              |
+| `--bg-light-gray` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` | <img valign="middle" alt="darker gray 2" src="https://readme-swatches.vercel.app/333332?style=round"/> `#333332` |
+| `--bg-lighter-gray` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` | <img valign="middle" alt="darker gray 3" src="https://readme-swatches.vercel.app/2e2e2d?style=round"/> `#2e2e2d` |
+| `--bg-lightest-gray` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | <img valign="middle" alt="darker gray 4" src="https://readme-swatches.vercel.app/292928?style=round"/> `#292928` |
+| `--bg-mark` | <img valign="middle" alt="bright yellow" src="https://readme-swatches.vercel.app/ffff00?style=round"/> `#ffff00` | <img valign="middle" alt="bright yellow" src="https://readme-swatches.vercel.app/ffff00?style=round"/> `#ffff00` |
+| `--bg-modal-header` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--bg-modal-wrapper` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--bg-overlay-dark` | `rgba(36,36,35,0.94)` | `rgba(0,0,0,0.94)` |
+| `--bg-overlay-light` | `hsla(45,67%,99%,0.94)` | `rgba(0,0,0,0.94)` |
+| `--bg-pre` | `rgba(0,0,0,0.05)` | `rgba(0,0,0,0.05)` |
+| `--bg-radio` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--bg-required` | `transparent` | `rgba(157,0,0,0.25)` |
+| `--bg-select-1` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="almost black" src="https://readme-swatches.vercel.app/1f1f1e?style=round"/> `#1f1f1e` |
+| `--bg-select-2` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="almost black" src="https://readme-swatches.vercel.app/1f1f1e?style=round"/> `#1f1f1e` |
+| `--bg-table-stripe` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--bg-tab-selected` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="darker gray 1" src="https://readme-swatches.vercel.app/393937?style=round"/> `#393937` |
+| `--bg-tabs-panel` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="darker gray 1" src="https://readme-swatches.vercel.app/393937?style=round"/> `#393937` |
+| `--bg-white` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="darker gray 1" src="https://readme-swatches.vercel.app/393937?style=round"/> `#393937` |
+| `--b` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--b-breadcrumb-arrow` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--b-btn-primary` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--b-btn-primary-hover` | <img valign="middle" alt="dark scarlet" src="https://readme-swatches.vercel.app/9d0000?style=round"/> `#9d0000` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` |
+| `--b-btn-secondary` | `currentColor` | `currentColor` |
+| `--b-btn-tertiary` | `transparent` | `transparent` |
+| `--b-btn-inverse-primary` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--b-btn-inverse-secondary` | `currentColor` | `currentColor` |
+| `--b-btn-inverse-tertiary` | `transparent` | `transparent` |
+| `--b-checkmark` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--b-fieldset` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--b-input` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` |
+| `--b-input-checked` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--b-input-focus` | <img valign="middle" alt="blue" src="https://readme-swatches.vercel.app/007197?style=round"/> `#007197` | <img valign="middle" alt="cerulean" src="https://readme-swatches.vercel.app/42a7c6?style=round"/> `#42a7c6` |
+| `--b-input-group-addon` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` |
+| `--b-input-hover` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--b-light-gray` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--b-lighter-gray` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--b-lightest-gray` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--b-required` | `transparent` | <img valign="middle" alt="dark scarlet" src="https://readme-swatches.vercel.app/9d0000?style=round"/> `#9d0000` |
+| `--b-table` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--b-tab` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--b-tabs-panel` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` |
+| `--active` | <img valign="middle" alt="dark scarlet" src="https://readme-swatches.vercel.app/9d0000?style=round"/> `#9d0000` | <img valign="middle" alt="lighter cerulean" src="https://readme-swatches.vercel.app/a0d2e0?style=round"/> `#a0d2e0` |
+| `--badge` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa`               | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--brand-alpha` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` |
+| `--body` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--brand-zeta` | <img valign="middle" alt="green" src="https://readme-swatches.vercel.app/00784e?style=round"/> `#00784e` | <img valign="middle" alt="light green" src="https://readme-swatches.vercel.app/e7f1ea?style=round"/> `#e7f1ea` |
+| `--brand-eta` | <img valign="middle" alt="blue" src="https://readme-swatches.vercel.app/007197?style=round"/> `#007197` | <img valign="middle" alt="light blue" src="https://readme-swatches.vercel.app/e7f0f0?style=round"/> `#e7f0f0` |
+| `--brand-theta` | <img valign="middle" alt="purple" src="https://readme-swatches.vercel.app/b32d9c?style=round"/> `#b32d9c` | <img valign="middle" alt="light purple" src="https://readme-swatches.vercel.app/f7eaf1?style=round"/> `#f7eaf1` |
+| `--brand-iota` | <img valign="middle" alt="yellow" src="https://readme-swatches.vercel.app/ffd74e?style=round"/> `#ffd74e` | <img valign="middle" alt="yellow" src="https://readme-swatches.vercel.app/ffd74e?style=round"/> `#ffd74e` |
+| `--brand-kappa` | <img valign="middle" alt="orange" src="https://readme-swatches.vercel.app/f58a1f?style=round"/> `#f58a1f` | <img valign="middle" alt="orange" src="https://readme-swatches.vercel.app/f58a1f?style=round"/> `#f58a1f` |
+| `--btn-inverse-primary` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` |
+| `--btn-inverse-secondary` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--btn-inverse-tertiary` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--btn-primary` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` |
+| `--btn-secondary` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--btn-secondary-tertiary-hover` | <img valign="middle" alt="dark scarlet" src="https://readme-swatches.vercel.app/9d0000?style=round"/> `#9d0000` | <img valign="middle" alt="white" src="https://readme-swatches.vercel.app/ffffff?style=round"/> `#ffffff` |
+| `--btn-tertiary` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--caption` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` |
+| `--code` | <img valign="middle" alt="medium gray" src="https://readme-swatches.vercel.app/5c5c59?style=round"/> `#5c5c59` | <img valign="middle" alt="lightish gray" src="https://readme-swatches.vercel.app/e1e2e3?style=round"/> `#e1e2e3` |
+| `--dark-gray` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` | <img valign="middle" alt="light gray" src="https://readme-swatches.vercel.app/e3e3e2?style=round"/> `#e3e3e2` |
+| `--darker-gray` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="lighter gray" src="https://readme-swatches.vercel.app/ebebea?style=round"/> `#ebebea` |
+| `--darkest-gray` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` | <img valign="middle" alt="lightest gray" src="https://readme-swatches.vercel.app/f6f6f5?style=round"/> `#f6f6f5` |
+| `--figcaption` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` | <img valign="middle" alt="medium light gray" src="https://readme-swatches.vercel.app/a4a4a1?style=round"/> `#a4a4a1` |
+| `--focus-outline` | <img valign="middle" alt="blue" src="https://readme-swatches.vercel.app/007197?style=round"/> `#007197` | <img valign="middle" alt="cerulean" src="https://readme-swatches.vercel.app/42a7c6?style=round"/> `#42a7c6` |
+| `--form-help` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` | <img valign="middle" alt="medium light gray" src="https://readme-swatches.vercel.app/a4a4a1?style=round"/> `#a4a4a1` |
+| `--heading` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` |
+| `--hover` | <img valign="middle" alt="dark scarlet" src="https://readme-swatches.vercel.app/9d0000?style=round"/> `#9d0000` | <img valign="middle" alt="lightest cerulean" src="https://readme-swatches.vercel.app/a0d2e0?style=round"/> `#a0d2e0` |
+| `--input-group-addon` | <img valign="middle" alt="dark gray" src="https://readme-swatches.vercel.app/6b6b68?style=round"/> `#6b6b68` | <img valign="middle" alt="medium light gray" src="https://readme-swatches.vercel.app/a4a4a1?style=round"/> `#a4a4a1` |
+| `--inverse` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--inverse-active` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--inverse-hover` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--inverse-link` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--inverse-visited` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` | <img valign="middle" alt="darkest gray" src="https://readme-swatches.vercel.app/242423?style=round"/> `#242423` |
+| `--kbd` | <img valign="middle" alt="bright green" src="https://readme-swatches.vercel.app/00ff00?style=round"/> `#00ff00` | <img valign="middle" alt="bright green" src="https://readme-swatches.vercel.app/00ff00?style=round"/> `#00ff00` |
+| `--link` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="lighter cerulean" src="https://readme-swatches.vercel.app/71bdd3?style=round"/> `#71bdd3` |
+| `--required` | <img valign="middle" alt="scarlet" src="https://readme-swatches.vercel.app/d00000?style=round"/> `#d00000` | <img valign="middle" alt="cream" src="https://readme-swatches.vercel.app/fefdfa?style=round"/> `#fefdfa` |
+| `--select` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca` |
+| `--tab-selected` | <img valign="middle" alt="darker gray" src="https://readme-swatches.vercel.app/424240?style=round"/> `#424240` | <img valign="middle" alt="gray" src="https://readme-swatches.vercel.app/c7c8ca?style=round"/> `#c7c8ca |
+| `--visited` | <img valign="middle" alt="dark scarlet" src="https://readme-swatches.vercel.app/9d0000?style=round"/> `#9d0000` | <img valign="middle" alt="lightest cerulean" src="https://readme-swatches.vercel.app/a0d2e0?style=round"/> `#a0d2e0` |
 
 ## Fonts
+
 | Class               | Description                                                                                                                       |
 |---------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | `.unl-font-sans`    | `sans-serif font: Work Sans`                                                                                                      |
@@ -2025,6 +2043,7 @@ Add a `box-shadow` to an element with `.unl-box-shadow`
 
 ## Frames
 Add frames to an element.
+
 | Class               | Description                                           |
 |---------------------|-------------------------------------------------------|
 | `.unl-frame-circle` | Add a circular frame to an element                    |
@@ -2082,6 +2101,7 @@ Code for legacy hero:
 ```
 
 ## Letter Spacing
+
 | Class       | Declaration or Description                        |
 |-------------|---------------------------------------------------|
 | `.unl-ls-0` | `letter-spacing: 0`                               |
@@ -2091,6 +2111,7 @@ Code for legacy hero:
 | `.unl-ls-h` | slightly tighter letter-spacing to match headings |
 
 ## Scroll Animations
+
 | Class                             | Description                                                                    |
 |-----------------------------------|--------------------------------------------------------------------------------|
 | `.unl-scroll-fx-fade-in`          | fade from `0` to `1` `opacity` when scrolled into viewport                     |
@@ -2102,6 +2123,7 @@ Code for legacy hero:
 All of the above classes [require additional JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#scroll-animations) to be included once on the page.
 
 # Print
+
 | Class               | Description               |
 |---------------------|---------------------------|
 | `.dcf-d-none@print` | display none when printed |
