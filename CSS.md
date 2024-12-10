@@ -1632,14 +1632,89 @@ Utility classes for padding left use the `pl` notation.
 A table must have a defined width for `table-layout: fixed` to work. Use a width utility class (e.g., `.dcf-w-100%`) with `.dcf-table-fixed` on your desired `<table>`.
 
 ## Typography
+
 ### Font Size
+
+| Class           | Declaration or Description                        |
+|-----------------|---------------------------------------------------|
+| `.dcf-txt-base` | `font-size: 1rem`                                 |
+| `.dcf-txt-3xs`  | `font-size: .56em`                                |
+| `.dcf-txt-2xs`  | `font-size: .63em`                                |
+| `.dcf-txt-xs`   | `font-size: .75em`                                |
+| `.dcf-txt-sm`   | `font-size: .84em`                                |
+| `.dcf-txt-md`   | `font-size: 1em`                                  |
+| `.dcf-txt-lg`   | `font-size: 1.13em`                               |
+| `.dcf-txt-h6`   | `font-size: 1.13em`, equivalent to `h6` font size |
+| `.dcf-txt-h5`   | `font-size: 1.33em`, equivalent to `h5` font size |
+| `.dcf-txt-h4`   | `font-size: 1.5em`, equivalent to `h4` font size  |
+| `.dcf-txt-h3`   | `font-size: 1.78em`, equivalent to `h3` font size |
+| `.dcf-txt-h2`   | `font-size: 2em`, equivalent to `h2` font size    |
+| `.dcf-txt-h1`   | `font-size: 2.37em`, equivalent to `h1` font size |
+| `.dcf-txt-xl`   | `font-size: 2.67em`                               |
+| `.dcf-txt-2xl`  | `font-size: 3.16em`                               |
+| `.dcf-txt-3xl`  | `font-size: 4.21em`                               |
+| `.dcf-txt-4xl`  | `font-size: 4.74em`                               |
+| `.dcf-txt-5xl`  | `font-size: 5.62em`                               |
+| `.dcf-txt-6xl`  | `font-size: 6.32em`                               |
+
 ### Horizontal Text Alignment
+
+| Class             | Declaration          |
+|-------------------|----------------------|
+| `.dcf-txt-center` | `text-align: center` |
+| `.dcf-txt-left`   | `text-align: left`   |
+| `.dcf-txt-right`  | `text-align: right`  |
+
 ### Vertical Text Alignment
+
+| Class                  | Declaration                   |
+|------------------------|-------------------------------|
+| `.dcf-txt-baseline`    | `vertical-align: baseline`    |
+| `.dcf-txt-top`         | `vertical-align: top`         |
+| `.dcf-txt-middle`      | `vertical-align: middle`      |
+| `.dcf-txt-bottom`      | `vertical-align: bottom`      |
+| `.dcf-txt-text-top`    | `vertical-align: text-top`    |
+| `.dcf-txt-text-bottom` | `vertical-align: text-bottom` |
+
 ### Text Decoration
+
+| Class                  | Declaration or Description               |
+|------------------------|------------------------------------------|
+| `.dcf-txt-decor-none`  | `text-decoration: none`                  |
+| `.dcf-txt-decor-hover` | `text-decoration: underline` on `:hover` |
+
 ### Text Wrap
+
+| Class             | Declaration or Description                                                |
+|-------------------|---------------------------------------------------------------------------|
+| `.dcf-txt-nowrap` | `white-space: nowrap`                                                     |
+| `.dcf-word-wrap`  | force long words or strings to hyphenate and wrap to a new line as needed |
+| `.dcf-truncate`   | truncate text with an ellipsis as needed                                  |
+
 ### Font Style
+
+| Class         | Declaration          |
+|---------------|----------------------|
+| `.dcf-roman`  | `font-style: normal` |
+| `.dcf-italic` | `font-style: italic` |
+
 ### Font Weight
+
+| Class          | Declaration           |
+|----------------|-----------------------|
+| `.dcf-regular` | `font-weight: normal` |
+| `.dcf-bold`    | `font-weight: bold`   |
+| `.dcf-bolder`  | `font-weight: bolder` |
+
 ### Line Height
+Utility classes for line height use the `lh` notation.
+
+| Class       | Declaration         |
+|-------------|---------------------|
+| `.dcf-lh-1` | `line-height: 1`    |
+| `.dcf-lh-2` | `line-height: 1.13` |
+| `.dcf-lh-3` | `line-height: 1.33` |
+| `.dcf-lh-4` | `line-height: 1.5`  |
 
 ### Text Transform
 | Class            | Declaration                  |
