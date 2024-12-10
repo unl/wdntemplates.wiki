@@ -1119,19 +1119,19 @@ All CSS column utilities have a `column-gap` of `3.16vw` (viewport width). Respo
 ### Column Gap
 Utility classes for column gap use the `col-gap` notation. **`.dcf-col-gap-vw` should be your `column-gap` of choice unless you have a specific use for the em-based options.**
 
-| Class             | Declaration                                |
-|-------------------|--------------------------------------------|
-| `.dcf-col-gap-vw` | `grid-column-gap: 3.16vw` (viewport width) |
-| `.dcf-col-gap-1`  | `grid-column-gap: .42em`                   |
-| `.dcf-col-gap-2`  | `grid-column-gap: .56em`                   |
-| `.dcf-col-gap-3`  | `grid-column-gap: .75em`                   |
-| `.dcf-col-gap-4`  | `grid-column-gap: 1em`                     |
-| `.dcf-col-gap-5`  | `grid-column-gap: 1.33em`                  |
-| `.dcf-col-gap-6`  | `grid-column-gap: 1.78em`                  |
-| `.dcf-col-gap-7`  | `grid-column-gap: 2.37em`                  |
-| `.dcf-col-gap-8`  | `grid-column-gap: 3.16em`                  |
-| `.dcf-col-gap-9`  | `grid-column-gap: 4.21em`                  |
-| `.dcf-col-gap-10` | `grid-column-gap: 5.62em`                  |
+| Class             | Declaration               |
+|-------------------|---------------------------|
+| `.dcf-col-gap-vw` | `grid-column-gap: 3.16vw` |
+| `.dcf-col-gap-1`  | `grid-column-gap: .42em`  |
+| `.dcf-col-gap-2`  | `grid-column-gap: .56em`  |
+| `.dcf-col-gap-3`  | `grid-column-gap: .75em`  |
+| `.dcf-col-gap-4`  | `grid-column-gap: 1em`    |
+| `.dcf-col-gap-5`  | `grid-column-gap: 1.33em` |
+| `.dcf-col-gap-6`  | `grid-column-gap: 1.78em` |
+| `.dcf-col-gap-7`  | `grid-column-gap: 2.37em` |
+| `.dcf-col-gap-8`  | `grid-column-gap: 3.16em` |
+| `.dcf-col-gap-9`  | `grid-column-gap: 4.21em` |
+| `.dcf-col-gap-10` | `grid-column-gap: 5.62em` |
 
 ### Row Gap
 
@@ -1151,12 +1151,99 @@ Utility classes for row gap use the `row-gap` notation.
 | `.dcf-row-gap-10` | `grid-row-gap: 5.62em` |
 
 ## Height & Width
+
 ### Height
+Utility classes for height use the `h` notation.
+
+| Class          | Declaration      |
+|----------------|------------------|
+| `.dcf-h-auto`  | `height: auto`   |
+| `.dcf-h-0`     | `height: 0`      |
+| `.dcf-h-1`     | `height: .42em`  |
+| `.dcf-h-2`     | `height: .56em`  |
+| `.dcf-h-3`     | `height: .75em`  |
+| `.dcf-h-4`     | `height: 1em`    |
+| `.dcf-h-5`     | `height: 1.33em` |
+| `.dcf-h-6`     | `height: 1.78em` |
+| `.dcf-h-7`     | `height: 2.37em` |
+| `.dcf-h-8`     | `height: 3.16em` |
+| `.dcf-h-9`     | `height: 4.21em` |
+| `.dcf-h-10`    | `height: 5.62em` |
+| `.dcf-h-11`    | `height: 7.49em` |
+| `.dcf-h-12`    | `height: 10em`   |
+| `.dcf-h-25%`   | `height: 25%`    |
+| `.dcf-h-50%`   | `height: 50%`    |
+| `.dcf-h-75%`   | `height: 75%`    |
+| `.dcf-h-100%`  | `height: 100%`   |
+| `.dcf-h-100vh` | `height: 100vw`  |
+
 ### Min-Height
+Utility classes for minimum height use the `h-min` notation.
+
+| Class              | Declaration         |
+|--------------------|---------------------|
+| `.dcf-h-min-0`     | `min-height: 0`     |
+| `.dcf-h-min-100vh` | `min-height: 100vh` |
+
 ### Max-Height
+Utility classes for maximum height use the `h-max` notation.
+
+| Class              | Declaration         |
+|--------------------|---------------------|
+| `.dcf-h-max-0`     | `max-height: 0`     |
+| `.dcf-h-max-100%`  | `max-height: 100%`  |
+| `.dcf-h-max-100vh` | `max-height: 100vh` |
+| `.dcf-h-max-inf`   | `max-height: 999vh` |
+
 ### Width
+Utility classes for width use the `w` notation.
+
+| Class          | Declaration     |
+|----------------|-----------------|
+| `.dcf-w-auto`  | `width: auto`   |
+| `.dcf-w-0`     | `width: 0`      |
+| `.dcf-w-1`     | `width: .42em`  |
+| `.dcf-w-2`     | `width: .56em`  |
+| `.dcf-w-3`     | `width: .75em`  |
+| `.dcf-w-4`     | `width: 1em`    |
+| `.dcf-w-5`     | `width: 1.33em` |
+| `.dcf-w-6`     | `width: 1.78em` |
+| `.dcf-w-7`     | `width: 2.37em` |
+| `.dcf-w-8`     | `width: 3.16em` |
+| `.dcf-w-9`     | `width: 4.21em` |
+| `.dcf-w-10`    | `width: 5.62em` |
+| `.dcf-w-11`    | `width: 7.49em` |
+| `.dcf-w-12`    | `width: 10em`   |
+| `.dcf-w-25%`   | `width: 25%`    |
+| `.dcf-w-50%`   | `width: 50%`    |
+| `.dcf-w-75%`   | `width: 75%`    |
+| `.dcf-w-100%`  | `width: 100%`   |
+| `.dcf-w-100vw` | `width: 100vw`  |
+
 ### Min-Width
+Utility classes for minimum width use the `w-min` notation.
+
+| Class              | Declaration        |
+|--------------------|--------------------|
+| `.dcf-w-min-0`     | `min-width: 0`     |
+
 ### Max-Width
+Utility classes for maximum width use the `w-max` notation.
+
+| Class              | Declaration            |
+|--------------------|------------------------|
+| `.dcf-w-max-3xs`   | `max-width: 9.99rem`   |
+| `.dcf-w-max-2xs`   | `max-width: 13.32rem`  |
+| `.dcf-w-max-xs`    | `max-width: 17.76rem`  |
+| `.dcf-w-max-sm`    | `max-width: 23.68rem`  |
+| `.dcf-w-max-md`    | `max-width: 31.57rem`  |
+| `.dcf-w-max-lg`    | `max-width: 42.09rem`  |
+| `.dcf-w-max-xl`    | `max-width: 56.12rem`  |
+| `.dcf-w-max-2xl`   | `max-width: 74.83rem`  |
+| `.dcf-w-max-3xl`   | `max-width: 99.78rem`  |
+| `.dcf-w-max-4xl`   | `max-width: 133.03rem` |
+| `.dcf-w-max-100%`  | `max-width: 100%`      |
+| `.dcf-w-max-100vw` | `max-width: 100vw`     |
 
 ## Lazy Load
 
