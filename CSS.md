@@ -1491,15 +1491,130 @@ Responsive suffixes (`@sm`, `@md`, `@lg`, `@xl`) can be used with the order util
 | `.dcf-overflow-y-scroll`  | `overflow-y: scroll`  |
 
 ## Padding
+
 ### Padding (All Sides)
+Utility classes for padding (all sides) use the `p` notation.
+
+| Class         | Declaration       |
+|---------------|-------------------|
+| `.dcf-p-0`    | `padding: 0`      |
+| `.dcf-p-1`    | `padding: .42em`  |
+| `.dcf-p-2`    | `padding: .56em`  |
+| `.dcf-p-3`    | `padding: .75em`  |
+| `.dcf-p-4`    | `padding: 1em`    |
+| `.dcf-p-5`    | `padding: 1.33em` |
+| `.dcf-p-6`    | `padding: 1.78em` |
+| `.dcf-p-7`    | `padding: 2.37em` |
+| `.dcf-p-8`    | `padding: 3.16em` |
+| `.dcf-p-9`    | `padding: 4.21em` |
+| `.dcf-p-10`   | `padding: 5.62em` |
+| `.dcf-p-11`   | `padding: 7.49em` |
+| `.dcf-p-12`   | `padding: 10em`   |
+
 ### Padding Top
+Utility classes for padding top use the `pt` notation.
+
+| Class          | Declaration           |
+|----------------|-----------------------|
+| `.dcf-pt-0`    | `padding-top: 0`      |
+| `.dcf-pt-1`    | `padding-top: .42em`  |
+| `.dcf-pt-2`    | `padding-top: .56em`  |
+| `.dcf-pt-3`    | `padding-top: .75em`  |
+| `.dcf-pt-4`    | `padding-top: 1em`    |
+| `.dcf-pt-5`    | `padding-top: 1.33em` |
+| `.dcf-pt-6`    | `padding-top: 1.78em` |
+| `.dcf-pt-7`    | `padding-top: 2.37em` |
+| `.dcf-pt-8`    | `padding-top: 3.16em` |
+| `.dcf-pt-9`    | `padding-top: 4.21em` |
+| `.dcf-pt-10`   | `padding-top: 5.62em` |
+| `.dcf-pt-11`   | `padding-top: 7.49em` |
+| `.dcf-pt-12`   | `padding-top: 10em`   |
+
 ### Padding Right
+Utility classes for padding right use the `pr` notation.
+
+| Class          | Declaration             |
+|----------------|-------------------------|
+| `.dcf-pr-0`    | `padding-right: 0`      |
+| `.dcf-pr-1`    | `padding-right: .42em`  |
+| `.dcf-pr-2`    | `padding-right: .56em`  |
+| `.dcf-pr-3`    | `padding-right: .75em`  |
+| `.dcf-pr-4`    | `padding-right: 1em`    |
+| `.dcf-pr-5`    | `padding-right: 1.33em` |
+| `.dcf-pr-6`    | `padding-right: 1.78em` |
+| `.dcf-pr-7`    | `padding-right: 2.37em` |
+| `.dcf-pr-8`    | `padding-right: 3.16em` |
+| `.dcf-pr-9`    | `padding-right: 4.21em` |
+| `.dcf-pr-10`   | `padding-right: 5.62em` |
+| `.dcf-pr-11`   | `padding-right: 7.49em` |
+| `.dcf-pr-12`   | `padding-right: 10em`   |
+
 ### Padding Bottom
+Utility classes for padding bottom use the `pb` notation.
+
+| Class          | Declaration              |
+|----------------|--------------------------|
+| `.dcf-pb-0`    | `padding-bottom: 0`      |
+| `.dcf-pb-1`    | `padding-bottom: .42em`  |
+| `.dcf-pb-2`    | `padding-bottom: .56em`  |
+| `.dcf-pb-3`    | `padding-bottom: .75em`  |
+| `.dcf-pb-4`    | `padding-bottom: 1em`    |
+| `.dcf-pb-5`    | `padding-bottom: 1.33em` |
+| `.dcf-pb-6`    | `padding-bottom: 1.78em` |
+| `.dcf-pb-7`    | `padding-bottom: 2.37em` |
+| `.dcf-pb-8`    | `padding-bottom: 3.16em` |
+| `.dcf-pb-9`    | `padding-bottom: 4.21em` |
+| `.dcf-pb-10`   | `padding-bottom: 5.62em` |
+| `.dcf-pb-11`   | `padding-bottom: 7.49em` |
+| `.dcf-pb-12`   | `padding-bottom: 10em`   |
+
 ### Padding Left
+Utility classes for padding left use the `pl` notation.
+
+| Class          | Declaration            |
+|----------------|------------------------|
+| `.dcf-pl-0`    | `padding-left: 0`      |
+| `.dcf-pl-1`    | `padding-left: .42em`  |
+| `.dcf-pl-2`    | `padding-left: .56em`  |
+| `.dcf-pl-3`    | `padding-left: .75em`  |
+| `.dcf-pl-4`    | `padding-left: 1em`    |
+| `.dcf-pl-5`    | `padding-left: 1.33em` |
+| `.dcf-pl-6`    | `padding-left: 1.78em` |
+| `.dcf-pl-7`    | `padding-left: 2.37em` |
+| `.dcf-pl-8`    | `padding-left: 3.16em` |
+| `.dcf-pl-9`    | `padding-left: 4.21em` |
+| `.dcf-pl-10`   | `padding-left: 5.62em` |
+| `.dcf-pl-11`   | `padding-left: 7.49em` |
+| `.dcf-pl-12`   | `padding-left: 10em`   |
 
 ## Position
+
 ### Flow
+
+| Class           | Declaration          |
+|-----------------|----------------------|
+| `.dcf-static`   | `position: static`   |
+| `.dcf-relative` | `position: relative` |
+| `.dcf-absolute` | `position: absolute` |
+| `.dcf-fixed`    | `position: fixed`    |
+| `.dcf-sticky`   | `position: sticky`   |
+
 ### Coordinates
+
+| Class              | Declaration    |
+|--------------------|----------------|
+| `.dcf-top-0`       | `top: 0`       |
+| `.dcf-top-50%`     | `top: 50%`     |
+| `.dcf-top-100%`    | `top: 100%`    |
+| `.dcf-right-0`     | `right: 0`     |
+| `.dcf-right-50%`   | `right: 50%`   |
+| `.dcf-right-100%`  | `right: 100%`  |
+| `.dcf-bottom-0`    | `bottom: 0`    |
+| `.dcf-bottom-50%`  | `bottom: 50%`  |
+| `.dcf-bottom-100%` | `bottom: 100%` |
+| `.dcf-left-0`      | `left: 0`      |
+| `.dcf-left-50%`    | `left: 50%`    |
+| `.dcf-left-100%`   | `left: 100%`   |
 
 ## SVG
 
