@@ -1334,11 +1334,106 @@ AVIF and WebP images aren’t required, but they are recommended for improving y
 ```
 
 ## Margin
+
 ### Margin (All Sides)
+Utility classes for margin (all sides) use the `m` notation.
+
+| Class         | Declaration      |
+|---------------|------------------|
+| `.dcf-m-auto` | `margin: auto`   |
+| `.dcf-m-0`    | `margin: 0`      |
+| `.dcf-m-1`    | `margin: .42em`  |
+| `.dcf-m-2`    | `margin: .56em`  |
+| `.dcf-m-3`    | `margin: .75em`  |
+| `.dcf-m-4`    | `margin: 1em`    |
+| `.dcf-m-5`    | `margin: 1.33em` |
+| `.dcf-m-6`    | `margin: 1.78em` |
+| `.dcf-m-7`    | `margin: 2.37em` |
+| `.dcf-m-8`    | `margin: 3.16em` |
+| `.dcf-m-9`    | `margin: 4.21em` |
+| `.dcf-m-10`   | `margin: 5.62em` |
+| `.dcf-m-11`   | `margin: 7.49em` |
+| `.dcf-m-12`   | `margin: 10em`   |
+
 ### Margin Top
+Utility classes for margin top use the `mt` notation.
+
+| Class          | Declaration          |
+|----------------|----------------------|
+| `.dcf-mt-auto` | `margin-top: auto`   |
+| `.dcf-mt-0`    | `margin-top: 0`      |
+| `.dcf-mt-1`    | `margin-top: .42em`  |
+| `.dcf-mt-2`    | `margin-top: .56em`  |
+| `.dcf-mt-3`    | `margin-top: .75em`  |
+| `.dcf-mt-4`    | `margin-top: 1em`    |
+| `.dcf-mt-5`    | `margin-top: 1.33em` |
+| `.dcf-mt-6`    | `margin-top: 1.78em` |
+| `.dcf-mt-7`    | `margin-top: 2.37em` |
+| `.dcf-mt-8`    | `margin-top: 3.16em` |
+| `.dcf-mt-9`    | `margin-top: 4.21em` |
+| `.dcf-mt-10`   | `margin-top: 5.62em` |
+| `.dcf-mt-11`   | `margin-top: 7.49em` |
+| `.dcf-mt-12`   | `margin-top: 10em`   |
+
 ### Margin Right
+Utility classes for margin right use the `mr` notation.
+
+| Class          | Declaration            |
+|----------------|------------------------|
+| `.dcf-mr-auto` | `margin-right: auto`   |
+| `.dcf-mr-0`    | `margin-right: 0`      |
+| `.dcf-mr-1`    | `margin-right: .42em`  |
+| `.dcf-mr-2`    | `margin-right: .56em`  |
+| `.dcf-mr-3`    | `margin-right: .75em`  |
+| `.dcf-mr-4`    | `margin-right: 1em`    |
+| `.dcf-mr-5`    | `margin-right: 1.33em` |
+| `.dcf-mr-6`    | `margin-right: 1.78em` |
+| `.dcf-mr-7`    | `margin-right: 2.37em` |
+| `.dcf-mr-8`    | `margin-right: 3.16em` |
+| `.dcf-mr-9`    | `margin-right: 4.21em` |
+| `.dcf-mr-10`   | `margin-right: 5.62em` |
+| `.dcf-mr-11`   | `margin-right: 7.49em` |
+| `.dcf-mr-12`   | `margin-right: 10em`   |
+
 ### Margin Bottom
+Utility classes for margin bottom use the `mb` notation.
+
+| Class          | Declaration             |
+|----------------|-------------------------|
+| `.dcf-mb-auto` | `margin-bottom: auto`   |
+| `.dcf-mb-0`    | `margin-bottom: 0`      |
+| `.dcf-mb-1`    | `margin-bottom: .42em`  |
+| `.dcf-mb-2`    | `margin-bottom: .56em`  |
+| `.dcf-mb-3`    | `margin-bottom: .75em`  |
+| `.dcf-mb-4`    | `margin-bottom: 1em`    |
+| `.dcf-mb-5`    | `margin-bottom: 1.33em` |
+| `.dcf-mb-6`    | `margin-bottom: 1.78em` |
+| `.dcf-mb-7`    | `margin-bottom: 2.37em` |
+| `.dcf-mb-8`    | `margin-bottom: 3.16em` |
+| `.dcf-mb-9`    | `margin-bottom: 4.21em` |
+| `.dcf-mb-10`   | `margin-bottom: 5.62em` |
+| `.dcf-mb-11`   | `margin-bottom: 7.49em` |
+| `.dcf-mb-12`   | `margin-bottom: 10em`   |
+
 ### Margin Left
+Utility classes for margin left use the `ml` notation.
+
+| Class          | Declaration           |
+|----------------|-----------------------|
+| `.dcf-ml-auto` | `margin-left: auto`   |
+| `.dcf-ml-0`    | `margin-left: 0`      |
+| `.dcf-ml-1`    | `margin-left: .42em`  |
+| `.dcf-ml-2`    | `margin-left: .56em`  |
+| `.dcf-ml-3`    | `margin-left: .75em`  |
+| `.dcf-ml-4`    | `margin-left: 1em`    |
+| `.dcf-ml-5`    | `margin-left: 1.33em` |
+| `.dcf-ml-6`    | `margin-left: 1.78em` |
+| `.dcf-ml-7`    | `margin-left: 2.37em` |
+| `.dcf-ml-8`    | `margin-left: 3.16em` |
+| `.dcf-ml-9`    | `margin-left: 4.21em` |
+| `.dcf-ml-10`   | `margin-left: 5.62em` |
+| `.dcf-ml-11`   | `margin-left: 7.49em` |
+| `.dcf-ml-12`   | `margin-left: 10em`   |
 
 ## Object-Fit
 
