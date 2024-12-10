@@ -449,6 +449,109 @@ Any selections in the search select will be synced with the search so no additio
 </script>
 ```
 
+# Tabs
+
+Tabs are a standard UI design pattern. The implementation of this component has evolved over the years so there are many ways to define a tabs section in the HTML. This component rely on specific CSS classes and does have CSS animations that will take place during the use.
+
+
+
+
+```html
+<!-- Example Link to tab panel-->
+<a href="#group3-panel2">Go To Tabs Panel #group3-panel2</a>
+
+<!-- Tabs Example No UL -->
+<div class="dcf-tabs" id="tabGroup3">
+  <h3>Tab Group No UL</h3>
+  <section id="group3-panel1">
+    <h4 class="dcf-tabs-panel-title">Panel 1</h4>
+    <p>...</p>
+  </section>
+  <section id="group3-panel2">
+    <h4 class="dcf-tabs-panel-title">Panel 2</h4>
+    <p>...</p>
+  </section>
+  <section id="group3-panel3" data-tab-hidden="true">
+    <h4 class="dcf-tabs-panel-title">Panel 3</h4>
+    <p>...</p>
+  </section>
+  <section id="group3-panel4">
+    <h4>Panel 4</h4>
+    <p>...</p>
+  </section>
+</div>
+
+<!-- This is only required once per page with a tabs -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('tabs');
+  }, false);
+</script>
+```
+
+```html
+<!-- Tabs Example Ordered List, Sections -->
+<div class="dcf-tabs dcf-tabs-responsive" data-url-tracking="true">
+  <h3>Tab Group (Ordered List, Sections)</h3>
+  <ol>
+    <li><a href="#group2-panel1" hidden>Tab 1</a></li>
+    <li><a href="#group2-panel2">Tab 2</a></li>
+    <li><a href="#group2-panel3">Tab 3</a></li>
+  </ol>
+  <section id="group2-panel1">
+    <h4>Panel 1</h4>
+    <p>...</p>
+  </section>
+  <section id="group2-panel2">
+    <h4>Panel 2</h4>
+    <p>..</p>
+  </section>
+  <section id="group2-panel3" data-default="true">
+    <h4>Panel 3</h4>
+    <p>...</p>
+  </section>
+</div>
+
+<!-- This is only required once per page with a tabs -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('tabs');
+  }, false);
+</script>
+```
+
+```html
+<!-- Tabs Example Unordered List, Divs -->
+<div class="dcf-tabs dcf-tabs-responsive">
+  <h3>Tab Group (Unordered List, Divs)</h3>
+  <ul>
+    <li><a href="#group1-panel1">Tab 1</a></li>
+    <li><a href="#group1-panel2">Tab 2</a></li>
+    <li><a href="#group1-panel3">Tab 3</a></li>
+  </ul>
+  <div id="group1-panel1">
+    <h4>Panel 1</h4>
+    <p>...</p>
+  </div>
+  <div id="group1-panel2">
+    <h4>Panel 2</h4>
+    <p>...</p>
+  </div>
+  <div id="group1-panel3">
+    <h4>Panel 3</h4>
+    <p>...</p>
+  </div>
+</div>
+
+<!-- This is only required once per page with a tabs -->
+<script>
+  window.addEventListener('inlineJSReady', function() {
+    WDN.initializePlugin('tabs');
+  }, false);
+</script>
+```
+
+
 # Using RequireJS and jQuery
 The UNLedu framework uses a tool called [RequireJS](http://www.requirejs.org/) to load JavaScript libraries and dependencies. This guide will walk you through some RequireJS basics, including how to load JavaScript dependencies safely. At first glance, this might seem needlessly complex, but it is actually pretty simple. RequireJS has some great [documentation](http://www.requirejs.org/docs/api.html) on how to use it. We won’t dive into the details here, only the basics.
 
