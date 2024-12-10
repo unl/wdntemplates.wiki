@@ -453,8 +453,29 @@ Any selections in the search select will be synced with the search so no additio
 
 Tabs are a standard UI design pattern. The implementation of this component has evolved over the years so there are many ways to define a tabs section in the HTML. This component rely on specific CSS classes and does have CSS animations that will take place during the use.
 
+| Options  | Data Attribute | Default value | Description |
+| -------- | -------------- | ----------- | ------ |
+| Default Tab | `data-default` | `'false'` | This can be set to `true` on a tab panel and if it is set then when the page loads then that tab will be opened by default if no URL hash is found |
+| Tab Hidden | `data-tab-hidden` | `'false'` | This can be set to `true` on a tab panel to hide that tab panel. We can also set the `hidden` attribute on the tab link to hide the tab if we define the `ol`/`ul` |
+| URL Tracking | `data-url-tracking` | `'false'` | This can be set to `true` on the tab group and this will track the selected tab panel via a URL parameter instead of just the URL hash. This is helpful if your backend code needs to know which tab the user was on |
 
 
+| Events | Dispatches/Listens | Description |
+| ------ | ------------------ | ----------- |
+| `ready` | Dispatches | When the specific tab group is finished being initialized this event will be dispatched |
+| `tabSwitched` | Dispatches | When the specific tab group's selected tab is switched this event will be dispatched |
+| `commandSwitch` | Listens | Each tab panel will listen for this event and when it is heard the tab group will switch to that panel |
+| `commandPrev` | Listens | The tab group listens for this event and when it is heard the tab group will switch the tab to the previous tab (this does not wrap around to the last tab when we get to the beginning of the list) |
+| `commandNext` | Listens | The tab group listens for this event and when it is heard the tab group will switch the tab to the next tab (this does not wrap around to the first tab when we get to the end of the list) |
+| `commandHome` | Listens | The tab group listens for this event and when it is heard the tab group will switch the tab to the first tab |
+| `commandEnd` | Listens | The tab group listens for this event and when it is heard the tab group will switch the tab to the last tab |
+
+| Keys | Actions |
+| ---- | ------- |
+| `arrowLeft` | Switches to previous tab (this does not wrap around to the last tab when we get to the beginning of the list) |
+| `arrowRight` | Switches to next tab (this does not wrap around to the first tab when we get to the end of the list) |
+| `home` | Switches to the first tab |
+| `end` | Switches to the last tab |
 
 ```html
 <!-- Example Link to tab panel-->
