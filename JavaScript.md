@@ -382,6 +382,64 @@ Framework animations use [GreenSock Animation Platform](https://greensock.com/do
 </script>
 ```
 
+# Modal
+
+Modals are similar to the new dialog tags but this was made long before the dialog tag was implemented in browsers. This component rely on specific CSS classes.
+
+This component is baked into the WDN framework since it is almost always loaded on every page for the UNL Search. As a result the plugin for this component does not need to initialized manually since it will automatically be loaded on page load.
+
+We can have multiple buttons which controls a single modal. Only one modal can be opened at a time.
+
+| Options  | Data Attribute | Description |
+| -------- | -------------- | ------ |
+| Toggles Modal | `data-toggles-modal`| This option can be set on the buttons which toggles the modal. This lets us know which modal to toggle when the button is clicked |
+| Deliberate Close Only | `data-deliberate-close-only` | This option can be set on the modal element. This will prevent the user from being able to click the overlay to close the modal |
+| Confirm Close | `data-confirm-close` | This option can be set on the modal element. If it is not empty it will ask the user to confirm the closing of the modal. The confirmation's text will be the contents of this data attribute |
+
+| Events | Dispatches/Listens | Data Detail | Description |
+| ------ | ------------------ | ----------- | ---------- | 
+| `ModalPreOpenEvent_${modalId}` | Dispatches | `btn`: the button that was used to open the modal | Before a modal is opened this custom event will be dispatched on the document object. `modalId` will be the ID of the modal being opened |
+| `ModalOpenEvent_${modalId}` | Dispatches | | When a modal is opened this custom event will be dispatched on the document object. `modalId` will be the ID of the modal being opened |
+| `ModalPreCloseEvent_${modalId}` | Dispatches | | Before a modal is closed this custom event will be dispatched on the document object. `modalId` will be the ID of the modal being opened |
+| `ModalCloseEvent_${modalId}` | Dispatches | | When a modal is closed this custom event will be dispatched on the document object. `modalId` will be the ID of the modal being opened |
+
+| Keys | Actions |
+| ---- | ------- |
+| `escape` | If the modal is open it will close it |
+
+```html
+<!-- Example Modal -->
+<button class="dcf-btn dcf-btn-primary dcf-btn-toggle-modal" data-toggles-modal="test-modal-1" type="button" disabled>Toggle Modal 1</button>
+<div class="dcf-modal" id="test-modal-1" hidden>
+  <div class="dcf-modal-wrapper">
+    <div class="dcf-modal-header">
+      <h3>Example Modal 1</h3>
+      <button class="dcf-btn-close-modal">Close</button>
+    </div>
+    <div class="dcf-modal-content">
+      <p>...</p>
+      <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-modal" data-toggles-modal="test-modal-1" type="button" disabled>Toggle Modal 1</button>
+      <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-modal" data-toggles-modal="test-modal-2" type="button" disabled>Toggle Modal 2</button>
+    </div>
+  </div>
+</div>
+
+<button class="dcf-btn dcf-btn-primary dcf-btn-toggle-modal" data-toggles-modal="test-modal-2" type="button" disabled>Toggle Modal 2</button>
+<div class="dcf-modal" id="test-modal-2" hidden>
+  <div class="dcf-modal-wrapper">
+    <div class="dcf-modal-header">
+      <h3>Example Modal 2</h3>
+      <button class="dcf-btn-close-modal">Close</button>
+    </div>
+    <div class="dcf-modal-content">
+      <p>...</p>
+      <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-modal" data-toggles-modal="test-modal-1" type="button" disabled>Toggle Modal 1</button>
+      <button class="dcf-btn dcf-btn-primary dcf-btn-toggle-modal" data-toggles-modal="test-modal-2" type="button" disabled>Toggle Modal 2</button>
+    </div>
+  </div>
+</div>
+```
+
 # Popup
 
 Popups are similar to some frameworks tooltips or the native browser popovers. This component will display a block of html relative to a button. This component is build off of the toggle button component. This component rely on specific CSS classes and does have CSS animations that will take place during the toggling.
