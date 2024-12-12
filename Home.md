@@ -1,36 +1,37 @@
-Differences between production and the current develop state:
-https://github.com/unl/wdntemplates/compare/master...develop
-
 # CSS Standards
-* ID & Class names should be prefixed with `wdn-`. For example: `wdn-band`.
-* ID & Class names use hyphens (`-`) between words. All lowercase.
+* `id` & `class` names should be prefixed with `unl-`. For example: `unl-scarlet`.
+* `id` & `class` names use hyphens (`-`) between words, all lowercase.
 
-## Known CSS Validation Issues
-* The W3C CSS Validation Service does not properly handle unquoted data URIs [(via)](http://stackoverflow.com/questions/15481088/are-unquoted-data-uris-valid-in-css)
-* The W3C CSS Validation Service does not properly parse `calc` expressions [(via)](http://stackoverflow.com/questions/18035088/parse-errors-when-using-calc-with-rem-and-px)
-* We use the non-standardized pseudo-element [`::selection`](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection)
-
-# LESS Standards
-## LESS Preprocessor
-All custom developed styles should be done in LESS. CSS is generated through an automated build process.
+# Sass Standards
+## Sass Preprocessor
+All custom developed styles should be done in Sass. CSS is generated through an automated build process.
 
 ## Methodology
-For style organization, we're attempting to adhere to the [SMACSS methodology] (https://smacss.com/book/).
+For style organization, we're attempting to adhere to the [ITCSS methodology] (https://benmarshall.me/itcss/).
 
 ### File Organization
-The following directories are in the /wdn/templates_4.0/LESS directory.
+The following directories are in the /wdn/templates_5.3/scss directory.
 
-#### /_mixins
-Variables and functions which are used in other sections of other files. These do not output CSS rules.
+#### /variables
+Sass variables and CSS custom properties (CSS variables) set values across the framework.
 
-#### /base
-HTML reset (normalize.less) and non-specific typography.
+#### /mixins
+Commonly used declarations can be reused with mixins.
 
-#### /layouts
-Herein lies the majority of styles. All template wrapper files are here. In addition, all content region styles used for layout will go here.
+#### /functions
+Functions do not output any CSS but are used to calculate values.
 
-#### /modules
-Presentation (color, fonts, images, etc...) of items.
+#### /generic
+Generic styles reset browser defaults and provide a consistent foundation for other styles.
 
-#### /states
-Changes to presentation based on events (ex: hover, navigation states, logged in, etc...)
+#### /elements
+Basic styles are applied directly to HTML elements.
+
+#### /objects
+Objects provide layout and structure to a page.
+
+#### /components
+Components consist of a wide variety of user interface (UI) regions.
+
+#### /utilties
+Utilities are helper classes that, in most cases, make targeted adjustments to one style.
