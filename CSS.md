@@ -800,7 +800,7 @@ Utility classes for background use the `bg` notation.
 |`.dcf-bg-none` | `background: none` |
 
 ## Border Color
-Border style and border width classes _must_ be used with border color to work.
+[Border style](https://github.com/unl/wdntemplates/wiki/CSS#border-style) and [border width](https://github.com/unl/wdntemplates/wiki/CSS#border-width) classes _must_ be used with border color to work.
 
 ### Border Color (All Sides)
 Utility classes for border colors (all sides) use the `b` notation.
@@ -854,7 +854,7 @@ Utility classes for `border-left-color` use the `bl` notation.
 |`.dcf-rounded-left`   | rounded left corners       |
 
 ## Border Style
-Border color and border width classes _must_ be used with border color to work.
+Border color ([1](https://github.com/unl/wdntemplates/wiki/CSS#border-color), [2](https://github.com/unl/wdntemplates/wiki/CSS#border-colors)) and [border width](https://github.com/unl/wdntemplates/wiki/CSS#border-width) classes _must_ be used with border color to work.
 
 ### Border Style (All Sides)
 Utility classes for border style (all sides) use the `b` notation.
@@ -898,7 +898,7 @@ Utility classes for `border-left-style` use the `bl` notation.
 
 
 ## Border Width
-Border color and border style classes _must_ be used with border color to work.
+Border color ([1](https://github.com/unl/wdntemplates/wiki/CSS#border-color), [2](https://github.com/unl/wdntemplates/wiki/CSS#border-colors)) and [border style](https://github.com/unl/wdntemplates/wiki/CSS#border-style) classes _must_ be used with border color to work.
 
 ### Border Width (All Sides)
 Utility classes for border width (all sides) use the `b` notation.
