@@ -122,10 +122,10 @@ Card as link will allow cards to be a clickable link with the link defined by `d
     <img
       class="dcf-ratio-child dcf-obj-fit-cover dcf-h-100% dcf-w-100%"
       sizes="(min-width: 41.956em) 43vw, 88vw"
-      srcset="wdn/templates_5.3/images/dev/150821-tunnel-325-sm-min.jpg 284w,
-  wdn/templates_5.3/images/dev/150821-tunnel-325-md-min.jpg 505w,
-  wdn/templates_5.3/images/dev/150821-tunnel-325-lg-min.jpg 898w,
-  wdn/templates_5.3/images/dev/150821-tunnel-325-xl-min.jpg 1596w"
+      srcset="https://placehold.co/640x360 640w,
+                https://placehold.co/1280x720 1280w,
+                https://placehold.co/1920x1080 1920w,
+                https://placehold.co/2560x1440 2560w""
       src="data:image/gif;base64,R0lGODlhAQABAAAAADs="
       alt="">
   </div>
