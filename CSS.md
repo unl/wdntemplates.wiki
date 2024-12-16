@@ -288,7 +288,7 @@ The card needs a link defined to be used for the whole card. Apply this class to
     <p>Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>
     <a class="dcf-card-link dcf-btn dcf-btn-primary" href="https://www.unl.edu">Go to Home Page</a>
   </div>
-  <img class="dcf-1st" src="https://via.placeholder.com/800x600" alt="Placeholder image.">
+  <img class="dcf-1st" src="https://placehold.co/800x600" alt="Placeholder image.">
 </div>
 <script>
   window.addEventListener('inlineJSReady', function() {
@@ -747,7 +747,7 @@ Responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) may be added to the aspect r
 
 ```html
 <div class="dcf-ratio dcf-ratio-3x4 dcf-w-10 dcf-b-solid dcf-b-1 unl-b-light-gray">
-  <img class="dcf-ratio-child" src="https://via.placeholder.com/100x100" alt="Placeholder image.">
+  <img class="dcf-ratio-child" src="https://placehold.co/100" alt="Placeholder image.">
 </div>
 ```
 
@@ -2087,10 +2087,10 @@ Code for legacy hero:
       <img
         class="dcf-obj-fit-cover dcf-h-100% dcf-w-100% unl-legacy-hero-bg"
         sizes="100vw"
-        srcset="wdn/templates_5.0/images/dev/150821-tunnel-325-sm-min.jpg 284w,
-                wdn/templates_5.0/images/dev/150821-tunnel-325-md-min.jpg 505w,
-                wdn/templates_5.0/images/dev/150821-tunnel-325-lg-min.jpg 898w,
-                wdn/templates_5.0/images/dev/150821-tunnel-325-xl-min.jpg 1596w"
+        srcset="https://placehold.co/640x360 640w,
+                https://placehold.co/1280x720 1280w,
+                https://placehold.co/1920x1080 1920w,
+                https://placehold.co/2560x1440 2560w"
         src="data:image/gif;base64,R0lGODlhAQABAAAAADs="
         alt="New students flow onto the field of Memorial Stadium during the annual Tunnel Walk.">
       <small class="dcf-absolute dcf-pin-bottom dcf-pin-right dcf-pt-2 dcf-pr-4 dcf-pb-2 dcf-pl-4 dcf-txt-3xs unl-font-sans unl-cream unl-legacy-hero-caption">Photo by Craig Chandler</small>
