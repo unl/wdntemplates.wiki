@@ -666,7 +666,7 @@ Responsive table contents display “stacked” at narrow screen widths.
 Wrap your table in a `<div class="dcf-overflow-x-auto" tabindex="0">`.
 
 ## Tabs
-Tabs require a minimal amount of code from the developer. JavaScript handles the output of all the necessary attributes for state management and accessibility. Each tab group requires a wrapper `<div>` and a heading, which may be visually hidden if necessary. The list of tabs may be either an ordered or unordered list, depending on your content. The tab panels may be either `<div>`s or `<sections>`s, however `<div>`s will suffice most of the time.
+Tabs require a minimal amount of code from the developer. [JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#tabs) handles the output of all the necessary attributes for state management and accessibility. Each tab group requires a wrapper `<div>` and a heading, which may be [visually hidden](https://github.com/unl/wdntemplates/wiki/CSS#visibility) if necessary. The list of tabs may be either an ordered or unordered list, depending on your content. The tab panels may be either `<div>`s or `<sections>`s, however `<div>`s will suffice most of the time.
 
 `.dcf-tabs`
 
