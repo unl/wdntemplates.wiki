@@ -609,7 +609,7 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
     <li>
       <figure>
         <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
-          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="images/documentation/dcf-bands-basketball-crowd.jpg" alt="">
+          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
         </div>
         <figcaption>Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. <small class="dcf-txt-xs dcf-txt-nowrap">Illustration by Jane Doe</small></figcaption>
       </figure>
@@ -617,14 +617,14 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
     <li>
       <figure>
         <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
-          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="images/documentation/2015-first-fb-game-wooooo.jpg" alt="">
+          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
         </div>
         <figcaption>Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. <small class="dcf-txt-xs dcf-txt-nowrap">Illustration by Jane Doe</small></figcaption>
       </figure>
     </li>
     <li>
       <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
-        <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="images/documentation/dcf-bands-basketball-halftime.jpg" alt="">
+        <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
       </div>
     </li>
   </ul>
