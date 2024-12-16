@@ -642,7 +642,7 @@ Tables in the framework are optimized for readability by reducing unnecessary or
 `.dcf-table`
 The table `font-size` is slightly smaller than the body copy. Padding and borders are also added.
 
-**Note:** A table must have a defined width for the `.dcf-table-fixed` utility to work. Use a width utility class (e.g., `.dcf-w-100%`) with `.dcf-table-fixed` on your desired `<table>`.
+**Note:** A table must have a defined width for the `.dcf-table-fixed` [utility](https://github.com/unl/wdntemplates/wiki/CSS#table-layout) to work. Use a [width utility class](https://github.com/unl/wdntemplates/wiki/CSS#width) (e.g., `.dcf-w-100%`) with `.dcf-table-fixed` on your desired `<table>`.
 
 ### Bordered Tables
 
