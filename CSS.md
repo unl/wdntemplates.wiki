@@ -323,7 +323,7 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
 
 ## Figures
 `.dcf-figcaption`
-Figures do not require any additional classes, but `.dcf-figcaption` provides consistent styles for the `<figcaption>`. It reduces the `font-size` and lightens the text to help distinguish it from body copy. Use utility classes to add margins or padding as needed by the content in your `<figure>`.
+Figures do not require any additional classes, but `.dcf-figcaption` provides consistent styles for the `<figcaption>`. It reduces the `font-size` and lightens the text to help distinguish it from body copy. Use utility classes to add [margins](https://github.com/unl/wdntemplates/wiki/CSS#margin) or [padding](https://github.com/unl/wdntemplates/wiki/CSS#padding) as needed by the content in your `<figure>`.
 
 ## Forms
 `.dcf-form`
