@@ -271,7 +271,7 @@ A card is a commonly-used design pattern that groups related content in a contai
 `.dcf-card-block`
 The card block provides padding for text inside the card. Card contents that need to span the full width (like an image) should be placed outside of the card block.
 
-Optionally, a card can be turned into a link. However, there are usability and accessibility issues with simply wrapping a card with an `<a>`. Instead, use the following classes and JavaScript to enable this functionality.
+Optionally, a card can be turned into a link. However, there are usability and accessibility issues with simply wrapping a card with an `<a>`. Instead, use the following classes and [JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#card-as-link) to enable this functionality.
 
 `.dcf-card-as-link`
 
