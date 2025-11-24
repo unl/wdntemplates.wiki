@@ -1117,7 +1117,7 @@ Utility classes for height use the `h` notation.
 | `.dcf-h-min-content` | `height: min-content` |
 
 ### Min-Height
-Utility classes for minimum height use the `h-min` notation.
+Utility classes for minimum height use the `min-h` notation.
 
 | Class              | Declaration         |
 |--------------------|---------------------|
@@ -1125,7 +1125,7 @@ Utility classes for minimum height use the `h-min` notation.
 | `.dcf-min-h-100vh` | `min-height: 100vh` |
 
 ### Max-Height
-Utility classes for maximum height use the `h-max` notation.
+Utility classes for maximum height use the `max-h` notation.
 
 | Class              | Declaration         |
 |--------------------|---------------------|
@@ -1163,14 +1163,14 @@ Utility classes for width use the `w` notation.
 | `.dcf-w-min-content` | `width: min-content` |
 
 ### Min-Width
-Utility classes for minimum width use the `w-min` notation.
+Utility classes for minimum width use the `min-w` notation.
 
 | Class              | Declaration        |
 |--------------------|--------------------|
 | `.dcf-min-w-0`     | `min-width: 0`     |
 
 ### Max-Width
-Utility classes for maximum width use the `w-max` notation.
+Utility classes for maximum width use the `max-w` notation.
 
 | Class              | Declaration            |
 |--------------------|------------------------|
