@@ -11,134 +11,129 @@ The wrapper object applies left and right padding to the page to provide adequat
 The bleed object forces content to extend beyond the confines of the [wrapper object](https://github.com/unl/wdntemplates/wiki/CSS#wrapper), filling the browser viewport.
 
 ## Grids
-`.dcf-grid`
 
-The grid object lays out child elements in a grid of twelve columns. Why twelve? Twelve is divisible by two, three, four and six, making it ideal for dividing a grid into halves, thirds, fourths and sixths.
+Use the `dcf-d-grid` utility class to display an element as a grid. Then use the following classes to configure the grid's flow, columns and rows as desired. Each of these classes can optionally be appended with the framework’s responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) to apply styles at the respective breakpoints.
 
-Grid-related object classes can be appended with the framework’s responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) to apply styles at the respective breakpoints.
+### Flow
 
-`.dcf-col-100%`
+| Class                      | Declaration                    |
+|----------------------------|--------------------------------|
+| `.dcf-grid-flow-row`       | `grid-auto-flow: row`          |
+| `.dcf-grid-flow-col`       | `grid-auto-flow: column`       |
+| `.dcf-grid-flow-dense`     | `grid-auto-flow: dense`        |
+| `.dcf-grid-flow-row-dense` | `grid-auto-flow: row dense`    |
+| `.dcf-grid-flow-col-dense` | `grid-auto-flow: column dense` |
 
-Apply to a grid child element to define its column width as the full width of the grid. If you use any of the following column classes with responsive suffixes in your grid-based layout, _you must also include_ `.dcf-col-100%`. The grid will not automatically create a single column for your grid content.
+### Columns
 
-`.dcf-col-50%-start`
+| Class                      | Declaration                                         |
+|----------------------------|-----------------------------------------------------|
+| `.dcf-auto-cols-auto`      | `grid-auto-columns: auto`                           |
+| `.dcf-auto-cols-min`       | `grid-auto-columns: min-content`                    |
+| `.dcf-auto-cols-max`       | `grid-auto-columns: max-content`                    |
+| `.dcf-auto-cols-fr`        | `grid-auto-columns: minmax(0, 1fr)`                 |
+| `.dcf-grid-cols-none`      | `grid-template-columns: none`                       |
+| `.dcf-grid-cols-1`         | `grid-template-columns: repeat(1, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-2`         | `grid-template-columns: repeat(2, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-3`         | `grid-template-columns: repeat(3, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-4`         | `grid-template-columns: repeat(4, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-5`         | `grid-template-columns: repeat(5, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-6`         | `grid-template-columns: repeat(6, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-7`         | `grid-template-columns: repeat(7, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-8`         | `grid-template-columns: repeat(8, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-9`         | `grid-template-columns: repeat(9, minmax(0, 1fr))`  |
+| `.dcf-grid-cols-10`        | `grid-template-columns: repeat(10, minmax(0, 1fr))` |
+| `.dcf-grid-cols-11`        | `grid-template-columns: repeat(11, minmax(0, 1fr))` |
+| `.dcf-grid-cols-12`        | `grid-template-columns: repeat(12, minmax(0, 1fr))` |
+| `.dcf-grid-cols-subgrid`   | `grid-template-columns: subgrid`                    |
+| `.dcf-col-auto`            | `grid-column: auto`                                 |
+| `.dcf-col-span-1`          | `grid-column: span 1 / span 1`                      |
+| `.dcf-col-span-2`          | `grid-column: span 2 / span 2`                      |
+| `.dcf-col-span-3`          | `grid-column: span 3 / span 3`                      |
+| `.dcf-col-span-4`          | `grid-column: span 4 / span 4`                      |
+| `.dcf-col-span-5`          | `grid-column: span 5 / span 5`                      |
+| `.dcf-col-span-6`          | `grid-column: span 6 / span 6`                      |
+| `.dcf-col-span-7`          | `grid-column: span 7 / span 7`                      |
+| `.dcf-col-span-8`          | `grid-column: span 8 / span 8`                      |
+| `.dcf-col-span-9`          | `grid-column: span 9 / span 9`                      |
+| `.dcf-col-span-10`         | `grid-column: span 10 / span 10`                    |
+| `.dcf-col-span-11`         | `grid-column: span 11 / span 11`                    |
+| `.dcf-col-span-12`         | `grid-column: span 12 / span 12`                    |
+| `.dcf-col-span-full`       | `grid-column: 1 / -1`                               |
+| `.dcf-col-start-auto`      | `grid-column-start: auto`                           |
+| `.dcf-col-start-1`         | `grid-column-start: 1`                              |
+| `.dcf-col-start-2`         | `grid-column-start: 2`                              |
+| `.dcf-col-start-3`         | `grid-column-start: 3`                              |
+| `.dcf-col-start-4`         | `grid-column-start: 4`                              |
+| `.dcf-col-start-5`         | `grid-column-start: 5`                              |
+| `.dcf-col-start-6`         | `grid-column-start: 6`                              |
+| `.dcf-col-start-7`         | `grid-column-start: 7`                              |
+| `.dcf-col-start-8`         | `grid-column-start: 8`                              |
+| `.dcf-col-start-9`         | `grid-column-start: 9`                              |
+| `.dcf-col-start-10`        | `grid-column-start: 10`                             |
+| `.dcf-col-start-11`        | `grid-column-start: 11`                             |
+| `.dcf-col-start-12`        | `grid-column-start: 12`                             |
+| `.dcf-col-end-auto`        | `grid-column-end: auto`                             |
+| `.dcf-col-end-1`           | `grid-column-end: 1`                                |
+| `.dcf-col-end-2`           | `grid-column-end: 2`                                |
+| `.dcf-col-end-3`           | `grid-column-end: 3`                                |
+| `.dcf-col-end-4`           | `grid-column-end: 4`                                |
+| `.dcf-col-end-5`           | `grid-column-end: 5`                                |
+| `.dcf-col-end-6`           | `grid-column-end: 6`                                |
+| `.dcf-col-end-7`           | `grid-column-end: 7`                                |
+| `.dcf-col-end-8`           | `grid-column-end: 8`                                |
+| `.dcf-col-end-9`           | `grid-column-end: 9`                                |
+| `.dcf-col-end-10`          | `grid-column-end: 10`                               |
+| `.dcf-col-end-11`          | `grid-column-end: 11`                               |
+| `.dcf-col-end-12`          | `grid-column-end: 12`                               |
+| `.dcf-col-end-13`          | `grid-column-end: 13`                               |
 
-Apply to a grid child element to define the column width as one-half of the grid and locate it on the left side, at the start of the grid’s tracks.
+### Rows
 
-`.dcf-col-50%-center`
-
-Apply to a grid child element to define the column width as one-half of the grid and locate it in the center of the grid’s tracks.
-
-`.dcf-col-50%-end`
-
-Apply to a grid child element to define the column width as one-half of the grid and locate it on the right side, at the end of the grid’s tracks.
-
-`.dcf-col-50%`
-
-Apply to a grid child element to define the column width as one-half of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
-
-`.dcf-col-33%-start`
-
-Apply to a grid child element to define the column width as one-third of the grid and locate it on the left side, at the start of the grid’s tracks.
-
-`.dcf-col-33%-center`
-
-Apply to a grid child element to define the column width as one-third of the grid and locate it in the center of the grid’s tracks.
-
-`.dcf-col-33%-end`
-
-Apply to a grid child element to define the column width as one-third of the grid and locate it on the right side, at the end of the grid’s tracks.
-
-`.dcf-col-33%`
-
-Apply to a grid child element to define the column width as one-third of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
-
-`.dcf-col-67%-start`
-
-Apply to a grid child element to define the column width as two-thirds of the grid and locate it on the left side, at the start of the grid’s tracks.
-
-`.dcf-col-67%-center`
-
-Apply to a grid child element to define the column width as two-thirds of the grid and locate it in the center of the grid’s tracks.
-
-`.dcf-col-67%-end`
-
-Apply to a grid child element to define the column width as two-thirds of the grid and locate it on the right side, at the end of the grid’s tracks.
-
-`.dcf-col-67%`
-
-Apply to a grid child element to define the column width as two-thirds of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
-
-`.dcf-col-25%-start`
-
-Apply to a grid child element to define the column width as one-fourth of the grid and locate it on the left side, at the start of the grid’s tracks.
-
-`.dcf-col-25%-end`
-
-Apply to a grid child element to define the column width as one-fourth of the grid and locate it on the right side, at the end of the grid’s tracks.
-
-`.dcf-col-25%`
-
-Apply to a grid child element to define the column width as one-fourth of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
-
-`.dcf-col-75%-start`
-
-Apply to a grid child element to define the column width as three-fourths of the grid and locate it on the left side, at the start of the grid’s tracks.
-
-`.dcf-col-75%-end`
-
-Apply to a grid child element to define the column width as three-fourths of the grid and locate it on the right side, at the end of the grid’s tracks.
-
-`.dcf-col-75%`
-
-Apply to a grid child element to define the column width as three-fourths of the grid and locate it anywhere on the grid’s tracks based on the position of its sibling grid columns.
-
-Grids of equal-width columns can more easily be created using the following grid objects instead of applying classes to each and every grid column in the twelve-column grid.
-
-`.dcf-grid-full`
-
-The grid-full object lays out child elements in a single column grid.
-
-`.dcf-grid-halves`
-
-The grid-halves object lays out child elements in a grid of two equal-width columns.
-
-`.dcf-grid-thirds`
-
-The grid-thirds object lays out child elements in a grid of three equal-width columns.
-
-`.dcf-grid-fourths`
-
-The grid-fourths object lays out child elements in a grid of four equal-width columns.
-
-Grids of five and six equal-width columns start at the `@md` breakpoint because there is not enough horizontal space to reasonably accommodate most content in such narrow columns for widths below the `@md` breakpoint.
-
-`.dcf-grid-fifths@md`
-
-The grid-fifths object lays out child elements in a grid of five equal-width columns for breakpoints greater than or equal to `@md`. **It must be suffixed with `@md`, `@lg` or `@xl`.**
-
-`.dcf-grid-sixths@md`
-
-The grid-sixths object lays out child elements in a grid of six equal-width columns for breakpoints greater than or equal to `@md`. **It must be suffixed with `@md`, `@lg` or `@xl`.**
-
-## Media
-`.dcf-media`
-
-The media object consists of a single piece of media (e.g., photo, icon, video) located next to a block of text. The media object prevents the text from wrapping around the media.
-
-`.dcf-media-body`
-
-The media body is the block of text in the media object.
-```html
-<div class="dcf-media">
-  <div class="dcf-mr-4">
-    <img src="https://placehold.co/100" alt="Placeholder image.">
-  </div>
-  <div class="dcf-media-body">
-    <p class="dcf-w-max-lg">Etiam porta sem malesuada magna mollis euismod. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec id elit non mi porta gravida at eget metus. Pellentesque ornare sem lacinia quam venenatis vestibulum. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit.</p>
-  </div>
-</div>
-```
+| Class                      | Declaration                   |
+|----------------------------|-------------------------------|
+| `.dcf-grid-rows-subgrid`   | `grid-template-rows: subgrid` |
+| `.dcf-row-auto`            | `grid-row: auto`              |
+| `.dcf-row-span-1`          | `grid-row: span 1 / span 1`   |
+| `.dcf-row-span-2`          | `grid-row: span 2 / span 2`   |
+| `.dcf-row-span-3`          | `grid-row: span 3 / span 3`   |
+| `.dcf-row-span-4`          | `grid-row: span 4 / span 4`   |
+| `.dcf-row-span-5`          | `grid-row: span 5 / span 5`   |
+| `.dcf-row-span-6`          | `grid-row: span 6 / span 6`   |
+| `.dcf-row-span-7`          | `grid-row: span 7 / span 7`   |
+| `.dcf-row-span-8`          | `grid-row: span 8 / span 8`   |
+| `.dcf-row-span-9`          | `grid-row: span 9 / span 9`   |
+| `.dcf-row-span-10`         | `grid-row: span 10 / span 10` |
+| `.dcf-row-span-11`         | `grid-row: span 11 / span 11` |
+| `.dcf-row-span-12`         | `grid-row: span 12 / span 12` |
+| `.dcf-row-span-full`       | `grid-row: 1 / -1`            |
+| `.dcf-row-start-auto`      | `grid-row-start: auto`        |
+| `.dcf-row-start-1`         | `grid-row-start: 1`           |
+| `.dcf-row-start-2`         | `grid-row-start: 2`           |
+| `.dcf-row-start-3`         | `grid-row-start: 3`           |
+| `.dcf-row-start-4`         | `grid-row-start: 4`           |
+| `.dcf-row-start-5`         | `grid-row-start: 5`           |
+| `.dcf-row-start-6`         | `grid-row-start: 6`           |
+| `.dcf-row-start-7`         | `grid-row-start: 7`           |
+| `.dcf-row-start-8`         | `grid-row-start: 8`           |
+| `.dcf-row-start-9`         | `grid-row-start: 9`           |
+| `.dcf-row-start-10`        | `grid-row-start: 10`          |
+| `.dcf-row-start-11`        | `grid-row-start: 11`          |
+| `.dcf-row-start-12`        | `grid-row-start: 12`          |
+| `.dcf-row-end-auto`        | `grid-row-end: auto`          |
+| `.dcf-row-end-1`           | `grid-row-end: 1`             |
+| `.dcf-row-end-2`           | `grid-row-end: 2`             |
+| `.dcf-row-end-3`           | `grid-row-end: 3`             |
+| `.dcf-row-end-4`           | `grid-row-end: 4`             |
+| `.dcf-row-end-5`           | `grid-row-end: 5`             |
+| `.dcf-row-end-6`           | `grid-row-end: 6`             |
+| `.dcf-row-end-7`           | `grid-row-end: 7`             |
+| `.dcf-row-end-8`           | `grid-row-end: 8`             |
+| `.dcf-row-end-9`           | `grid-row-end: 9`             |
+| `.dcf-row-end-10`          | `grid-row-end: 10`            |
+| `.dcf-row-end-11`          | `grid-row-end: 11`            |
+| `.dcf-row-end-12`          | `grid-row-end: 12`            |
+| `.dcf-row-end-13`          | `grid-row-end: 13`            |
 
 # Components
 
@@ -206,31 +201,6 @@ Visually de-emphasize buttons on a dark background by using the inverse secondar
 
 Visually de-emphasize buttons on a dark background by using the inverse tertiary modifier.
 
-### Buttons With Icons
-`.dcf-btn-icon`
-
-Button with an icon
-
-```html
-<div class="dcf-d-flex dcf-flex-wrap dcf-gap-2">
-  <button class="dcf-btn dcf-btn-primary dcf-btn-icon" type="button">Primary Button
-    <svg class="dcf-fill-current" aria-hidden="true" focusable="false" height="16" width="16" viewBox="0 0 48 48">
-      <path d="M18 36a17.9 17.9 0 0 0 11.27-4l15.31 15.41a2 2 0 0 0 2.84-2.82L32.08 29.18A18 18 0 1 0 18 36zm0-32A14 14 0 1 1 4 18 14 14 0 0 1 18 4z"></path>
-    </svg>
-  </button>
-  <button class="dcf-btn dcf-btn-secondary dcf-btn-icon" type="button">Secondary Button
-    <svg class="dcf-fill-current" aria-hidden="true" focusable="false" height="16" width="16" viewBox="0 0 48 48">
-      <path d="M18 36a17.9 17.9 0 0 0 11.27-4l15.31 15.41a2 2 0 0 0 2.84-2.82L32.08 29.18A18 18 0 1 0 18 36zm0-32A14 14 0 1 1 4 18 14 14 0 0 1 18 4z"></path>
-    </svg>
-  </button>
-  <button class="dcf-btn dcf-btn-tertiary dcf-btn-icon" type="button">Tertiary Button
-    <svg class="dcf-fill-current" aria-hidden="true" focusable="false" height="16" width="16" viewBox="0 0 48 48">
-      <path d="M18 36a17.9 17.9 0 0 0 11.27-4l15.31 15.41a2 2 0 0 0 2.84-2.82L32.08 29.18A18 18 0 1 0 18 36zm0-32A14 14 0 1 1 4 18 14 14 0 0 1 18 4z"></path>
-    </svg>
-  </button>
-</div>
-```
-
 ### Button Groups
 `.dcf-btn-group`
 
@@ -290,11 +260,6 @@ The card needs a link defined to be used for the whole card. Apply this class to
   </div>
   <img class="dcf-1st" src="https://placehold.co/800x600" alt="Placeholder image.">
 </div>
-<script>
-  window.addEventListener('inlineJSReady', function() {
-    WDN.initializePlugin('card-as-link');
-  }, false);
-</script>
 ```
 
 ## Code
@@ -314,12 +279,11 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
     <input id="sample-date" type="text" name="sample-date">
   </div>
 </form>
-<script>
-  window.addEventListener('inlineJSReady', function() {
-    WDN.initializePlugin('datepickers');
-  }, false);
-</script>
 ```
+
+## Dialogs
+`.dcf-dialog`
+Add to `dialog` elements to apply framework styles.
 
 ## Figures
 `.dcf-figcaption`
@@ -496,11 +460,6 @@ This notice overlays the main content.
   <h2>Success!</h2>
   <div>This notice overlays the maincontent.</div>
 </div>
-<script>
-  window.addEventListener('inlineJSReady', function() {
-    WDN.initializePlugin('notice');
-  }, false);
-</script>
 ```
 
 ## Pagination
@@ -545,12 +504,13 @@ Adds a rightwards arrow to bar Unicode glyph after the button text.
     <li><a class="dcf-pagination-last" href="#">Last</a></li>
   </ol>
 </nav>
-<script>
-  window.addEventListener('inlineJSReady', function() {
-    WDN.initializePlugin('pagination');
-  }, false);
-</script>
 ```
+
+## Paragraphs
+
+`.dcf-drop-cap`
+
+Convert the first letter in a paragraph to a drop cap.
 
 ## Popups
 Popups can be configured to open content when the user clicks on – or, optionally, hovers over – a button. Popup content is displayed below the toggle button by default, but can be positioned on any side of the toggle button. Triangle-shaped points can optionally be added to popup content, and those points can be aligned to the start, center or end of the popup. No additional JavaScript is required to initialize popups. Because they are used in the Visit / Apply / Give links in the header, they are included by default in the framework.
@@ -608,32 +568,21 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
   <ul>
     <li>
       <figure>
-        <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
-          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
-        </div>
+        <img class="dcf-16x9 dcf-1x1@sm dcf-16x9@lg dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
         <figcaption>Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. <small class="dcf-txt-xs dcf-txt-nowrap">Illustration by Jane Doe</small></figcaption>
       </figure>
     </li>
     <li>
       <figure>
-        <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
-          <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
-        </div>
+        <img class="dcf-16x9 dcf-1x1@sm dcf-16x9@lg dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
         <figcaption>Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. <small class="dcf-txt-xs dcf-txt-nowrap">Illustration by Jane Doe</small></figcaption>
       </figure>
     </li>
     <li>
-      <div class="dcf-ratio dcf-ratio-16x9 dcf-ratio-1x1@sm dcf-ratio-16x9@lg">
-        <img class="dcf-d-block dcf-ratio-child dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
-      </div>
+      <img class="dcf-16x9 dcf-1x1@sm dcf-16x9@lg dcf-obj-fit-cover" src="https://placehold.co/640x360" alt="Placeholder image.">
     </li>
   </ul>
 </div>
-<script>
-  window.addEventListener('inlineJSReady', function() {
-    WDN.initializePlugin('slideshows');
-  }, false);
-</script>
 ```
 
 ## Tables
@@ -701,11 +650,6 @@ The `<script>` to initialize the tabs component is required only once per page, 
     <p>Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Vestibulum id ligula porta felis euismod semper. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Nullam id dolor id nibh ultricies vehicula ut id elit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
   </div>
 </div>
-<script>
-  window.addEventListener('inlineJSReady', function() {
-    WDN.initializePlugin('tabs');
-  }, false);
-</script>
 ```
 
 ## Videos
@@ -718,37 +662,28 @@ The `autoplay`, `muted` and `playsinline` attributes are required on all autopla
 The `<script>` to initialize the autoplay videos component is required only once per page, even if more than one video is included on the page.
 
 ```html
-<div class="dcf-autoplay-video dcf-ratio dcf-ratio-16x9">
-  <video class="dcf-ratio-child dcf-obj-fit-cover" poster="https://wdn.unl.edu/wdn/templates_4.1/examples/samplecontent/2015-first-fb-game-wooooo.jpg" autoplay loop muted playsinline>
+<div class="dcf-autoplay-video">
+  <video class="dcf-16x9 dcf-obj-fit-cover" poster="https://wdn.unl.edu/wdn/templates_4.1/examples/samplecontent/2015-first-fb-game-wooooo.jpg" autoplay loop muted playsinline>
     <source src="https://wdn.unl.edu/wdn/templates_4.1/examples/samplecontent/2015-first-fb-game-fingers-crossed.mp4" type="video/mp4">
   </video>
 </div>
-<script>
-  window.addEventListener('inlineJSReady', function() {
-    WDN.initializePlugin('autoplay-videos');
-  }, false);
-</script>
 ```
 
 # Utilties
 
 ## Aspect Ratio
-Responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) may be added to the aspect ratio utilities to change the ratio of an item at various breakpoints. For example, `dcf-ratio-16x9 dcf-ratio-4x3@md` will change the item’s 16×9 aspect ratio to 4×3 at the medium breakpoint.
+Responsive suffixes (`@sm`, `@md`, `@lg` and `@xl`) may be added to the aspect ratio utilities to change the ratio of an item at various breakpoints. For example, `dcf-16x9 dcf-4x3@md` will change the item’s 16×9 aspect ratio to 4×3 at the medium breakpoint.
 
-| Class              | Description                                                                                 |
-|--------------------|---------------------------------------------------------------------------------------------|
-| `.dcf-ratio`       | apply an aspect ratio to an element and specify the ratio with one of the following classes |
-| `.dcf-ratio-16x9`  | apply a 16×9 (landscape) aspect ratio to an element                                         |
-| `.dcf-ratio-9x16`  | apply a 9×16 (portrait) aspect ratio to an element                                          |
-| `.dcf-ratio-4x3`   | apply a 4×3 (landscape) aspect ratio to an element                                          |
-| `.dcf-ratio-3x4`   | apply a 3×4 (portrait) aspect ratio to an element                                           |
-| `.dcf-ratio-1x1`   | apply a 1×1 aspect ratio to an element                                                      |
-| `.dcf-ratio-child` | child element contained within the aspect ratio                                             |
+| Class        | Description                                                                                 |
+|--------------|---------------------------------------------------------------------------------------------|
+| `.dcf-16x9`  | apply a 16×9 (landscape) aspect ratio to an element                                         |
+| `.dcf-9x16`  | apply a 9×16 (portrait) aspect ratio to an element                                          |
+| `.dcf-4x3`   | apply a 4×3 (landscape) aspect ratio to an element                                          |
+| `.dcf-3x4`   | apply a 3×4 (portrait) aspect ratio to an element                                           |
+| `.dcf-1x1`   | apply a 1×1 aspect ratio to an element                                                      |
 
 ```html
-<div class="dcf-ratio dcf-ratio-3x4 dcf-w-10 dcf-b-solid dcf-b-1 unl-b-light-gray">
-  <img class="dcf-ratio-child" src="https://placehold.co/100" alt="Placeholder image.">
-</div>
+<img class="dcf-16x9 dcf-1x1@sm dcf-16x9@lg dcf-obj-fit-cover" src="https://placehold.co/100" alt="Placeholder image.">
 ```
 
 ## Background
@@ -756,48 +691,48 @@ Utility classes for background use the `bg` notation.
 
 ### Background Color
 
-| Class                  | Description                            |
-|------------------------|----------------------------------------|
-|`.dcf-bg-transparent`   | transparent background                 |
-|`.dcf-bg-white`         | white background                       |
-|`.dcf-bg-overlay-dark`  | dark, slightly transparent background  |
-|`.dcf-bg-overlay-light` | light, slightly transparent background |
+| Class                   | Description                            |
+|-------------------------|----------------------------------------|
+| `.dcf-bg-transparent`   | transparent background                 |
+| `.dcf-bg-white`         | white background                       |
+| `.dcf-bg-overlay-dark`  | dark, slightly transparent background  |
+| `.dcf-bg-overlay-light` | light, slightly transparent background |
 
 ### Background Position
 
-| Class                 | Declaration                         |
-|-----------------------|-------------------------------------|
-|`.dcf-bg-center`       | `background-position: center`       |
-|`.dcf-bg-top`          | `background-position: top`          |
-|`.dcf-bg-right`        | `background-position: right`        |
-|`.dcf-bg-right-top`    | `background-position: right top`    |
-|`.dcf-bg-right-bottom` | `background-position: right bottom` |
-|`.dcf-bg-bottom`       | `background-position: bottom`       |
-|`.dcf-bg-left`         | `background-position: left`         |
-|`.dcf-bg-left-top`     | `background-position: left top`     |
-|`.dcf-bg-left-bottom`  | `background-position: left bottom`  |
+| Class                  | Declaration                         |
+|------------------------|-------------------------------------|
+| `.dcf-bg-center`       | `background-position: center`       |
+| `.dcf-bg-top`          | `background-position: top`          |
+| `.dcf-bg-right`        | `background-position: right`        |
+| `.dcf-bg-right-top`    | `background-position: right top`    |
+| `.dcf-bg-right-bottom` | `background-position: right bottom` |
+| `.dcf-bg-bottom`       | `background-position: bottom`       |
+| `.dcf-bg-left`         | `background-position: left`         |
+| `.dcf-bg-left-top`     | `background-position: left top`     |
+| `.dcf-bg-left-bottom`  | `background-position: left bottom`  |
 
 ### Background Repeat
 
-| Class              | Declaration                    |
-|--------------------|--------------------------------|
-|`.dcf-bg-no-repeat` | `background-repeat: no-repeat` |
-|`.dcf-bg-repeat`    | `background-repeat: repeat`    |
-|`.dcf-bg-repeat-x`  | `background-repeat: repeat-x`  |
-|`.dcf-bg-repeat-y`  | `background-repeat: repeat-y`  |
+| Class               | Declaration                    |
+|---------------------|--------------------------------|
+| `.dcf-bg-no-repeat` | `background-repeat: no-repeat` |
+| `.dcf-bg-repeat`    | `background-repeat: repeat`    |
+| `.dcf-bg-repeat-x`  | `background-repeat: repeat-x`  |
+| `.dcf-bg-repeat-y`  | `background-repeat: repeat-y`  |
 
 ### Background Size
 
-| Class            | Declaration                |
-|------------------|----------------------------|
-|`.dcf-bg-contain` | `background-size: contain` |
-|`.dcf-bg-cover`   | `background-size: cover`   |
+| Class             | Declaration                |
+|-------------------|----------------------------|
+| `.dcf-bg-contain` | `background-size: contain` |
+| `.dcf-bg-cover`   | `background-size: cover`   |
 
 ### Background None
 
-| Class         | Declaration        |
-|---------------|--------------------|
-|`.dcf-bg-none` | `background: none` |
+| Class          | Declaration        |
+|----------------|--------------------|
+| `.dcf-bg-none` | `background: none` |
 
 ## Border Color
 [Border style](https://github.com/unl/wdntemplates/wiki/CSS#border-style) and [border width](https://github.com/unl/wdntemplates/wiki/CSS#border-width) classes _must_ be used with border color to work.
@@ -805,53 +740,53 @@ Utility classes for background use the `bg` notation.
 ### Border Color (All Sides)
 Utility classes for border colors (all sides) use the `b` notation.
 
-| Class               | Declaration                  |
-|---------------------|------------------------------|
-|`.dcf-b-current`     | `border-color: currentColor` |
-|`.dcf-b-transparent` | `border-color: transparent`  |
+| Class                | Declaration                  |
+|----------------------|------------------------------|
+| `.dcf-b-current`     | `border-color: currentColor` |
+| `.dcf-b-transparent` | `border-color: transparent`  |
 
 ### Border Top Color
 Utility classes for `border-top-color` use the `bt` notation.
 
-| Class                | Declaration                      |
-|----------------------|----------------------------------|
-|`.dcf-bt-current`     | `border-top-color: currentColor` |
-|`.dcf-bt-transparent` | `border-top-color: transparent`  |
+| Class                 | Declaration                      |
+|-----------------------|----------------------------------|
+| `.dcf-bt-current`     | `border-top-color: currentColor` |
+| `.dcf-bt-transparent` | `border-top-color: transparent`  |
 
 ### Border Right Color
 Utility classes for `border-right-color` use the `br` notation.
 
-| Class                | Declaration                        |
-|----------------------|------------------------------------|
-|`.dcf-br-current`     | `border-right-color: currentColor` |
-|`.dcf-br-transparent` | `border-right-color: transparent`  |
+| Class                 | Declaration                        |
+|-----------------------|------------------------------------|
+| `.dcf-br-current`     | `border-right-color: currentColor` |
+| `.dcf-br-transparent` | `border-right-color: transparent`  |
 
 ### Border Bottom Color
 Utility classes for `border-bottom-color` use the `bb` notation.
 
-| Class                | Declaration                         |
-|----------------------|-------------------------------------|
-|`.dcf-bb-current`     | `border-bottom-color: currentColor` |
-|`.dcf-bb-transparent` | `border-bottom-color: transparent`  |
+| Class                 | Declaration                         |
+|-----------------------|-------------------------------------|
+| `.dcf-bb-current`     | `border-bottom-color: currentColor` |
+| `.dcf-bb-transparent` | `border-bottom-color: transparent`  |
 
 ### Border Left Color
 Utility classes for `border-left-color` use the `bl` notation.
 
-| Class                | Declaration                       |
-|----------------------|-----------------------------------|
-|`.dcf-bl-current`     | `border-left-color: currentColor` |
-|`.dcf-bl-transparent` | `border-left-color: transparent`  |
+| Class                 | Declaration                       |
+|-----------------------|-----------------------------------|
+| `.dcf-bl-current`     | `border-left-color: currentColor` |
+| `.dcf-bl-transparent` | `border-left-color: transparent`  |
 
 ## Border Radius
 
-| Class                | Description                |
-|----------------------|----------------------------|
-|`.dcf-circle`         | circle border radius       |
-|`.dcf-rounded`        | rounded corners, all sides |
-|`.dcf-rounded-top`    | rounded top corners        |
-|`.dcf-rounded-right`  | rounded right corners      |
-|`.dcf-rounded-bottom` | rounded bottom corners     |
-|`.dcf-rounded-left`   | rounded left corners       |
+| Class                 | Description                |
+|-----------------------|----------------------------|
+| `.dcf-circle`         | circle border radius       |
+| `.dcf-rounded`        | rounded corners, all sides |
+| `.dcf-rounded-top`    | rounded top corners        |
+| `.dcf-rounded-right`  | rounded right corners      |
+| `.dcf-rounded-bottom` | rounded bottom corners     |
+| `.dcf-rounded-left`   | rounded left corners       |
 
 ## Border Style
 Border color ([1](https://github.com/unl/wdntemplates/wiki/CSS#border-color), [2](https://github.com/unl/wdntemplates/wiki/CSS#border-colors)) and [border width](https://github.com/unl/wdntemplates/wiki/CSS#border-width) classes _must_ be used with border color to work.
@@ -859,42 +794,42 @@ Border color ([1](https://github.com/unl/wdntemplates/wiki/CSS#border-color), [2
 ### Border Style (All Sides)
 Utility classes for border style (all sides) use the `b` notation.
 
-| Class          | Declaration            |
-|----------------|------------------------|
-|`.dcf-b-dotted` | `border-style: dotted` |
-|`.dcf-b-solid`  | `border-style: solid`  |
+| Class           | Declaration            |
+|-----------------|------------------------|
+| `.dcf-b-dotted` | `border-style: dotted` |
+| `.dcf-b-solid`  | `border-style: solid`  |
 
 ### Border Top Style
 Utility classes for `border-top-style` use the `bt` notation.
 
-| Class          | Declaration                 |
-|----------------|-----------------------------|
-|`.dcf-bt-dotted` | `border-top-style: dotted` |
-|`.dcf-bt-solid`  | `border-top-style: solid`  |
+| Class            | Declaration                 |
+|------------------|-----------------------------|
+| `.dcf-bt-dotted` | `border-top-style: dotted` |
+| `.dcf-bt-solid`  | `border-top-style: solid`  |
 
 ### Border Right Style
 Utility classes for `border-right-style` use the `br` notation.
 
-| Class          | Declaration                   |
-|----------------|-------------------------------|
-|`.dcf-br-dotted` | `border-right-style: dotted` |
-|`.dcf-br-solid`  | `border-right-style: solid`  |
+| Class            | Declaration                   |
+|------------------|-------------------------------|
+| `.dcf-br-dotted` | `border-right-style: dotted` |
+| `.dcf-br-solid`  | `border-right-style: solid`  |
 
 ### Border Bottom Style
 Utility classes for `border-bottom-style` use the `bb` notation.
 
-| Class          | Declaration                    |
-|----------------|--------------------------------|
-|`.dcf-bb-dotted` | `border-bottom-style: dotted` |
-|`.dcf-bb-solid`  | `border-bottom-style: solid`  |
+| Class            | Declaration                    |
+|------------------|--------------------------------|
+| `.dcf-bb-dotted` | `border-bottom-style: dotted` |
+| `.dcf-bb-solid`  | `border-bottom-style: solid`  |
 
 ### Border Left Style
 Utility classes for `border-left-style` use the `bl` notation.
 
-| Class          | Declaration                  |
-|----------------|------------------------------|
-|`.dcf-bl-dotted` | `border-left-style: dotted` |
-|`.dcf-bl-solid`  | `border-left-style: solid`  |
+| Class            | Declaration                  |
+|------------------|------------------------------|
+| `.dcf-bl-dotted` | `border-left-style: dotted` |
+| `.dcf-bl-solid`  | `border-left-style: solid`  |
 
 
 ## Border Width
@@ -903,52 +838,52 @@ Border color ([1](https://github.com/unl/wdntemplates/wiki/CSS#border-color), [2
 ### Border Width (All Sides)
 Utility classes for border width (all sides) use the `b` notation.
 
-| Class     | Declaration         |
-|-----------|---------------------|
-|`.dcf-b-0` | `border-width: 0`   |
-|`.dcf-b-1` | `border-width: 1px` |
-|`.dcf-b-2` | `border-width: 2px` |
-|`.dcf-b-3` | `border-width: 3px` |
+| Class      | Declaration         |
+|------------|---------------------|
+| `.dcf-b-0` | `border-width: 0`   |
+| `.dcf-b-1` | `border-width: 1px` |
+| `.dcf-b-2` | `border-width: 2px` |
+| `.dcf-b-3` | `border-width: 3px` |
 
 ### Border Top Width
 Utility classes for `border-top-width` use the `bt` notation.
 
-| Class      | Declaration             |
-|------------|-------------------------|
-|`.dcf-bt-0` | `border-top-width: 0`   |
-|`.dcf-bt-1` | `border-top-width: 1px` |
-|`.dcf-bt-2` | `border-top-width: 2px` |
-|`.dcf-bt-3` | `border-top-width: 3px` |
+| Class       | Declaration             |
+|-------------|-------------------------|
+| `.dcf-bt-0` | `border-top-width: 0`   |
+| `.dcf-bt-1` | `border-top-width: 1px` |
+| `.dcf-bt-2` | `border-top-width: 2px` |
+| `.dcf-bt-3` | `border-top-width: 3px` |
 
 ### Border Right Width
 Utility classes for `border-right-width` use the `br` notation.
 
-| Class      | Declaration               |
-|------------|---------------------------|
-|`.dcf-br-0` | `border-right-width: 0`   |
-|`.dcf-br-1` | `border-right-width: 1px` |
-|`.dcf-br-2` | `border-right-width: 2px` |
-|`.dcf-br-3` | `border-right-width: 3px` |
+| Class       | Declaration               |
+|-------------|---------------------------|
+| `.dcf-br-0` | `border-right-width: 0`   |
+| `.dcf-br-1` | `border-right-width: 1px` |
+| `.dcf-br-2` | `border-right-width: 2px` |
+| `.dcf-br-3` | `border-right-width: 3px` |
 
 ### Border Bottom Width
 Utility classes for `border-bottom-width` use the `bb` notation.
 
-| Class      | Declaration                |
-|------------|----------------------------|
-|`.dcf-bb-0` | `border-bottom-width: 0`   |
-|`.dcf-bb-1` | `border-bottom-width: 1px` |
-|`.dcf-bb-2` | `border-bottom-width: 2px` |
-|`.dcf-bb-3` | `border-bottom-width: 3px` |
+| Class       | Declaration                |
+|-------------|----------------------------|
+| `.dcf-bb-0` | `border-bottom-width: 0`   |
+| `.dcf-bb-1` | `border-bottom-width: 1px` |
+| `.dcf-bb-2` | `border-bottom-width: 2px` |
+| `.dcf-bb-3` | `border-bottom-width: 3px` |
 
 ### Border Left Width
 Utility classes for `border-left-width` use the `bl` notation.
 
-| Class      | Declaration              |
-|------------|--------------------------|
-|`.dcf-bl-0` | `border-left-width: 0`   |
-|`.dcf-bl-1` | `border-left-width: 1px` |
-|`.dcf-bl-2` | `border-left-width: 2px` |
-|`.dcf-bl-3` | `border-left-width: 3px` |
+| Class       | Declaration              |
+|-------------|--------------------------|
+| `.dcf-bl-0` | `border-left-width: 0`   |
+| `.dcf-bl-1` | `border-left-width: 1px` |
+| `.dcf-bl-2` | `border-left-width: 2px` |
+| `.dcf-bl-3` | `border-left-width: 3px` |
 
 ## Box Alignment
 
@@ -1155,95 +1090,102 @@ Utility classes for row gap use the `row-gap` notation.
 ### Height
 Utility classes for height use the `h` notation.
 
-| Class          | Declaration      |
-|----------------|------------------|
-| `.dcf-h-auto`  | `height: auto`   |
-| `.dcf-h-0`     | `height: 0`      |
-| `.dcf-h-1`     | `height: .42em`  |
-| `.dcf-h-2`     | `height: .56em`  |
-| `.dcf-h-3`     | `height: .75em`  |
-| `.dcf-h-4`     | `height: 1em`    |
-| `.dcf-h-5`     | `height: 1.33em` |
-| `.dcf-h-6`     | `height: 1.78em` |
-| `.dcf-h-7`     | `height: 2.37em` |
-| `.dcf-h-8`     | `height: 3.16em` |
-| `.dcf-h-9`     | `height: 4.21em` |
-| `.dcf-h-10`    | `height: 5.62em` |
-| `.dcf-h-11`    | `height: 7.49em` |
-| `.dcf-h-12`    | `height: 10em`   |
-| `.dcf-h-25%`   | `height: 25%`    |
-| `.dcf-h-50%`   | `height: 50%`    |
-| `.dcf-h-75%`   | `height: 75%`    |
-| `.dcf-h-100%`  | `height: 100%`   |
-| `.dcf-h-100vh` | `height: 100vw`  |
+| Class                | Declaration           |
+|----------------------|-----------------------|
+| `.dcf-h-auto`        | `height: auto`        |
+| `.dcf-h-0`           | `height: 0`           |
+| `.dcf-h-1`           | `height: .42em`       |
+| `.dcf-h-2`           | `height: .56em`       |
+| `.dcf-h-3`           | `height: .75em`       |
+| `.dcf-h-4`           | `height: 1em`         |
+| `.dcf-h-5`           | `height: 1.33em`      |
+| `.dcf-h-6`           | `height: 1.78em`      |
+| `.dcf-h-7`           | `height: 2.37em`      |
+| `.dcf-h-8`           | `height: 3.16em`      |
+| `.dcf-h-9`           | `height: 4.21em`      |
+| `.dcf-h-10`          | `height: 5.62em`      |
+| `.dcf-h-11`          | `height: 7.49em`      |
+| `.dcf-h-12`          | `height: 10em`        |
+| `.dcf-h-25%`         | `height: 25%`         |
+| `.dcf-h-50%`         | `height: 50%`         |
+| `.dcf-h-75%`         | `height: 75%`         |
+| `.dcf-h-100%`        | `height: 100%`        |
+| `.dcf-h-100vh`       | `height: 100vw`       |
+| `.dcf-h-fit-content` | `height: fit-content` |
+| `.dcf-h-max-content` | `height: max-content` |
+| `.dcf-h-min-content` | `height: min-content` |
 
 ### Min-Height
 Utility classes for minimum height use the `h-min` notation.
 
 | Class              | Declaration         |
 |--------------------|---------------------|
-| `.dcf-h-min-0`     | `min-height: 0`     |
-| `.dcf-h-min-100vh` | `min-height: 100vh` |
+| `.dcf-min-h-0`     | `min-height: 0`     |
+| `.dcf-min-h-100vh` | `min-height: 100vh` |
 
 ### Max-Height
 Utility classes for maximum height use the `h-max` notation.
 
 | Class              | Declaration         |
 |--------------------|---------------------|
-| `.dcf-h-max-0`     | `max-height: 0`     |
-| `.dcf-h-max-100%`  | `max-height: 100%`  |
-| `.dcf-h-max-100vh` | `max-height: 100vh` |
-| `.dcf-h-max-inf`   | `max-height: 999vh` |
+| `.dcf-max-h-0`     | `max-height: 0`     |
+| `.dcf-max-h-100%`  | `max-height: 100%`  |
+| `.dcf-max-h-100vh` | `max-height: 100vh` |
+| `.dcf-max-h-inf`   | `max-height: 999vh` |
 
 ### Width
 Utility classes for width use the `w` notation.
 
-| Class          | Declaration     |
-|----------------|-----------------|
-| `.dcf-w-auto`  | `width: auto`   |
-| `.dcf-w-0`     | `width: 0`      |
-| `.dcf-w-1`     | `width: .42em`  |
-| `.dcf-w-2`     | `width: .56em`  |
-| `.dcf-w-3`     | `width: .75em`  |
-| `.dcf-w-4`     | `width: 1em`    |
-| `.dcf-w-5`     | `width: 1.33em` |
-| `.dcf-w-6`     | `width: 1.78em` |
-| `.dcf-w-7`     | `width: 2.37em` |
-| `.dcf-w-8`     | `width: 3.16em` |
-| `.dcf-w-9`     | `width: 4.21em` |
-| `.dcf-w-10`    | `width: 5.62em` |
-| `.dcf-w-11`    | `width: 7.49em` |
-| `.dcf-w-12`    | `width: 10em`   |
-| `.dcf-w-25%`   | `width: 25%`    |
-| `.dcf-w-50%`   | `width: 50%`    |
-| `.dcf-w-75%`   | `width: 75%`    |
-| `.dcf-w-100%`  | `width: 100%`   |
-| `.dcf-w-100vw` | `width: 100vw`  |
+| Class                | Declaration          |
+|----------------------|----------------------|
+| `.dcf-w-auto`        | `width: auto`        |
+| `.dcf-w-0`           | `width: 0`           |
+| `.dcf-w-1`           | `width: .42em`       |
+| `.dcf-w-2`           | `width: .56em`       |
+| `.dcf-w-3`           | `width: .75em`       |
+| `.dcf-w-4`           | `width: 1em`         |
+| `.dcf-w-5`           | `width: 1.33em`      |
+| `.dcf-w-6`           | `width: 1.78em`      |
+| `.dcf-w-7`           | `width: 2.37em`      |
+| `.dcf-w-8`           | `width: 3.16em`      |
+| `.dcf-w-9`           | `width: 4.21em`      |
+| `.dcf-w-10`          | `width: 5.62em`      |
+| `.dcf-w-11`          | `width: 7.49em`      |
+| `.dcf-w-12`          | `width: 10em`        |
+| `.dcf-w-25%`         | `width: 25%`         |
+| `.dcf-w-50%`         | `width: 50%`         |
+| `.dcf-w-75%`         | `width: 75%`         |
+| `.dcf-w-100%`        | `width: 100%`        |
+| `.dcf-w-100vw`       | `width: 100vw`       |
+| `.dcf-w-fit-content` | `width: fit-content` |
+| `.dcf-w-max-content` | `width: max-content` |
+| `.dcf-w-min-content` | `width: min-content` |
 
 ### Min-Width
 Utility classes for minimum width use the `w-min` notation.
 
 | Class              | Declaration        |
 |--------------------|--------------------|
-| `.dcf-w-min-0`     | `min-width: 0`     |
+| `.dcf-min-w-0`     | `min-width: 0`     |
 
 ### Max-Width
 Utility classes for maximum width use the `w-max` notation.
 
 | Class              | Declaration            |
 |--------------------|------------------------|
-| `.dcf-w-max-3xs`   | `max-width: 9.99rem`   |
-| `.dcf-w-max-2xs`   | `max-width: 13.32rem`  |
-| `.dcf-w-max-xs`    | `max-width: 17.76rem`  |
-| `.dcf-w-max-sm`    | `max-width: 23.68rem`  |
-| `.dcf-w-max-md`    | `max-width: 31.57rem`  |
-| `.dcf-w-max-lg`    | `max-width: 42.09rem`  |
-| `.dcf-w-max-xl`    | `max-width: 56.12rem`  |
-| `.dcf-w-max-2xl`   | `max-width: 74.83rem`  |
-| `.dcf-w-max-3xl`   | `max-width: 99.78rem`  |
-| `.dcf-w-max-4xl`   | `max-width: 133.03rem` |
-| `.dcf-w-max-100%`  | `max-width: 100%`      |
-| `.dcf-w-max-100vw` | `max-width: 100vw`     |
+| `.dcf-max-w-3xs`   | `max-width: 9.99rem`   |
+| `.dcf-max-w-2xs`   | `max-width: 13.32rem`  |
+| `.dcf-max-w-xs`    | `max-width: 17.76rem`  |
+| `.dcf-max-w-sm`    | `max-width: 23.68rem`  |
+| `.dcf-max-w-md`    | `max-width: 31.57rem`  |
+| `.dcf-max-w-lg`    | `max-width: 42.09rem`  |
+| `.dcf-max-w-xl`    | `max-width: 56.12rem`  |
+| `.dcf-max-w-2xl`   | `max-width: 74.83rem`  |
+| `.dcf-max-w-3xl`   | `max-width: 99.78rem`  |
+| `.dcf-max-w-4xl`   | `max-width: 133.03rem` |
+| `.dcf-max-w-75ch`  | `max-width: 75ch`      |
+| `.dcf-max-w-100%`  | `max-width: 100%`      |
+| `.dcf-max-w-100vw` | `max-width: 100vw`     |
 
 ## Lazy Load
 
@@ -1252,85 +1194,81 @@ Utility classes for maximum width use the `w-max` notation.
 | `.dcf-lazy-load` | lazy load images |
 
 ```html
-<div class="dcf-ratio dcf-ratio-16x9">
-  <picture>
-    <!-- AVIF images https://squoosh.app/ -->
-    <source
-      data-srcset="
-        https://www.unl.edu/images/path-to/image-sm.avif 320w,
-        https://www.unl.edu/images/path-to/image-md.avif 640w,
-        https://www.unl.edu/images/path-to/image-lg.avif 960w,
-        https://www.unl.edu/images/path-to/image-xl.avif 1280w"
-      srcset="data:,1w"
-      type="image/avif">
-    <!-- WebP images https://squoosh.app/, https://convertio.co/webp-converter/, https://www.onlineconverter.com/webp or https://image.online-convert.com/convert-to-webp -->
-    <source
-      data-srcset="
-        https://www.unl.edu/images/path-to/image-sm.webp 320w,
-        https://www.unl.edu/images/path-to/image-md.webp 640w,
-        https://www.unl.edu/images/path-to/image-lg.webp 960w,
-        https://www.unl.edu/images/path-to/image-xl.webp 1280w"
-      srcset="data:,1w"
-      type="image/webp">
-    <!-- JPG images https://squoosh.app/, https://imagecompressor.com/, https://compressor.io/ or https://www.jpegmini.com/ -->
-    <source
-      data-srcset="
-        https://www.unl.edu/images/path-to/image-sm.jpg 320w,
-        https://www.unl.edu/images/path-to/image-md.jpg 640w,
-        https://www.unl.edu/images/path-to/image-lg.jpg 960w,
-        https://www.unl.edu/images/path-to/image-xl.jpg 1280w"
-      srcset="data:,1w"
-      type="image/jpeg">
-    <img
-      class="dcf-ratio-child dcf-obj-fit-cover dcf-lazy-load"
-      height="720"
-      width="1280"
-      loading="lazy"
-      data-sizes=""
-      data-src="https://www.unl.edu/images/path-to/image-sm.jpg"
-      src="data:,"
-      alt="Really good alt text goes here.">
-    <noscript>
-      <img
-        class="dcf-ratio-child dcf-obj-fit-cover"
-        height="720"
-        width="1280"
-        src="https://www.unl.edu/images/path-to/image-sm.jpg"
-        alt="Really good alt text goes here.">
-    </noscript>
-  </picture>
-</div>
-```
-
-AVIF and WebP images aren’t required, but they are recommended for improving your page performance. If using only JPEGs, use the following code:
-
-```html
-<div class="dcf-ratio dcf-ratio-16x9">
+<picture>
+  <!-- AVIF images https://squoosh.app/ -->
+  <source
+    data-srcset="
+      https://www.unl.edu/images/path-to/image-sm.avif 320w,
+      https://www.unl.edu/images/path-to/image-md.avif 640w,
+      https://www.unl.edu/images/path-to/image-lg.avif 960w,
+      https://www.unl.edu/images/path-to/image-xl.avif 1280w"
+    srcset="data:,1w"
+    type="image/avif">
+  <!-- WebP images https://squoosh.app/, https://convertio.co/webp-converter/, https://www.onlineconverter.com/webp or https://image.online-convert.com/convert-to-webp -->
+  <source
+    data-srcset="
+      https://www.unl.edu/images/path-to/image-sm.webp 320w,
+      https://www.unl.edu/images/path-to/image-md.webp 640w,
+      https://www.unl.edu/images/path-to/image-lg.webp 960w,
+      https://www.unl.edu/images/path-to/image-xl.webp 1280w"
+    srcset="data:,1w"
+    type="image/webp">
   <!-- JPG images https://squoosh.app/, https://imagecompressor.com/, https://compressor.io/ or https://www.jpegmini.com/ -->
-  <img
-    class="dcf-ratio-child dcf-obj-fit-cover dcf-lazy-load"
-    loading="lazy"
-    height="720"
-    width="1280"
-    data-sizes=""
+  <source
     data-srcset="
       https://www.unl.edu/images/path-to/image-sm.jpg 320w,
       https://www.unl.edu/images/path-to/image-md.jpg 640w,
       https://www.unl.edu/images/path-to/image-lg.jpg 960w,
       https://www.unl.edu/images/path-to/image-xl.jpg 1280w"
     srcset="data:,1w"
+    type="image/jpeg">
+  <img
+    class="dcf-16x9 dcf-obj-fit-cover dcf-lazy-load"
+    height="720"
+    width="1280"
+    loading="lazy"
+    data-sizes=""
     data-src="https://www.unl.edu/images/path-to/image-sm.jpg"
     src="data:,"
     alt="Really good alt text goes here.">
   <noscript>
     <img
-      class="dcf-ratio-child dcf-obj-fit-cover"
+      class="dcf-16x9 dcf-obj-fit-cover"
       height="720"
       width="1280"
       src="https://www.unl.edu/images/path-to/image-sm.jpg"
       alt="Really good alt text goes here.">
   </noscript>
-</div>
+</picture>
+```
+
+AVIF and WebP images aren’t required, but they are recommended for improving your page performance. If using only JPEGs, use the following code:
+
+```html
+<!-- JPG images https://squoosh.app/, https://imagecompressor.com/, https://compressor.io/ or https://www.jpegmini.com/ -->
+<img
+  class="dcf-16x9 dcf-obj-fit-cover dcf-lazy-load"
+  loading="lazy"
+  height="720"
+  width="1280"
+  data-sizes=""
+  data-srcset="
+    https://www.unl.edu/images/path-to/image-sm.jpg 320w,
+    https://www.unl.edu/images/path-to/image-md.jpg 640w,
+    https://www.unl.edu/images/path-to/image-lg.jpg 960w,
+    https://www.unl.edu/images/path-to/image-xl.jpg 1280w"
+  srcset="data:,1w"
+  data-src="https://www.unl.edu/images/path-to/image-sm.jpg"
+  src="data:,"
+  alt="Really good alt text goes here.">
+<noscript>
+  <img
+    class="dcf-16x9 dcf-obj-fit-cover"
+    height="720"
+    width="1280"
+    src="https://www.unl.edu/images/path-to/image-sm.jpg"
+    alt="Really good alt text goes here.">
+</noscript>
 ```
 
 ## Margin
@@ -1718,28 +1656,28 @@ Utility classes for line height use the `lh` notation.
 
 ### Text Transform
 
-| Class            | Declaration                  |
-|------------------|------------------------------|
-|`.dcf-capitalize` | `text-transform: capitalize` |
-|`.dcf-lowercase`  | `text-transform: lowercase`  |
-|`.dcf-uppercase`  | `text-transform: uppercase`  |
-|`.dcf-case-reset` | `text-transform: none`       |
+| Class             | Declaration                  |
+|-------------------|------------------------------|
+| `.dcf-capitalize` | `text-transform: capitalize` |
+| `.dcf-lowercase`  | `text-transform: lowercase`  |
+| `.dcf-uppercase`  | `text-transform: uppercase`  |
+| `.dcf-case-reset` | `text-transform: none`       |
 
 ## Visibility
 
-| Class           | Declaration or Description      |
-|-----------------|---------------------------------|
-|`.dcf-invisible` | `visibility: hidden`            |
-|`.dcf-visible`   | `visibility: visible`           |
-|`.dcf-sr-only`   | visible for screen readers only |
+| Class            | Declaration or Description      |
+|------------------|---------------------------------|
+| `.dcf-invisible` | `visibility: hidden`            |
+| `.dcf-visible`   | `visibility: visible`           |
+| `.dcf-sr-only`   | visible for screen readers only |
 
 ## Z-index
 
-| Class     | Declaration  |
-|-----------|--------------|
-|`.dcf-z-0` | `z-index: 0` |
-|`.dcf-z-1` | `z-index: 1` |
-|`.dcf-z-2` | `z-index: 2` |
+| Class      | Declaration  |
+|------------|--------------|
+| `.dcf-z-0` | `z-index: 0` |
+| `.dcf-z-1` | `z-index: 1` |
+| `.dcf-z-2` | `z-index: 2` |
 
 # UNL-Specific Classes
 
