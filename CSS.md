@@ -242,7 +242,7 @@ A card is a commonly-used design pattern that groups related content in a contai
 
 The card block provides padding for text inside the card. Card contents that need to span the full width (like an image) should be placed outside of the card block.
 
-Optionally, a card can be turned into a link. However, there are usability and accessibility issues with simply wrapping a card with an `<a>`. Instead, use the following classes and [JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#card-as-link) to enable this functionality.
+Optionally, a card can be turned into a link. However, there are usability and accessibility issues with simply wrapping a card with an `<a>`. Instead, use the following classes to enable this functionality.
 
 `.dcf-card-as-link`
 
@@ -516,7 +516,7 @@ Adds a rightwards arrow to bar Unicode glyph after the button text.
 Convert the first letter in a paragraph to a drop cap.
 
 ## Popups
-Popups can be configured to open content when the user clicks on – or, optionally, hovers over – a button. Popup content is displayed below the toggle button by default, but can be positioned on any side of the toggle button. Triangle-shaped points can optionally be added to popup content, and those points can be aligned to the start, center or end of the popup. No additional JavaScript is required to initialize popups. Because they are used in the Visit / Apply / Give links in the header, they are included by default in the framework.
+Popups can be configured to open content when the user clicks on – or, optionally, hovers over – a button. Popup content is displayed below the toggle button by default, but can be positioned on any side of the toggle button. Triangle-shaped points can optionally be added to popup content, and those points can be aligned to the start, center or end of the popup.
 
 `.dcf-popup`
 
@@ -1973,12 +1973,12 @@ Add a `box-shadow` to an element with `.unl-box-shadow`
 
 ## Fonts
 
-| Class               | Description                                                                                                                       |
-|---------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| `.unl-font-sans`    | `sans-serif font: Work Sans`                                                                                                      |
-| `.unl-font-serif`   | `serif font: Source Serif` ([requires additional JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#extended-fonts)) |
-| `.unl-font-display` | `display font: Liberator`                                                                                                         |
-| `.unl-font-mono`    | monospace system fonts stack                                                                                                      |
+| Class               | Description                  |
+|---------------------|------------------------------|
+| `.unl-font-sans`    | `sans-serif font: Work Sans` |
+| `.unl-font-serif`   | `serif font: Source Serif`   |
+| `.unl-font-display` | `display font: Liberator`    |
+| `.unl-font-mono`    | monospace system fonts stack |
 
 ## Frames
 Add frames to an element.
@@ -2058,8 +2058,6 @@ Code for legacy hero:
 | `.unl-scroll-fx-move-right`       | move from left to right when scrolled into viewport                            |
 | `.unl-scroll-fx-move-up`          | move up when scrolled into viewport                                            |
 | `.unl-scroll-fx-children-fade-in` | fade from `0` to `1` `opacity` all direct children when scrolled into viewport |
-
-All of the above classes [require additional JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#scroll-animations) to be included once on the page.
 
 # Print
 
