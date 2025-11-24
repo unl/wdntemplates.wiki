@@ -285,7 +285,40 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
 ## Dialogs
 `.dcf-dialog`
 
-Add to `dialog` elements to apply framework styles.
+Each dialog requires a unique `id` which must also match the value of the `data-controls` attribute of any button(s) that will open the dialog.
+
+`.dcf-dialog-header`
+
+The header contains the dialog’s heading and the button to close the dialog.
+
+`.dcf-dialog-content`
+
+Dialog content should be placed inside this `<div>`.
+
+`.dcf-btn-toggle-dialog`
+
+This button toggles a dialog. Its `data-controls` attribute value should match the `id` of the target dialog to toggle. The `disabled` attribute must be included. If the JavaScript fails to load, dialog are inoperable and the disabled attribute conveys to users the button’s disabled state. If/when the JavaScript loads, it will remove the disabled attribute.
+
+`.dcf-btn-close-dialog`
+
+This button is located in the modal content and closes the currently open modal.
+
+While developers can – and should – add classes to style dialogs as needed, at a minimum, a dialog requires the following markup for functionality:
+
+```html
+<button class="dcf-btn-toggle-dialog" data-controls="my-unique-dialog-id" type="button" disabled>Toggle Dialog</button>
+<div class="dcf-dialog" id="my-unique-dialog-id" hidden>
+  <div class="dcf-dialog-header">
+    <h2>Your dialog heading</h2>
+    <button class="dcf-btn-close-dialog">Close</button>
+  </div>
+  <div class="dcf-dialog-content">
+    <!-- Dialog content goes here -->
+  </div>
+</div>
+```
+
+If a dialog contains a video, the video will automatically pause playback when the modal is closed.
 
 ## Figures
 `.dcf-figcaption`
@@ -362,50 +395,6 @@ This removes the left padding from a list and removes numbers from ordered lists
 `.dcf-list-inline`
 
 Change the display of list items to `inline-block` and add right margin to all but the last list item.
-
-## Modals
-`.dcf-modal`
-
-Each modal requires a unique `id` which must also match the value of the `data-opens-modal` attribute of any button(s) that will open the modal. This also functions as the overlay background of the open modal.
-
-`.dcf-modal-wrapper`
-
-This wrapper includes the modal header and modal content and excludes the modal overlay background.
-
-`.dcf-modal-header`
-
-The header contains the modal’s heading and the button to close the modal.
-
-`.dcf-modal-content`
-
-Modal content should be placed inside this `<div>`.
-
-`.dcf-btn-toggle-modal`
-
-This button toggles a modal. Its `data-toggles-modal` attribute value should match the `id` of the target modal to toggle. The `disabled` attribute must be included. If the JavaScript fails to load, modals are inoperable and the disabled attribute conveys to users the button’s disabled state. If/when the JavaScript loads, it will remove the disabled attribute.
-
-`.dcf-btn-close-modal`
-
-This button is located in the modal content and closes the currently open modal.
-
-While developers can – and should – add classes to style modals as needed, at a minimum, a modal requires the following markup for functionality:
-
-```html
-<button class="dcf-btn-toggle-modal" data-toggles-modal="my-unique-modal-id" type="button" disabled>Toggle Modal</button>
-<div class="dcf-modal" id="my-unique-modal-id" hidden>
-  <div class="dcf-modal-wrapper">
-    <div class="dcf-modal-header">
-      <h2>Your modal heading</h2>
-      <button class="dcf-btn-close-modal">Close</button>
-    </div>
-    <div class="dcf-modal-content">
-      <!-- Modal content goes here -->
-    </div>
-  </div>
-</div>
-```
-
-If a modal contains a video, the video will automatically pause playback when the modal is closed.
 
 ## Notices
 `.dcf-notice`
