@@ -301,7 +301,7 @@ This button toggles a dialog. Its `data-controls` attribute value should match t
 
 `.dcf-btn-close-dialog`
 
-This button is located in the modal content and closes the currently open modal.
+This button is located in the dialog content and closes the currently open dialog.
 
 While developers can – and should – add classes to style dialogs as needed, at a minimum, a dialog requires the following markup for functionality:
 
@@ -318,7 +318,7 @@ While developers can – and should – add classes to style dialogs as needed, 
 </div>
 ```
 
-If a dialog contains a video, the video will automatically pause playback when the modal is closed.
+If a dialog contains a video, the video will automatically pause playback when the dialog is closed.
 
 ## Figures
 `.dcf-figcaption`
