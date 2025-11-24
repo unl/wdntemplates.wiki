@@ -239,6 +239,7 @@ Style a radio input like a button inside a button group.
 A card is a commonly-used design pattern that groups related content in a container that resembles a physical playing card.
 
 `.dcf-card-block`
+
 The card block provides padding for text inside the card. Card contents that need to span the full width (like an image) should be placed outside of the card block.
 
 Optionally, a card can be turned into a link. However, there are usability and accessibility issues with simply wrapping a card with an `<a>`. Instead, use the following classes and [JavaScript](https://github.com/unl/wdntemplates/wiki/JavaScript#card-as-link) to enable this functionality.
@@ -283,10 +284,12 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
 
 ## Dialogs
 `.dcf-dialog`
+
 Add to `dialog` elements to apply framework styles.
 
 ## Figures
 `.dcf-figcaption`
+
 Figures do not require any additional classes, but `.dcf-figcaption` provides consistent styles for the `<figcaption>`. It reduces the `font-size` and lightens the text to help distinguish it from body copy. Use utility classes to add [margins](https://github.com/unl/wdntemplates/wiki/CSS#margin) or [padding](https://github.com/unl/wdntemplates/wiki/CSS#padding) as needed by the content in your `<figure>`.
 
 ## Forms
@@ -561,6 +564,7 @@ This optional `data-*` attribute is placed on the `<div class="dcf-popup">` and 
 Slideshows require a minimal amount of code from the developer. JavaScript handles the output of all the necessary attributes for state management and accessibility. Each slideshow requires a list of slides to be placed inside a wrapper `<div>`. The list of slides may be either an ordered or unordered list, depending on your content. If your image requires a caption, use a `<figcaption>` inside of a `<figure>` (as shown in the sample code below). If your image doesn’t require a caption, do not use a `<figure>`.
 
 `.dcf-slideshow`
+
 This class is applied to the wrapper `<div>` and is what the JavaScript targets to add functionality.
 
 ```html
@@ -589,6 +593,7 @@ This class is applied to the wrapper `<div>` and is what the JavaScript targets 
 Tables in the framework are optimized for readability by reducing unnecessary ornamentation and placing an emphasis on the content itself. Richard Rutter's article ["Web Typography: Designing Tables to be Read, Not Looked At"](https://alistapart.com/article/web-typography-tables) (excerpted from his book, [Web Typography](https://book.webtypography.net/)) is an excellent resource on the subject.
 
 `.dcf-table`
+
 The table `font-size` is slightly smaller than the body copy. Padding and borders are also added.
 
 **Note:** A table must have a defined width for the `.dcf-table-fixed` [utility](https://github.com/unl/wdntemplates/wiki/CSS#table-layout) to work. Use a [width utility class](https://github.com/unl/wdntemplates/wiki/CSS#width) (e.g., `.dcf-w-100%`) with `.dcf-table-fixed` on your desired `<table>`.
@@ -627,8 +632,6 @@ This optional class can be added to stack tabs vertically at narrower viewport w
 
 Be sure to give each tab panel a unique id and enter that same value in the corresponding tab’s `href`.
 
-The `<script>` to initialize the tabs component is required only once per page, even if more than one tab group is included on the page.
-
 ```html
 <div class="dcf-tabs dcf-tabs-responsive">
   <h3>Tab Group Example Using Unordered List and Divs</h3>
@@ -658,8 +661,6 @@ The `<script>` to initialize the tabs component is required only once per page, 
 This class must be applied to the parent element of all autoplay videos to add a toggle button to play/pause videos. When a user pauses an autoplay video, all autoplay videos on UNL sites will pause. Likewise, if a paused autoplay video is played, all autoplay videos will resume playing.
 
 The `autoplay`, `muted` and `playsinline` attributes are required on all autoplay `<video>` elements. The `loop` attribute is optional.
-
-The `<script>` to initialize the autoplay videos component is required only once per page, even if more than one video is included on the page.
 
 ```html
 <div class="dcf-autoplay-video">
