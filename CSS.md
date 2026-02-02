@@ -348,7 +348,47 @@ Indicate that an adjacent form input is required to submit the form.
 
 `.dcf-input-checkbox`
 
+```html
+<fieldset class="dcf-form-group dcf-d-flex dcf-flex-col">
+  <legend class="dcf-legend">Checkboxes</legend>
+  <div class="dcf-input-checkbox">
+    <input id="checkbox1" type="checkbox" value="0" aria-labelledby="checkbox1-label">
+    <label for="checkbox1" id="checkbox1-label">Checkbox 1</label>
+  </div>
+  <div class="dcf-input-checkbox">
+    <input id="checkbox2" type="checkbox" value="0" aria-labelledby="checkbox2-label">
+    <label for="checkbox2" id="checkbox2-label">Checkbox 2</label>
+  </div>
+  <div class="dcf-input-checkbox">
+    <input id="checkbox3" type="checkbox" value="0" aria-labelledby="checkbox3-label">
+    <label for="checkbox3" id="checkbox3-label">Checkbox 3</label>
+  </div>
+</fieldset>
+```
+
 `.dcf-input-radio`
+
+```html
+<fieldset class="dcf-form-group dcf-d-flex dcf-flex-col">
+  <legend class="dcf-legend">Position</legend>
+  <div class="dcf-input-radio">
+    <input id="position-student" name="position" type="radio" value="student">
+    <label for="position-student">Student</label>
+  </div>
+  <div class="dcf-input-radio">
+    <input id="position-faculty" name="position" type="radio" value="faculty">
+    <label for="position-faculty">Faculty</label>
+  </div>
+  <div class="dcf-input-radio">
+    <input id="position-staff" name="position" type="radio" value="staff">
+    <label for="position-staff">Staff</label>
+  </div>
+  <div class="dcf-input-radio">
+    <input id="position-other" name="position" type="radio" value="other">
+    <label for="position-other">Other</label>
+  </div>
+</fieldset>
+```
 
 Wrap a checkbox or radio input and label pair for consistent cross-browser styling.
 
