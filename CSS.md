@@ -352,15 +352,15 @@ Indicate that an adjacent form input is required to submit the form.
 <fieldset class="dcf-form-group dcf-d-flex dcf-flex-col">
   <legend class="dcf-legend">Checkboxes</legend>
   <div class="dcf-input-checkbox">
-    <input id="checkbox1" type="checkbox" value="0" aria-labelledby="checkbox1-label">
+    <input id="checkbox1" type="checkbox" value="1" aria-labelledby="checkbox1-label">
     <label for="checkbox1" id="checkbox1-label">Checkbox 1</label>
   </div>
   <div class="dcf-input-checkbox">
-    <input id="checkbox2" type="checkbox" value="0" aria-labelledby="checkbox2-label">
+    <input id="checkbox2" type="checkbox" value="2" aria-labelledby="checkbox2-label">
     <label for="checkbox2" id="checkbox2-label">Checkbox 2</label>
   </div>
   <div class="dcf-input-checkbox">
-    <input id="checkbox3" type="checkbox" value="0" aria-labelledby="checkbox3-label">
+    <input id="checkbox3" type="checkbox" value="3" aria-labelledby="checkbox3-label">
     <label for="checkbox3" id="checkbox3-label">Checkbox 3</label>
   </div>
 </fieldset>
