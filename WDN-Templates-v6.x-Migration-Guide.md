@@ -1,4 +1,4 @@
-# WDN Templates v6.0 Migration Guide
+# WDN Templates v6.x Migration Guide
 
 ## ZIP Download
 
